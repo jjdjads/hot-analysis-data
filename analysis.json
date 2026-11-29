@@ -1,0 +1,752 @@
+{
+  "generated_at": "2026-11-29T17:18:22+08:00",
+  "round_label": "2026-11-29 09:00",
+  "round_date": "2026-11-29",
+  "slot": "09:00",
+  "source": "TradingAgents trio（市场/情绪/新闻三分析师 + 辩论）",
+  "disclaimer": "研究分析，仅供参考，不构成投资建议",
+  "macro": {
+    "fed_funds": 3.88,
+    "treasury_10y": 4.85,
+    "zero_cut_prob_pct": 99,
+    "vix": 26.8,
+    "btc_etf_nov_netflow_usd_billion": -5.39
+  },
+  "coins": [
+    {
+      "coin": "BTC",
+      "symbol": "BTC-USD",
+      "verdict": "Hold",
+      "verdict_zh": "持有",
+      "rating_raw": "Hold",
+      "price": 59174.69,
+      "currency": "USD",
+      "stop": null,
+      "stop_note": "无单一硬止损；触发式减仓：收盘跌破 53176 减至 65–80%",
+      "target": 64000,
+      "target_note": "1–3 周",
+      "support": [
+        57241,
+        53176
+      ],
+      "resistance": [
+        61111,
+        64000
+      ],
+      "ma50": 73774.91,
+      "ma200": 71704.41,
+      "rsi": 25.77,
+      "horizon": "1–3 周",
+      "triggers": [
+        {
+          "condition": "收盘站稳 61111 且 ETF 流出连续 3 日收敛至 10 亿美元以下",
+          "action": "分批加仓至 110–130%"
+        },
+        {
+          "condition": "收盘跌破 53176（链上已实现价格）",
+          "action": "减至 65–80%"
+        }
+      ],
+      "change_vs_prev": {
+        "prev_round_label": "2026-11-28 21:00",
+        "prev_verdict": "Hold",
+        "prev_price": 59173,
+        "verdict_changed": false,
+        "price_change_pct": 0.0
+      },
+      "drivers": [
+        {
+          "text": "11月美国现货比特币ETF累计净流出达53.9亿美元：打破了此前6月创下的45.1亿美元的月度纪录",
+          "direction": "bearish"
+        },
+        {
+          "text": "Morgan Stanley比特币信托逆势流入1.141亿美元：显示部分机构仍坚持布局",
+          "direction": "bullish"
+        },
+        {
+          "text": "瑞士推出首个现货比特币ETF：（由瑞士银行持有冷存储比特币支持，区别于以往债务证券结构的ETP），在欧洲市场获得一定关注，开盘首小时上涨0.6%",
+          "direction": "bullish"
+        },
+        {
+          "text": "比特币供给利润/亏损比率（7日均值）降至11年低点：被分析师解读为新的\"投降（capitulation）\"信号",
+          "direction": "bearish"
+        }
+      ],
+      "report_dir": "BTC-USD_20261129_090640",
+      "updated_at": "2026-11-29T17:18:22+08:00"
+    },
+    {
+      "coin": "ETH",
+      "symbol": "ETH-USD",
+      "verdict": "Hold",
+      "verdict_zh": "持有",
+      "rating_raw": "Hold",
+      "price": 1639.75,
+      "currency": "USD",
+      "stop": null,
+      "stop_note": "试探多单止损 1480；跌破 1480 减半现有仓位",
+      "target": null,
+      "target_note": "无目标价；仅 1493–1500 区间允许 ≤2% 试探，站稳 1707.40 再加回",
+      "support": [
+        1493.76,
+        1480
+      ],
+      "resistance": [
+        1707.4,
+        1719.05
+      ],
+      "ma50": 2134.05,
+      "ma200": 2103.06,
+      "rsi": 27.04,
+      "horizon": null,
+      "triggers": [
+        {
+          "condition": "价格有效站稳 1707.40（10 日 EMA）且放量",
+          "action": "加回减半仓位"
+        },
+        {
+          "condition": "跌破 1480",
+          "action": "减半现有仓位"
+        }
+      ],
+      "change_vs_prev": {
+        "prev_round_label": "2026-11-28 21:00",
+        "prev_verdict": "Reduce",
+        "prev_price": 1646.02,
+        "verdict_changed": true,
+        "price_change_pct": -0.38
+      },
+      "drivers": [
+        {
+          "text": "美联储利率及预期：根据 FRED 数据，截至 2026 年 10 月，联邦基金有效利率（FEDFUNDS）维持在 3.88% 左右",
+          "direction": "bearish"
+        },
+        {
+          "text": "美国国债收益率：10年期国债收益率（DGS10）在 2026 年 11 月下旬报 4.85%",
+          "direction": "bearish"
+        },
+        {
+          "text": "Glamsterdam 升级蓄势待发",
+          "direction": "bullish"
+        },
+        {
+          "text": "安全团队加码与抗量子/AI威胁",
+          "direction": "neutral"
+        }
+      ],
+      "report_dir": "ETH-USD_20261129_091733",
+      "updated_at": "2026-11-29T17:18:22+08:00"
+    },
+    {
+      "coin": "SOL",
+      "symbol": "SOL-USD",
+      "verdict": "Hold",
+      "verdict_zh": "持有",
+      "rating_raw": "Hold",
+      "price": 70.31,
+      "currency": "USD",
+      "stop": 68.0,
+      "stop_note": "试探多单止损 68.00；直接跌破 68.75 转减持",
+      "target": 84.92,
+      "target_note": "日线收盘站稳 74.17 后 ≤5% 试探仓目标",
+      "support": [
+        68.75,
+        65.2,
+        63.42
+      ],
+      "resistance": [
+        71.65,
+        74.17
+      ],
+      "ma50": 89.74,
+      "ma200": 87.64,
+      "rsi": 32.43,
+      "horizon": null,
+      "triggers": [
+        {
+          "condition": "日线收盘站稳 74.17（布林中轨）",
+          "action": "建立 ≤5% 试探多单，止损 68.00"
+        },
+        {
+          "condition": "放量跌破 68.75",
+          "action": "转减持，等待 65.2 或 63.42 支撑区"
+        }
+      ],
+      "change_vs_prev": {
+        "prev_round_label": "2026-11-28 21:00",
+        "prev_verdict": "Reduce",
+        "prev_price": 70.63,
+        "verdict_changed": true,
+        "price_change_pct": -0.45
+      },
+      "drivers": [
+        {
+          "text": "日本金融巨头入局（11/25）：日本SBI和SMFG（三井住友金融集团）宣布成立 Solana 合资企业（SBI Solana Global）",
+          "direction": "bullish"
+        },
+        {
+          "text": "Zelle采用Solana（11/16）：美国支付巨头Zelle选择Solana作为其ZelleUSD稳定币和国际支付的基础网络，并引入机密转账功能",
+          "direction": "bullish"
+        },
+        {
+          "text": "退出测试版（11/18）：Solana在Breakpoint大会上正式移除\"beta\"标签，SOL价格当日上涨7%至$75.12，跑赢BTC和ETH",
+          "direction": "bullish"
+        },
+        {
+          "text": "CoinShares减持（11/18）：CoinShares出售全部ETH持仓，并将SOL持仓减半，用于股票回购",
+          "direction": "bearish"
+        }
+      ],
+      "report_dir": "SOL-USD_20261129_092928",
+      "updated_at": "2026-11-29T17:18:22+08:00"
+    }
+  ],
+  "history": {
+    "BTC": [
+      {
+        "date": "2026-11-18",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 64017.65
+      },
+      {
+        "date": "2026-11-19",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 63133.5
+      },
+      {
+        "date": "2026-11-19",
+        "slot": "15:00",
+        "verdict": "Sell",
+        "price": 63642.18
+      },
+      {
+        "date": "2026-11-19",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 63833.7
+      },
+      {
+        "date": "2026-11-20",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 62093.83
+      },
+      {
+        "date": "2026-11-20",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 61487.11
+      },
+      {
+        "date": "2026-11-21",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 58919.89
+      },
+      {
+        "date": "2026-11-21",
+        "slot": "15:00",
+        "verdict": "Reduce",
+        "price": 57972.33
+      },
+      {
+        "date": "2026-11-21",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 58747.17
+      },
+      {
+        "date": "2026-11-22",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 60062.93
+      },
+      {
+        "date": "2026-11-22",
+        "slot": "15:00",
+        "verdict": "Overweight",
+        "price": 59035.0
+      },
+      {
+        "date": "2026-11-22",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 60769.0
+      },
+      {
+        "date": "2026-11-23",
+        "slot": "09:00",
+        "verdict": "Hold",
+        "price": 61236.84
+      },
+      {
+        "date": "2026-11-23",
+        "slot": "15:00",
+        "verdict": "Sell",
+        "price": 61445.99
+      },
+      {
+        "date": "2026-11-23",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 61305.0
+      },
+      {
+        "date": "2026-11-24",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 61217.2
+      },
+      {
+        "date": "2026-11-24",
+        "slot": "15:00",
+        "verdict": "Reduce",
+        "price": 60447.71
+      },
+      {
+        "date": "2026-11-24",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 60352.98
+      },
+      {
+        "date": "2026-11-25",
+        "slot": "09:00",
+        "verdict": "Overweight",
+        "price": 59542.47
+      },
+      {
+        "date": "2026-11-25",
+        "slot": "15:00",
+        "verdict": "Reduce",
+        "price": 59167.32
+      },
+      {
+        "date": "2026-11-25",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 58647.0
+      },
+      {
+        "date": "2026-11-26",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 60459.21
+      },
+      {
+        "date": "2026-11-26",
+        "slot": "15:00",
+        "verdict": "Reduce",
+        "price": 60487.0
+      },
+      {
+        "date": "2026-11-26",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 60784.59
+      },
+      {
+        "date": "2026-11-27",
+        "slot": "09:00",
+        "verdict": "Hold",
+        "price": 60599.86
+      },
+      {
+        "date": "2026-11-27",
+        "slot": "15:00",
+        "verdict": "Reduce",
+        "price": 61629.78
+      },
+      {
+        "date": "2026-11-27",
+        "slot": "21:00",
+        "verdict": "Hold",
+        "price": 61521.84
+      },
+      {
+        "date": "2026-11-28",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 59836
+      },
+      {
+        "date": "2026-11-28",
+        "slot": "21:00",
+        "verdict": "Hold",
+        "price": 59173
+      },
+      {
+        "date": "2026-11-29",
+        "slot": "09:00",
+        "verdict": "Hold",
+        "price": 59174.69
+      }
+    ],
+    "ETH": [
+      {
+        "date": "2026-11-19",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1786.41
+      },
+      {
+        "date": "2026-11-19",
+        "slot": "15:00",
+        "verdict": "Reduce",
+        "price": 1800.8
+      },
+      {
+        "date": "2026-11-19",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 1805.4
+      },
+      {
+        "date": "2026-11-20",
+        "slot": "09:00",
+        "verdict": "Hold",
+        "price": 1759.81
+      },
+      {
+        "date": "2026-11-20",
+        "slot": "15:00",
+        "verdict": "Sell",
+        "price": 1745.28
+      },
+      {
+        "date": "2026-11-20",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 1738.9
+      },
+      {
+        "date": "2026-11-21",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1618.59
+      },
+      {
+        "date": "2026-11-21",
+        "slot": "15:00",
+        "verdict": "Reduce",
+        "price": 1634.14
+      },
+      {
+        "date": "2026-11-21",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 1664.96
+      },
+      {
+        "date": "2026-11-22",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1681.29
+      },
+      {
+        "date": "2026-11-22",
+        "slot": "15:00",
+        "verdict": "Hold",
+        "price": 1659.06
+      },
+      {
+        "date": "2026-11-22",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 1702.07
+      },
+      {
+        "date": "2026-11-23",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1711.03
+      },
+      {
+        "date": "2026-11-23",
+        "slot": "15:00",
+        "verdict": "Overweight",
+        "price": 1722.56
+      },
+      {
+        "date": "2026-11-23",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 1721.0
+      },
+      {
+        "date": "2026-11-24",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 1713.55
+      },
+      {
+        "date": "2026-11-24",
+        "slot": "15:00",
+        "verdict": "Sell",
+        "price": 1698.0
+      },
+      {
+        "date": "2026-11-24",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 1702.0
+      },
+      {
+        "date": "2026-11-25",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1664.84
+      },
+      {
+        "date": "2026-11-25",
+        "slot": "15:00",
+        "verdict": "Sell",
+        "price": 1660.83
+      },
+      {
+        "date": "2026-11-25",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 1645.14
+      },
+      {
+        "date": "2026-11-26",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1697.2
+      },
+      {
+        "date": "2026-11-26",
+        "slot": "15:00",
+        "verdict": "Sell",
+        "price": 1684.0
+      },
+      {
+        "date": "2026-11-26",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 1705.0
+      },
+      {
+        "date": "2026-11-27",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1700.01
+      },
+      {
+        "date": "2026-11-27",
+        "slot": "15:00",
+        "verdict": "Reduce",
+        "price": 1732.74
+      },
+      {
+        "date": "2026-11-27",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 1720.66
+      },
+      {
+        "date": "2026-11-28",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1665.01
+      },
+      {
+        "date": "2026-11-28",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 1646.02
+      },
+      {
+        "date": "2026-11-29",
+        "slot": "09:00",
+        "verdict": "Hold",
+        "price": 1639.75
+      }
+    ],
+    "SOL": [
+      {
+        "date": "2026-11-19",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 73.51
+      },
+      {
+        "date": "2026-11-19",
+        "slot": "15:00",
+        "verdict": "Reduce",
+        "price": 74.29
+      },
+      {
+        "date": "2026-11-19",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 74.89
+      },
+      {
+        "date": "2026-11-20",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 73.07
+      },
+      {
+        "date": "2026-11-20",
+        "slot": "15:00",
+        "verdict": "Reduce",
+        "price": 72.58
+      },
+      {
+        "date": "2026-11-20",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 70.79
+      },
+      {
+        "date": "2026-11-21",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 68.91
+      },
+      {
+        "date": "2026-11-21",
+        "slot": "15:00",
+        "verdict": "Reduce",
+        "price": 67.74
+      },
+      {
+        "date": "2026-11-21",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 69.49
+      },
+      {
+        "date": "2026-11-22",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 70.29
+      },
+      {
+        "date": "2026-11-22",
+        "slot": "15:00",
+        "verdict": "Reduce",
+        "price": 69.04
+      },
+      {
+        "date": "2026-11-22",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 69.99
+      },
+      {
+        "date": "2026-11-23",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 70.7
+      },
+      {
+        "date": "2026-11-23",
+        "slot": "15:00",
+        "verdict": "Sell",
+        "price": 72.11
+      },
+      {
+        "date": "2026-11-23",
+        "slot": "21:00",
+        "verdict": "Hold",
+        "price": 72.22
+      },
+      {
+        "date": "2026-11-24",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 72.33
+      },
+      {
+        "date": "2026-11-24",
+        "slot": "15:00",
+        "verdict": "Reduce",
+        "price": 71.69
+      },
+      {
+        "date": "2026-11-24",
+        "slot": "21:00",
+        "verdict": "Hold",
+        "price": 70.02
+      },
+      {
+        "date": "2026-11-25",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 69.49
+      },
+      {
+        "date": "2026-11-25",
+        "slot": "15:00",
+        "verdict": "Reduce",
+        "price": 68.89
+      },
+      {
+        "date": "2026-11-25",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 67.79
+      },
+      {
+        "date": "2026-11-26",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 70.9
+      },
+      {
+        "date": "2026-11-26",
+        "slot": "15:00",
+        "verdict": "Sell",
+        "price": 70.94
+      },
+      {
+        "date": "2026-11-26",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 70.86
+      },
+      {
+        "date": "2026-11-27",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 71.38
+      },
+      {
+        "date": "2026-11-27",
+        "slot": "15:00",
+        "verdict": "Sell",
+        "price": 72.96
+      },
+      {
+        "date": "2026-11-27",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 73.14
+      },
+      {
+        "date": "2026-11-28",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 71.93
+      },
+      {
+        "date": "2026-11-28",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 70.63
+      },
+      {
+        "date": "2026-11-29",
+        "slot": "09:00",
+        "verdict": "Hold",
+        "price": 70.31
+      }
+    ]
+  }
+}
