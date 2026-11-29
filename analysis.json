@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T17:18:22+08:00",
+  "generated_at": "2026-11-29T18:28:41+08:00",
   "round_label": "2026-11-29 09:00",
   "round_date": "2026-11-29",
   "slot": "09:00",
@@ -57,23 +57,31 @@
       "drivers": [
         {
           "text": "11月美国现货比特币ETF累计净流出达53.9亿美元：打破了此前6月创下的45.1亿美元的月度纪录",
-          "direction": "bearish"
+          "direction": "bearish",
+          "date": "11月",
+          "url": null
         },
         {
           "text": "Morgan Stanley比特币信托逆势流入1.141亿美元：显示部分机构仍坚持布局",
-          "direction": "bullish"
+          "direction": "bullish",
+          "date": null,
+          "url": null
         },
         {
           "text": "瑞士推出首个现货比特币ETF：（由瑞士银行持有冷存储比特币支持，区别于以往债务证券结构的ETP），在欧洲市场获得一定关注，开盘首小时上涨0.6%",
-          "direction": "bullish"
+          "direction": "bullish",
+          "date": null,
+          "url": null
         },
         {
           "text": "比特币供给利润/亏损比率（7日均值）降至11年低点：被分析师解读为新的\"投降（capitulation）\"信号",
-          "direction": "bearish"
+          "direction": "bearish",
+          "date": null,
+          "url": null
         }
       ],
       "report_dir": "BTC-USD_20261129_090640",
-      "updated_at": "2026-11-29T17:18:22+08:00"
+      "updated_at": "2026-11-29T18:28:41+08:00"
     },
     {
       "coin": "ETH",
@@ -119,23 +127,31 @@
       "drivers": [
         {
           "text": "美联储利率及预期：根据 FRED 数据，截至 2026 年 10 月，联邦基金有效利率（FEDFUNDS）维持在 3.88% 左右",
-          "direction": "bearish"
+          "direction": "bearish",
+          "date": "2026 年 10 月",
+          "url": null
         },
         {
           "text": "美国国债收益率：10年期国债收益率（DGS10）在 2026 年 11 月下旬报 4.85%",
-          "direction": "bearish"
+          "direction": "bearish",
+          "date": "2026 年 11 月",
+          "url": null
         },
         {
           "text": "Glamsterdam 升级蓄势待发",
-          "direction": "bullish"
+          "direction": "bullish",
+          "date": "2026 年 11 月 27 日",
+          "url": null
         },
         {
           "text": "安全团队加码与抗量子/AI威胁",
-          "direction": "neutral"
+          "direction": "neutral",
+          "date": null,
+          "url": null
         }
       ],
       "report_dir": "ETH-USD_20261129_091733",
-      "updated_at": "2026-11-29T17:18:22+08:00"
+      "updated_at": "2026-11-29T18:28:41+08:00"
     },
     {
       "coin": "SOL",
@@ -182,23 +198,31 @@
       "drivers": [
         {
           "text": "日本金融巨头入局（11/25）：日本SBI和SMFG（三井住友金融集团）宣布成立 Solana 合资企业（SBI Solana Global）",
-          "direction": "bullish"
+          "direction": "bullish",
+          "date": "11/25",
+          "url": null
         },
         {
           "text": "Zelle采用Solana（11/16）：美国支付巨头Zelle选择Solana作为其ZelleUSD稳定币和国际支付的基础网络，并引入机密转账功能",
-          "direction": "bullish"
+          "direction": "bullish",
+          "date": "11/16",
+          "url": null
         },
         {
           "text": "退出测试版（11/18）：Solana在Breakpoint大会上正式移除\"beta\"标签，SOL价格当日上涨7%至$75.12，跑赢BTC和ETH",
-          "direction": "bullish"
+          "direction": "bullish",
+          "date": "11/18",
+          "url": null
         },
         {
           "text": "CoinShares减持（11/18）：CoinShares出售全部ETH持仓，并将SOL持仓减半，用于股票回购",
-          "direction": "bearish"
+          "direction": "bearish",
+          "date": "11/18",
+          "url": null
         }
       ],
       "report_dir": "SOL-USD_20261129_092928",
-      "updated_at": "2026-11-29T17:18:22+08:00"
+      "updated_at": "2026-11-29T18:28:41+08:00"
     }
   ],
   "history": {
