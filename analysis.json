@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:31:09+08:00",
+  "generated_at": "2026-11-30T16:06:37+08:00",
   "round_label": "2026-11-30 09:00",
   "round_date": "2026-11-30",
   "slot": "09:00",
@@ -56,21 +56,27 @@
           "url": null
         },
         {
-          "text": "$59,000：报价 $58,989.10，当日下跌 1.66%（2026-11-30 07:07，PANews）",
-          "direction": "bearish",
-          "date": "2026-11-30 07:07",
-          "url": null
-        },
-        {
-          "text": "抛售的持续性异常严重",
-          "direction": "bearish",
-          "date": null,
+          "text": "俄罗斯转向受监管加密交易：说明西方制裁正在奏效，莫斯科交易所计划推出加密产品（2026-11-30 08:09，PANews）",
+          "direction": "bullish",
+          "date": "2026-11-30 08:09",
           "url": null
         },
         {
           "text": "$57.8亿 资金净流出：长期持有者加速将BTC转入交易所（2026-11-30 07:14，BeInCrypto）",
           "direction": "bearish",
           "date": "2026-11-30 07:14",
+          "url": null
+        },
+        {
+          "text": "$59,000：报价 $58,989.10，当日下跌 1.66%（2026-11-30 07:07，PANews）",
+          "direction": "bearish",
+          "date": "2026-11-30 07:07",
+          "url": null
+        },
+        {
+          "text": "比特币可能已见底：并预测到2030年可达$400,000（2026-11-30 06:09，Crypto Briefing）",
+          "direction": "bearish",
+          "date": "2026-11-30 06:09",
           "url": null
         },
         {
@@ -86,14 +92,14 @@
           "url": null
         },
         {
-          "text": "\"2026年美联储不降息\"的概率高达99%：而多次降息的概率全部为0%",
-          "direction": "neutral",
-          "date": null,
+          "text": "10年期美债收益率：最新为 4.85%，虽从10月初5.31%的高位回落，但整体维持在5%附近的紧缩区间",
+          "direction": "bearish",
+          "date": "10月",
           "url": null
         },
         {
-          "text": "10年期美债收益率：最新为 4.85%，虽从10月初5.31%的高位回落，但整体维持在5%附近的紧缩区间",
-          "direction": "bearish",
+          "text": "VIX波动率指数：从10月初的15.31飙升至11月下旬的26.8，期间最高触及35.89，飙升63.5%",
+          "direction": "neutral",
           "date": "10月",
           "url": null
         },
@@ -102,16 +108,10 @@
           "direction": "bearish",
           "date": "9月",
           "url": null
-        },
-        {
-          "text": "通胀仍在回升：这是美联储维持高利率甚至加息的核心原因",
-          "direction": "bullish",
-          "date": null,
-          "url": null
         }
       ],
       "report_dir": "BTC-USD_20261130_091259",
-      "updated_at": "2026-11-30T15:31:09+08:00"
+      "updated_at": "2026-11-30T16:06:37+08:00"
     },
     {
       "coin": "ETH",
@@ -150,51 +150,39 @@
       },
       "drivers": [
         {
-          "text": "核心PCE：年同比上涨3.10%（10月），虽略低于CPI但仍高于美联储2%目标",
-          "direction": "bullish",
-          "date": "10月",
-          "url": null
-        },
-        {
-          "text": "2026年美联储不会降息：（Polymarket概率99%），货币政策将维持紧缩",
-          "direction": "bearish",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "联邦基金利率：3.88%（10月），从9月起回升（此前为3.63%），显示美联储在通胀顽固下重新转鹰",
-          "direction": "bullish",
-          "date": "10月",
-          "url": null
-        },
-        {
-          "text": "10年期美债收益率：4.85%（11月25日），较一年前4.09%大幅上升18.6%，虽然近期从5.15%高点回落",
-          "direction": "neutral",
-          "date": "11月25日",
-          "url": null
-        },
-        {
-          "text": "收益率曲线：（10Y-2Y）：0.25%，正值但显著平坦化（一年前为0.55%），预示未来经济放缓风险",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "VIX指数：飙升至26.8（11月26日），较一年前17.24大涨55%",
-          "direction": "neutral",
-          "date": "11月26日",
-          "url": null
-        },
-        {
-          "text": "2026年底衰退概率仅3%：但2027年底衰退概率升至36%（1周内+3.5pp），经济放缓风险正在积累",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
           "text": "休眠5年鲸鱼苏醒：（2026-11-30 08:14）：一个沉寂5年的ETH\"鲸鱼\"将5,000 ETH（约$830万）转入Kraken交易所钱包，疑似准备卖出",
           "direction": "neutral",
           "date": "2026-11-30 08:14",
+          "url": null
+        },
+        {
+          "text": "俄罗斯转向加密支付：（2026-11-30 08:09）：拉脱维亚FIU称西方制裁促使俄罗斯转向受监管加密交易",
+          "direction": "bullish",
+          "date": "2026-11-30 08:09",
+          "url": null
+        },
+        {
+          "text": "AI与量子安全升级：（2026-11-30 07:10）：Cointelegraph报道，市场传闻AI模型即将突破Lattice/RSA密码学",
+          "direction": "bearish",
+          "date": "2026-11-30 07:10",
+          "url": null
+        },
+        {
+          "text": "Wintermute重仓做空：（2026-11-29 23:44）：做市商Wintermute在Hyperliquid持有约$1.42亿仓位，其中空头约$1.32亿",
+          "direction": "neutral",
+          "date": "2026-11-29 23:44",
+          "url": null
+        },
+        {
+          "text": "合约清算激增：（2026-11-29 23:30）：过去24小时加密合约清算$2.46亿（多头$1.41亿+空头$1.05亿），其中ETH清算$6,554.6万，多空双杀",
+          "direction": "neutral",
+          "date": "2026-11-29 23:30",
+          "url": null
+        },
+        {
+          "text": "Tornado Cash撤出：（2026-11-29 23:12）：1,700 ETH（约$282万）从Tornado Cash撤出转入多签钱包，持有人不明，可能引发抛售担忧",
+          "direction": "bearish",
+          "date": "2026-11-29 23:12",
           "url": null
         },
         {
@@ -204,14 +192,26 @@
           "url": null
         },
         {
-          "text": "Tornado Cash撤出：（2026-11-29 23:12）：1,700 ETH（约$282万）从Tornado Cash撤出转入多签钱包，持有人不明，可能引发抛售担忧",
-          "direction": "bearish",
-          "date": "2026-11-29 23:12",
+          "text": "@CryptoTony__：（2026-11-29 16:25）：该交易员表示\"希望今天以太坊能再跌一段（下探）\"，反映短线交易者仍持偏空预期",
+          "direction": "neutral",
+          "date": "2026-11-29 16:25",
+          "url": "https://x.com/CryptoTony__/status/2126955573174550819/photo/1"
+        },
+        {
+          "text": "VIX指数：飙升至26.8（11月26日），较一年前17.24大涨55%",
+          "direction": "neutral",
+          "date": "11月26日",
+          "url": null
+        },
+        {
+          "text": "10年期美债收益率：4.85%（11月25日），较一年前4.09%大幅上升18.6%，虽然近期从5.15%高点回落",
+          "direction": "neutral",
+          "date": "11月25日",
           "url": null
         }
       ],
       "report_dir": "ETH-USD_20261130_092159",
-      "updated_at": "2026-11-30T15:31:09+08:00"
+      "updated_at": "2026-11-30T16:06:37+08:00"
     },
     {
       "coin": "SOL",
@@ -252,21 +252,51 @@
       },
       "drivers": [
         {
-          "text": "CPI（消费者价格指数）：2026年10月录得337.476，同比上涨3.82%（过去一年从325.063升至337.476）",
-          "direction": "bullish",
-          "date": "2026年10月",
+          "text": "USDC大规模增发：（2026-11-30 08:05，PANews）：USDC Treasury在Solana上新增发2.5亿美元USDC",
+          "direction": "neutral",
+          "date": "2026-11-30 08:05",
           "url": null
         },
         {
-          "text": "核心PCE：2026年10月录得131.312，同比上涨3.10%，同样显示通胀粘性，且已从127.363显著走高",
-          "direction": "bullish",
-          "date": "2026年10月",
+          "text": "长期市值展望：（2026-11-30 06:17，24/7 Wall St.）：讨论Solana市值能否在2030年前超越XRP，长期叙事积极但属远期推测",
+          "direction": "neutral",
+          "date": "2026-11-30 06:17",
           "url": null
         },
         {
-          "text": "联邦基金利率：最新为3.88%（2026年10月），在过去一年中从年初的3.64%附近回升至3.88%",
-          "direction": "bearish",
-          "date": "2026年10月",
+          "text": "Wintermute大规模做空：（2026-11-29 23:44，PANews）：做市商Wintermute在Hyperliquid上持有约1.42亿美元头寸",
+          "direction": "neutral",
+          "date": "2026-11-29 23:44",
+          "url": null
+        },
+        {
+          "text": "三星钱包集成：（2026-11-29 23:09，The Defiant）：Samsung Wallet支持Solana和Sui上的USDC，这是Solana主流采用的重要里程碑",
+          "direction": "bullish",
+          "date": "2026-11-29 23:09",
+          "url": null
+        },
+        {
+          "text": "Solana ETF对比：（2026-11-29 21:55，CryptoPotato）：XRP ETF在投资者需求回升中\"逆势抵御看跌趋势\"",
+          "direction": "bullish",
+          "date": "2026-11-29 21:55",
+          "url": null
+        },
+        {
+          "text": "Solana联合创始人Yakovenko的金融愿景：（2026-11-29 19:00，U.Today）：提出以公钥密码学对抗AI假身份，推广Solana作为全球金融基础设施",
+          "direction": "neutral",
+          "date": "2026-11-29 19:00",
+          "url": null
+        },
+        {
+          "text": "Anza主网验证者紧急升级：（2026-11-28 15:34，NewsBTC & 2026-11-28 07:37",
+          "direction": "bullish",
+          "date": "2026-11-28 15:34",
+          "url": null
+        },
+        {
+          "text": "价格分析：（2026-11-28 08:01，U.Today）：SOL、HYPE和FET尝试反弹，但\"弱日线图与附近阻力位使得回升未获确认\"",
+          "direction": "bullish",
+          "date": "2026-11-28 08:01",
           "url": null
         },
         {
@@ -276,44 +306,14 @@
           "url": null
         },
         {
-          "text": "收益率曲线（10Y-2Y）：最新0.25%，较一年前0.55%大幅收窄，接近扁平化，暗示经济增长预期降温，但仍未倒挂",
-          "direction": "bullish",
-          "date": null,
-          "url": null
-        },
-        {
           "text": "VIX波动率指数：最新26.8，较一年前的17.24大幅上升55.45%",
           "direction": "bearish",
           "date": "11月",
           "url": null
-        },
-        {
-          "text": "欧元兑美元：1.0981，过去一年下跌5.52%，美元保持强势",
-          "direction": "bearish",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "Fed利率路径：Polymarket显示2026年\"零次降息\"的概率高达99%（$9.93M成交量），这基本排除了年内任何降息可能",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "衰退概率：美国2026年底前衰退概率仅3%；但2027年底前衰退概率达36%（一周内+3.5pp），显示市场对未来一年经济放缓的担忧在升温",
-          "direction": "bearish",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "总加密市值：Polymarket显示\"总加密市值跌至2万亿美元\"的概率为46%（一周-20pp），\"触及3.75万亿\"概率仅2%，\"触及4万亿\"仅1%",
-          "direction": "neutral",
-          "date": null,
-          "url": null
         }
       ],
       "report_dir": "SOL-USD_20261130_093126",
-      "updated_at": "2026-11-30T15:31:09+08:00"
+      "updated_at": "2026-11-30T16:06:37+08:00"
     }
   ],
   "history": {
