@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T14:56:03+08:00",
+  "generated_at": "2026-11-30T15:31:09+08:00",
   "round_label": "2026-11-30 09:00",
   "round_date": "2026-11-30",
   "slot": "09:00",
@@ -72,10 +72,46 @@
           "direction": "bearish",
           "date": "2026-11-30 07:14",
           "url": null
+        },
+        {
+          "text": "9分（\"极度恐惧\"）",
+          "direction": "bullish",
+          "date": "2026-11-29 10:30",
+          "url": "https://x.com/coinbureau/status/2126866236315152668）"
+        },
+        {
+          "text": "联邦基金利率：升至 3.88%（2026年10月），此前为3.75%，实际上涨了13个基点",
+          "direction": "bullish",
+          "date": "2026年10月",
+          "url": null
+        },
+        {
+          "text": "\"2026年美联储不降息\"的概率高达99%：而多次降息的概率全部为0%",
+          "direction": "neutral",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "10年期美债收益率：最新为 4.85%，虽从10月初5.31%的高位回落，但整体维持在5%附近的紧缩区间",
+          "direction": "bearish",
+          "date": "10月",
+          "url": null
+        },
+        {
+          "text": "收益率曲线：（10Y-2Y）为 0.25%，持续走平，从9月的0.40%收窄——收益率曲线趋于平坦反映市场对增长前景的担忧",
+          "direction": "bearish",
+          "date": "9月",
+          "url": null
+        },
+        {
+          "text": "通胀仍在回升：这是美联储维持高利率甚至加息的核心原因",
+          "direction": "bullish",
+          "date": null,
+          "url": null
         }
       ],
       "report_dir": "BTC-USD_20261130_091259",
-      "updated_at": "2026-11-30T14:56:03+08:00"
+      "updated_at": "2026-11-30T15:31:09+08:00"
     },
     {
       "coin": "ETH",
@@ -136,10 +172,46 @@
           "direction": "neutral",
           "date": "11月25日",
           "url": null
+        },
+        {
+          "text": "收益率曲线：（10Y-2Y）：0.25%，正值但显著平坦化（一年前为0.55%），预示未来经济放缓风险",
+          "direction": "neutral",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "VIX指数：飙升至26.8（11月26日），较一年前17.24大涨55%",
+          "direction": "neutral",
+          "date": "11月26日",
+          "url": null
+        },
+        {
+          "text": "2026年底衰退概率仅3%：但2027年底衰退概率升至36%（1周内+3.5pp），经济放缓风险正在积累",
+          "direction": "neutral",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "休眠5年鲸鱼苏醒：（2026-11-30 08:14）：一个沉寂5年的ETH\"鲸鱼\"将5,000 ETH（约$830万）转入Kraken交易所钱包，疑似准备卖出",
+          "direction": "neutral",
+          "date": "2026-11-30 08:14",
+          "url": null
+        },
+        {
+          "text": "巨鲸退出质押：（2026-11-29 21:10）：某ETH鲸鱼退出11,106 ETH质押，面临约$2500万亏损质疑，进一步增加流通盘压力",
+          "direction": "neutral",
+          "date": "2026-11-29 21:10",
+          "url": null
+        },
+        {
+          "text": "Tornado Cash撤出：（2026-11-29 23:12）：1,700 ETH（约$282万）从Tornado Cash撤出转入多签钱包，持有人不明，可能引发抛售担忧",
+          "direction": "bearish",
+          "date": "2026-11-29 23:12",
+          "url": null
         }
       ],
       "report_dir": "ETH-USD_20261130_092159",
-      "updated_at": "2026-11-30T14:56:03+08:00"
+      "updated_at": "2026-11-30T15:31:09+08:00"
     },
     {
       "coin": "SOL",
@@ -202,10 +274,46 @@
           "direction": "neutral",
           "date": "11月25日",
           "url": null
+        },
+        {
+          "text": "收益率曲线（10Y-2Y）：最新0.25%，较一年前0.55%大幅收窄，接近扁平化，暗示经济增长预期降温，但仍未倒挂",
+          "direction": "bullish",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "VIX波动率指数：最新26.8，较一年前的17.24大幅上升55.45%",
+          "direction": "bearish",
+          "date": "11月",
+          "url": null
+        },
+        {
+          "text": "欧元兑美元：1.0981，过去一年下跌5.52%，美元保持强势",
+          "direction": "bearish",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "Fed利率路径：Polymarket显示2026年\"零次降息\"的概率高达99%（$9.93M成交量），这基本排除了年内任何降息可能",
+          "direction": "neutral",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "衰退概率：美国2026年底前衰退概率仅3%；但2027年底前衰退概率达36%（一周内+3.5pp），显示市场对未来一年经济放缓的担忧在升温",
+          "direction": "bearish",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "总加密市值：Polymarket显示\"总加密市值跌至2万亿美元\"的概率为46%（一周-20pp），\"触及3.75万亿\"概率仅2%，\"触及4万亿\"仅1%",
+          "direction": "neutral",
+          "date": null,
+          "url": null
         }
       ],
       "report_dir": "SOL-USD_20261130_093126",
-      "updated_at": "2026-11-30T14:56:03+08:00"
+      "updated_at": "2026-11-30T15:31:09+08:00"
     }
   ],
   "history": {
