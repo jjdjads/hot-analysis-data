@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T09:33:28+08:00",
+  "generated_at": "2026-11-30T10:25:49+08:00",
   "round_label": "2026-11-30 09:00",
   "round_date": "2026-11-30",
   "slot": "09:00",
@@ -19,7 +19,7 @@
       "verdict": "Sell",
       "verdict_zh": "卖出",
       "rating_raw": "Sell",
-      "price": null,
+      "price": 58989,
       "currency": "USD",
       "stop": null,
       "stop_note": "无单一硬止损",
@@ -29,7 +29,7 @@
       "resistance": [],
       "ma50": 73321.85,
       "ma200": 71609.32,
-      "rsi": null,
+      "rsi": 29.81,
       "horizon": null,
       "triggers": [
         {
@@ -46,7 +46,7 @@
         "prev_verdict": "Sell",
         "prev_price": 58914.18,
         "verdict_changed": false,
-        "price_change_pct": null
+        "price_change_pct": 0.13
       },
       "drivers": [
         {
@@ -75,7 +75,7 @@
         }
       ],
       "report_dir": "BTC-USD_20261130_091259",
-      "updated_at": "2026-11-30T09:33:28+08:00"
+      "updated_at": "2026-11-30T10:25:49+08:00"
     },
     {
       "coin": "ETH",
@@ -139,7 +139,7 @@
         }
       ],
       "report_dir": "ETH-USD_20261130_092159",
-      "updated_at": "2026-11-30T09:33:28+08:00"
+      "updated_at": "2026-11-30T10:25:49+08:00"
     },
     {
       "coin": "SOL",
@@ -147,7 +147,7 @@
       "verdict": "Hold",
       "verdict_zh": "持有",
       "rating_raw": "Hold",
-      "price": null,
+      "price": 71.52,
       "currency": "USD",
       "stop": null,
       "stop_note": "无单一硬止损",
@@ -165,7 +165,7 @@
         "prev_verdict": "Reduce",
         "prev_price": 71.55,
         "verdict_changed": true,
-        "price_change_pct": null
+        "price_change_pct": -0.04
       },
       "drivers": [
         {
@@ -194,7 +194,7 @@
         }
       ],
       "report_dir": "SOL-USD_20261130_093126",
-      "updated_at": "2026-11-30T09:33:28+08:00"
+      "updated_at": "2026-11-30T10:25:49+08:00"
     }
   ],
   "history": {
@@ -377,7 +377,7 @@
         "date": "2026-11-30",
         "slot": "09:00",
         "verdict": "Sell",
-        "price": null
+        "price": 58989
       }
     ],
     "ETH": [
@@ -741,7 +741,7 @@
         "date": "2026-11-30",
         "slot": "09:00",
         "verdict": "Hold",
-        "price": null
+        "price": 71.52
       }
     ]
   }
