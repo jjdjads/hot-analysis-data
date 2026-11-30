@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T10:25:49+08:00",
+  "generated_at": "2026-11-30T14:56:03+08:00",
   "round_label": "2026-11-30 09:00",
   "round_date": "2026-11-30",
   "slot": "09:00",
@@ -75,7 +75,7 @@
         }
       ],
       "report_dir": "BTC-USD_20261130_091259",
-      "updated_at": "2026-11-30T10:25:49+08:00"
+      "updated_at": "2026-11-30T14:56:03+08:00"
     },
     {
       "coin": "ETH",
@@ -139,7 +139,7 @@
         }
       ],
       "report_dir": "ETH-USD_20261130_092159",
-      "updated_at": "2026-11-30T10:25:49+08:00"
+      "updated_at": "2026-11-30T14:56:03+08:00"
     },
     {
       "coin": "SOL",
@@ -150,16 +150,27 @@
       "price": 71.52,
       "currency": "USD",
       "stop": null,
-      "stop_note": "无单一硬止损",
+      "stop_note": "无单一硬止损；触发式减仓：日线收盘跌破 $68.00 下调",
       "target": null,
       "target_note": "无目标价",
-      "support": [],
+      "support": [
+        68.0
+      ],
       "resistance": [],
-      "ma50": null,
-      "ma200": null,
-      "rsi": null,
+      "ma50": 88.98,
+      "ma200": 87.54,
+      "rsi": 35.6,
       "horizon": "等待方向确认，约2–4周",
-      "triggers": [],
+      "triggers": [
+        {
+          "condition": "日线收盘放量（近5日均量1.3倍以上）站稳 $74.50",
+          "action": "上调"
+        },
+        {
+          "condition": "日线收盘跌破 $68.00",
+          "action": "下调"
+        }
+      ],
       "change_vs_prev": {
         "prev_round_label": "2026-11-29 21:00",
         "prev_verdict": "Reduce",
@@ -194,7 +205,7 @@
         }
       ],
       "report_dir": "SOL-USD_20261130_093126",
-      "updated_at": "2026-11-30T10:25:49+08:00"
+      "updated_at": "2026-11-30T14:56:03+08:00"
     }
   ],
   "history": {
