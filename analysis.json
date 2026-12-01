@@ -1,223 +1,213 @@
 {
-  "generated_at": "2026-11-30T22:17:10+08:00",
-  "round_label": "2026-11-30 21:00",
-  "round_date": "2026-11-30",
-  "slot": "21:00",
+  "generated_at": "2026-12-01T10:30:48+08:00",
+  "round_label": "2026-12-01 09:00",
+  "round_date": "2026-12-01",
+  "slot": "09:00",
   "source": "TradingAgents trio（市场/情绪/新闻三分析师 + 辩论）",
   "disclaimer": "研究分析，仅供参考，不构成投资建议",
   "macro": {
     "fed_funds": 3.88,
-    "treasury_10y": 4.85,
+    "treasury_10y": 4.94,
     "zero_cut_prob_pct": 99,
-    "vix": 26.8,
-    "btc_etf_nov_netflow_usd_billion": null
+    "vix": 24,
+    "btc_etf_nov_netflow_usd_billion": -5.78
   },
   "coins": [
     {
       "coin": "BTC",
       "symbol": "BTC-USD",
-      "verdict": "Sell",
-      "verdict_zh": "卖出",
-      "rating_raw": "Sell",
-      "price": 59546,
+      "verdict": "Hold",
+      "verdict_zh": "持有",
+      "rating_raw": "Hold",
+      "price": 59464.57,
       "currency": "USD",
       "stop": null,
-      "stop_note": "无单一硬止损",
+      "stop_note": "无单一硬止损；触发式减仓：空头确认需满足“收盘跌破 $54526.91 + MACD 重新转负 + 放量”，此时 评估极小仓位（<2%）的空头介入",
       "target": null,
       "target_note": "无目标价",
-      "support": [],
-      "resistance": [
-        60683
+      "support": [
+        54526.91
       ],
-      "ma50": 72836.13,
-      "ma200": 71501.03,
-      "rsi": 28.28,
+      "resistance": [],
+      "ma50": 72834.5,
+      "ma200": 71500.63,
+      "rsi": 28.12,
       "horizon": null,
       "triggers": [
         {
-          "condition": "BTC-USD 已显著超配",
-          "action": "应尽快降至总资产的 0–5%"
+          "condition": "持有大量多头",
+          "action": "需立即降低杠杆并缩减名义敞口，确保 2 倍 ATR（$5337.68）的回撤 ≤组合可承受风险"
         },
         {
-          "condition": "已低于该水平",
-          "action": "不新建多头，仅保留观察仓位"
+          "condition": "持有空头",
+          "action": "建议部分获利了结（兑现 50%-70% 利润），保留小仓位核心空头以应对可能的假突破，止损上移至 $60658.24（10 EMA）附近，而非保守派要求的过紧或激进派允许的过宽布林中轨"
         },
         {
-          "condition": "必须对残余 BTC-USD 多头进行保护",
-          "action": "仅允许极小仓位、有限损失的战术对冲，最大风险控制在总资产 0.5–1% 以内"
+          "condition": "此时",
+          "action": "建立 ≤组合 1.5% 新多仓"
+        },
+        {
+          "condition": "空头确认需满足“收盘跌破 $54526.91 + MACD 重新转负 + 放量”，此时",
+          "action": "评估极小仓位（<2%）的空头介入"
+        },
+        {
+          "condition": "有效跌破且宏观利空叠加",
+          "action": "无条件清仓多头"
         }
       ],
       "change_vs_prev": {
-        "prev_round_label": "2026-11-30 09:00",
+        "prev_round_label": "2026-11-30 21:00",
         "prev_verdict": "Sell",
-        "prev_price": 58989,
-        "verdict_changed": false,
-        "price_change_pct": 0.94
+        "prev_price": 59546,
+        "verdict_changed": true,
+        "price_change_pct": -0.14
       },
       "drivers": [
         {
-          "text": "10年期收益率冲高回落：从11月中旬的5.15%高点回落至4.85%，反映避险资金流，但绝对水平仍高",
+          "text": "Moscow Exchange and SPB Exchange to Launch Spot Crypto Trading on December 1：（PANews",
           "direction": "neutral",
-          "date": "11月",
+          "date": "2026-12-01 08:57",
           "url": null
         },
         {
-          "text": "多头因素：机构（Strategy/Strive）持续买入形成底部支撑；极度恐惧情绪(9/100)在历史上往往是中期底部的逆向信号（Coin Bureau指出6月类似情形后90天涨2",
+          "text": "Russia Opens Its Crypto Market With 6 Big Changes：（BeInCrypto",
           "direction": "neutral",
-          "date": "6月",
+          "date": "2026-12-01 08:35",
           "url": null
         },
         {
-          "text": "$62,257：（2026-11-30）",
+          "text": "Trump Media Repurchases $883.5M Notes With $450M Bitcoin-Collateralized Loan, Plans to Sel",
           "direction": "neutral",
-          "date": null,
+          "date": "2026-12-01 08:10",
           "url": null
         },
         {
-          "text": "波动率显著抬升：VIX从21升至26.8，11/20一度飙至35.89，反映市场对科技股（如AI板块\"AI Downturn\"）的担忧外溢",
+          "text": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features：（De",
+          "direction": "bullish",
+          "date": "2026-12-01 07:26",
+          "url": null
+        },
+        {
+          "text": "Bitcoin remains below $60,000 as ETF outflows and MSCI removal weigh：（Chosunbiz",
+          "direction": "neutral",
+          "date": "2026-12-01 07:48",
+          "url": null
+        },
+        {
+          "text": "Bitcoin Researchers Propose Quantum-Resistant Signatures That Preserve Wallet Features：（De",
+          "direction": "bullish",
+          "date": "2026-12-01 07:26",
+          "url": null
+        },
+        {
+          "text": "Could Buying Bitcoin Under $60,000 Set You Up for Life in 10 Years?：（24/7 Wall St.",
+          "direction": "neutral",
+          "date": "2026-12-01 07:09",
+          "url": null
+        },
+        {
+          "text": "Mercado Bitcoin restores more trading services after $49M hack：（Cointelegraph",
           "direction": "bearish",
-          "date": "11/20",
+          "date": "2026-12-01 06:37",
           "url": null
         },
         {
-          "text": "利率环境偏鹰：联邦基金利率3.88%，预测市场99%定价2026年全年无任何降息（Polymarket，\"no Fed rate cuts in 2026\" = 99%）",
+          "text": "Latest Bitcoin News – Future Outlook：（Tavily/CoinMarketCap",
           "direction": "neutral",
-          "date": null,
+          "date": "2026-11-29 21:00",
           "url": null
         },
         {
-          "text": "通胀顽固：核心PCE同比+3.10%，仍远高于2%目标，支持\"higher for longer\"的利率路径",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "波动率显著抬升：VIX从21升至26.8，11/20一度飙至35.89，反映市场对科技股（如AI板块\"AI Downturn\"）的担忧外溢",
+          "text": "Bitcoin sell-off driven by weak demand, forced liquidations: 21Shares：（Cointelegraph",
           "direction": "bearish",
-          "date": "11/20",
-          "url": null
-        },
-        {
-          "text": "衰退概率极低：Polymarket显示美国2026年底前衰退概率仅3%，经济基本面不至于崩塌，但利率与流动性是主要压制",
-          "direction": "bearish",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "Strategy（Michael Saylor）：（2026-11-30）：本周再次购入 1,195 BTC，约合$7,150万美元，延续长期买入势头",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "Strive：（2026-11-30）：8-K文件显示购入48 BTC，均价约$62,257，总持仓升至43,452 BTC",
-          "direction": "neutral",
-          "date": null,
+          "date": "2026-11-25 03:44",
           "url": null
         }
       ],
-      "report_dir": "BTC-USD_20261130_213652",
-      "updated_at": "2026-11-30T22:17:10+08:00"
+      "report_dir": "BTC-USD_20261201_092014",
+      "updated_at": "2026-12-01T10:30:48+08:00"
     },
     {
       "coin": "ETH",
       "symbol": "ETH-USD",
-      "verdict": "Overweight",
-      "verdict_zh": "增持",
-      "rating_raw": "Overweight",
-      "price": 1647.1,
+      "verdict": "Reduce",
+      "verdict_zh": "减持",
+      "rating_raw": "Underweight",
+      "price": 1657.03,
       "currency": "USD",
       "stop": null,
-      "stop_note": "无单一硬止损；触发式减仓：跌破 $1490 立即退出，不在更低位置机械补仓",
+      "stop_note": "无单一硬止损；触发式减仓：日内快速跌破1500且没有快速收回 应立即处理剩余核心仓位",
       "target": null,
       "target_note": "无目标价",
       "support": [
-        1490
+        1500
       ],
-      "resistance": [
-        1760
-      ],
-      "ma50": 2099.43,
-      "ma200": 2096.91,
-      "rsi": 28.09,
+      "resistance": [],
+      "ma50": 2099.63,
+      "ma200": 2096.96,
+      "rsi": 28.86,
       "horizon": null,
       "triggers": [
         {
-          "condition": "跌破 $1490",
-          "action": "立即退出，不在更低位置机械补仓"
+          "condition": "日内快速跌破1500且没有快速收回",
+          "action": "应立即处理剩余核心仓位"
+        },
+        {
+          "condition": "仍保留较大多头",
+          "action": "等待到1480才离场会把可控回撤放大成尾部风险"
+        },
+        {
+          "condition": "`ETH-USD` 跌破1500并伴随成交量放大",
+          "action": "仓位应降至标准配置的25%以下，甚至接近清零"
         }
       ],
       "change_vs_prev": {
-        "prev_round_label": "2026-11-30 09:00",
-        "prev_verdict": "Reduce",
-        "prev_price": 1662.76,
+        "prev_round_label": "2026-11-30 21:00",
+        "prev_verdict": "Overweight",
+        "prev_price": 1647.1,
         "verdict_changed": true,
-        "price_change_pct": -0.94
+        "price_change_pct": 0.6
       },
       "drivers": [
         {
-          "text": "Bitmine 增持 ETH：PANews 2026-11-30 21:34 报道，Bitmine（NYSE: BMNR）过去一周增持 7,640 ETH",
-          "direction": "bullish",
-          "date": "2026-11-30 21:34",
-          "url": null
-        },
-        {
-          "text": "23 万 BTC 暴露在交易所钱包：Crypto Briefing 2026-11-30 21:31 报道，230,000 BTC 位于暴露的交易所钱包中，三家平台持有大部分",
-          "direction": "neutral",
-          "date": "2026-11-30 21:31",
-          "url": null
-        },
-        {
-          "text": "CryptoQuant 报告：PANews 2026-11-30 21:20 报道，92.80% 的 BTC 和 94.20% 的 ETH 在标记的交易所储备中以冷钱包形式持有",
-          "direction": "neutral",
-          "date": "2026-11-30 21:20",
-          "url": null
-        },
-        {
-          "text": "Anthropic 即将发布加密分析结果：PANews 2026-11-30 21:02 报道",
-          "direction": "neutral",
-          "date": "2026-11-30 21:02",
-          "url": null
-        },
-        {
-          "text": "BlackRock 继续转出 ETH：PANews 2026-11-30 20:47 报道",
+          "text": "抛售压力：：链上数据显示，WLFI 战略储备钱包于 12 月 1 日抛售了 5,725 枚 ETH，用于偿还 Dolomite 上的债务",
           "direction": "bearish",
-          "date": "2026-11-30 20:47",
+          "date": "12 月 1 日",
           "url": null
         },
         {
-          "text": "WisdomTree 从 Flow Traders 接收 BTC 和 ETH：Crypto.News 2026-11-30 17:44 报道",
-          "direction": "neutral",
-          "date": "2026-11-30 17:44",
-          "url": null
-        },
-        {
-          "text": "Crypto Today：Google News Crypto 2026-11-30 17:21 报道，比特币面临进一步下跌风险，以太坊和 XRP 在 ETF 资金流出背景下盘整",
-          "direction": "bearish",
-          "date": "2026-11-30 17:21",
-          "url": null
-        },
-        {
-          "text": "当前 ETH 价格：根据 Fortune 2026-11-30 报道（21:15），以太坊价格在 11 月 30 日围绕约 $1,600 区间波动",
-          "direction": "neutral",
-          "date": "11 月 30 日",
-          "url": null
-        },
-        {
-          "text": "X 帖子（非新闻）：X post @deepcoin_news（https://x.com/deepcoin_news/status/2125105608437452940）",
+          "text": "市场情绪：：分析师预测 ETH-USD 可能在接下来的 6 周内持续疲软",
           "direction": "neutral",
           "date": null,
-          "url": "https://x.com/deepcoin_news/status/2125105608437452940）"
+          "url": null
         },
         {
-          "text": "市场情绪：恐惧与贪婪指数为 9（极度恐惧），VIX 从 10 月初的 ~15 上升至 11 月 26 日的 26.8，市场整体风险偏好下降",
+          "text": "宏观指标：：根据 FRED 数据，联邦基金有效利率（FEDFUNDS）保持在 3.88%",
           "direction": "neutral",
-          "date": "11 月 26 日",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "开发进度：：核心开发者确认将于 12 月 15 日进行“Glamsterdam”升级的 Hoodi 测试，这表明以太坊基础协议的演进仍在持续",
+          "direction": "bullish",
+          "date": "12 月 15 日",
+          "url": null
+        },
+        {
+          "text": "安全验证：：形式化验证公司 Sequent 完成了对 Vyper 编译器（vyper-hol）的机器检查正确性证明，这是生产环境编译器安全验证的一次突破，旨在提升智能合约的安全性",
+          "direction": "neutral",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "量子安全：：针对 Anthropic 的 Claude AI 在加密技术上的突破，研究人员表示目前的比特币和以太坊加密方案在可预见的未来依然安全",
+          "direction": "neutral",
+          "date": null,
           "url": null
         }
       ],
-      "report_dir": "ETH-USD_20261130_215244",
-      "updated_at": "2026-11-30T22:17:10+08:00"
+      "report_dir": "ETH-USD_20261201_093622",
+      "updated_at": "2026-12-01T10:30:48+08:00"
     },
     {
       "coin": "SOL",
@@ -225,126 +215,115 @@
       "verdict": "Reduce",
       "verdict_zh": "减持",
       "rating_raw": "Underweight",
-      "price": 70.55,
+      "price": 72.13,
       "currency": "USD",
       "stop": null,
-      "stop_note": "无单一硬止损；触发式减仓：偏鹰且价格放量跌破 64.91 跟随趋势进一步削减核心仓位",
+      "stop_note": "无单一硬止损；触发式减仓：收盘跌破 68.75 或出现 MACD 柱状图转负、ETF/机构端集中流出、租金减免回流形成集中卖压，则进一步减持或暂停多头策略",
       "target": null,
       "target_note": "无目标价",
       "support": [
-        64.91
+        68.75
       ],
       "resistance": [
-        71.3,
-        72.78
+        71.357
       ],
-      "ma50": 88.16,
-      "ma200": 87.43,
-      "rsi": null,
+      "ma50": 88.19,
+      "ma200": 87.44,
+      "rsi": 37.35,
       "horizon": null,
       "triggers": [
         {
-          "condition": "高于基准",
-          "action": "削减超额部分的 25%–35%"
+          "condition": "caller 目前超配 SOL-USD",
+          "action": "先将净敞口降低 20%-30%，严重超配者降至标准配置的 30%-40%"
         },
         {
-          "condition": "已处于基准附近",
-          "action": "不再恐慌性砍仓），同时保留 35%–45% 现金以覆盖 12 月 9 日 FOMC 事件风险"
+          "condition": "caller 已是正常或略低配置",
+          "action": "将剩余核心仓位压缩至标准配置的 40%-50%，保留对 SOL-USD 链上修复与相对强弱收益的观察权"
         },
         {
-          "condition": "收复 71.43 并伴随成交量",
-          "action": "暂停进一步减持"
+          "condition": "caller 空仓",
+          "action": "不在 72.13 附近新开 SOL-USD 多头，因为当前盈亏比不支持主动做多"
         },
         {
-          "condition": "意外偏鸽",
-          "action": "不追涨，等待缩量回踩确认后再评估"
-        },
-        {
-          "condition": "偏鹰且价格放量跌破 64.91",
-          "action": "跟随趋势进一步削减核心仓位"
+          "condition": "收盘跌破 68.75",
+          "action": "或出现 MACD 柱状图转负、ETF/机构端集中流出、租金减免回流形成集中卖压，则进一步减持或暂停多头策略"
         }
       ],
       "change_vs_prev": {
-        "prev_round_label": "2026-11-30 09:00",
-        "prev_verdict": "Hold",
-        "prev_price": 71.52,
-        "verdict_changed": true,
-        "price_change_pct": -1.36
+        "prev_round_label": "2026-11-30 21:00",
+        "prev_verdict": "Reduce",
+        "prev_price": 70.55,
+        "verdict_changed": false,
+        "price_change_pct": 2.24
       },
       "drivers": [
         {
-          "text": "巴西交易所 Mercado Bitcoin 恢复 API 交易，本周分批重启 10 个资产交易：（PANews，2026-11-30 21:14）：区域交易基础设施恢复正常",
+          "text": "SIMD-0437 租金减免第三阶段或提前上线主网，账户成本下降 49.3%：（Anza: Solana Storage Cost Cut Plan May Roll Out Be",
           "direction": "neutral",
-          "date": "2026-11-30 21:14",
+          "date": "2026-12-01 08:49",
           "url": null
         },
         {
-          "text": "稳定币周转账量升至 1.14 亿笔：（PANews，2026-11-30 19:23）：Solana 官方公布链上稳定币转账达 每周 1.14 亿笔",
+          "text": "Circle 24 小时内在 Solana 铸造 15 亿美元 USDC：（Circle Mints $1.5 Billion USDC on Solana Within 24 H",
           "direction": "neutral",
-          "date": "2026-11-30 19:23",
+          "date": "2026-12-01 03:53",
           "url": null
         },
         {
-          "text": "Solana 周稳定币转账增长 97%，月度发送者达 830 万：（Crypto.News，2026-11-30 17:32）：同一数据的独立报道",
-          "direction": "bullish",
-          "date": "2026-11-30 17:32",
-          "url": null
-        },
-        {
-          "text": "Solana 联合创始人披露 Percolator 的 16 个 Rust 版本在 24 小时内全部出现安全失败：（Crypto.News",
+          "text": "Solana 联合创始人 Anatoly Yakovenko 提出质押 SOL 的后量子「bunker mode」：（Solana co-founder pitches quant",
           "direction": "neutral",
-          "date": "2026-11-30 17:31",
+          "date": "2026-12-01 02:58",
           "url": null
         },
         {
-          "text": "标准渣打子公司披露客户数据泄露：（TheStreet，2026-11-30 16:30 前后）：非 Solana 直接事件",
-          "direction": "neutral",
-          "date": "2026-11-30 16:30",
-          "url": null
-        },
-        {
-          "text": "一次 Solana 升级可能在服务器看似健康的情况下切断某一路「数据供应（supply feed）」：（CryptoSlate",
-          "direction": "bullish",
-          "date": "2026-11-30 15:20",
-          "url": null
-        },
-        {
-          "text": "Ripple 合作方 SBI 在日本设立 Solana 业务：；Fidelity 将 LINK、AAVE、UNI 纳入其平台（U.Today",
-          "direction": "bullish",
-          "date": "2026-11-30 10:59",
-          "url": null
-        },
-        {
-          "text": "Solana 市值到 2030 年能否超越 XRP？：（24/7 Wall St.，2026-11-30 06:17）：媒体层面的相对价值讨论",
-          "direction": "neutral",
-          "date": "2026-11-30 06:17",
-          "url": null
-        },
-        {
-          "text": "三星钱包支持 Solana 与 Sui 上的 USDC：（The Defiant，2026-11-29 23:09）：报道同时指出 Solana Foundation 将 USDC",
-          "direction": "neutral",
-          "date": "2026-11-29 23:09",
-          "url": null
-        },
-        {
-          "text": "Ripple(XRP) ETF 逆势反弹、投资需求回升：（CryptoPotato，2026-11-29 21:55）：该文核心是 XRP ETF 流入回暖",
+          "text": "World Liberty Financial（特朗普家族项目）关联钱包抛售 $8.4M 的 WETH 与 SOL：（WLFI-linked wallets buy USD1 af",
           "direction": "bearish",
-          "date": "2026-11-29 21:55",
+          "date": "2026-12-01 02:26",
+          "url": null
+        },
+        {
+          "text": "Bitcoin 价格：11 月 30 日交易于 $59,000 下方；ETH 约 $1,635；XRP 约 $0.92",
+          "direction": "neutral",
+          "date": "2026-12-01 01:33",
+          "url": null
+        },
+        {
+          "text": "CoinShares 清仓金库 ETH、并将 SOL 持仓减半用于回购：（CoinShares sells all treasury ETH, halves SOL holding",
+          "direction": "bearish",
+          "date": "2026-11-18 21:42",
+          "url": null
+        },
+        {
+          "text": "Solana 正式「去 Beta」，SOL 于 Breakpoint 后涨 7% 至 $75.12：（SOL comes out of Breakpoint 7% higher a",
+          "direction": "neutral",
+          "date": "2026-11-18 16:41",
+          "url": null
+        },
+        {
+          "text": "Solana Foundation 控股 CoinGecko：（Solana Foundation takes majority interest in crypto data f",
+          "direction": "neutral",
+          "date": "2026-11-17 22:45",
+          "url": null
+        },
+        {
+          "text": "Zelle picks Solana for ZelleUSD stablecoin and international payments：（2026-11-16 22:55",
+          "direction": "neutral",
+          "date": "2026-11-16 22:55",
+          "url": null
+        },
+        {
+          "text": "DTCC Plans Solana Expansion as Wallet Rules Limit Access：（2026-11-13 04:07",
+          "direction": "bullish",
+          "date": "2026-11-13 04:07",
           "url": null
         }
       ],
-      "report_dir": "SOL-USD_20261130_221509",
-      "updated_at": "2026-11-30T22:17:10+08:00"
+      "report_dir": "SOL-USD_20261201_095649",
+      "updated_at": "2026-12-01T10:30:48+08:00"
     }
   ],
   "history": {
     "BTC": [
-      {
-        "date": "2026-11-19",
-        "slot": "21:00",
-        "verdict": "Sell",
-        "price": 63833.7
-      },
       {
         "date": "2026-11-20",
         "slot": "09:00",
@@ -518,15 +497,15 @@
         "slot": "21:00",
         "verdict": "Sell",
         "price": 59546
+      },
+      {
+        "date": "2026-12-01",
+        "slot": "09:00",
+        "verdict": "Hold",
+        "price": 59464.57
       }
     ],
     "ETH": [
-      {
-        "date": "2026-11-20",
-        "slot": "09:00",
-        "verdict": "Hold",
-        "price": 1759.81
-      },
       {
         "date": "2026-11-20",
         "slot": "15:00",
@@ -700,15 +679,15 @@
         "slot": "21:00",
         "verdict": "Overweight",
         "price": 1647.1
+      },
+      {
+        "date": "2026-12-01",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1657.03
       }
     ],
     "SOL": [
-      {
-        "date": "2026-11-20",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 73.07
-      },
       {
         "date": "2026-11-20",
         "slot": "15:00",
@@ -882,6 +861,12 @@
         "slot": "21:00",
         "verdict": "Reduce",
         "price": 70.55
+      },
+      {
+        "date": "2026-12-01",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 72.13
       }
     ]
   }
