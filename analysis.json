@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:09:55+08:00",
+  "generated_at": "2026-12-02T11:24:19+08:00",
   "round_label": "2026-12-02 09:00",
   "round_date": "2026-12-02",
   "slot": "09:00",
@@ -29,7 +29,7 @@
       "resistance": [],
       "ma50": 72396.82,
       "ma200": 71404.69,
-      "rsi": 14,
+      "rsi": 29.67,
       "horizon": null,
       "triggers": [
         {
@@ -115,7 +115,7 @@
         }
       ],
       "report_dir": "BTC-USD_20261202_092239",
-      "updated_at": "2026-12-02T10:09:55+08:00"
+      "updated_at": "2026-12-02T11:24:19+08:00"
     },
     {
       "coin": "ETH",
@@ -217,7 +217,7 @@
         }
       ],
       "report_dir": "ETH-USD_20261202_094333",
-      "updated_at": "2026-12-02T10:09:55+08:00"
+      "updated_at": "2026-12-02T11:24:19+08:00"
     },
     {
       "coin": "SOL",
@@ -225,7 +225,7 @@
       "verdict": "Reduce",
       "verdict_zh": "减持",
       "rating_raw": "Underweight",
-      "price": null,
+      "price": 72.11,
       "currency": "USD",
       "stop": null,
       "stop_note": "无单一硬止损；触发式减仓：收盘确认跌破 61.59 美元 剩余 SOL-USD 仓位应基本清空",
@@ -239,7 +239,7 @@
       ],
       "ma50": 87.53,
       "ma200": 87.36,
-      "rsi": 14,
+      "rsi": 37.63,
       "horizon": null,
       "triggers": [
         {
@@ -260,7 +260,7 @@
         "prev_verdict": "Reduce",
         "prev_price": 73.44,
         "verdict_changed": false,
-        "price_change_pct": null
+        "price_change_pct": -1.81
       },
       "drivers": [
         {
@@ -325,7 +325,7 @@
         }
       ],
       "report_dir": "SOL-USD_20261202_100754",
-      "updated_at": "2026-12-02T10:09:55+08:00"
+      "updated_at": "2026-12-02T11:24:19+08:00"
     }
   ],
   "history": {
@@ -872,7 +872,7 @@
         "date": "2026-12-02",
         "slot": "09:00",
         "verdict": "Reduce",
-        "price": null
+        "price": 72.11
       }
     ]
   }
