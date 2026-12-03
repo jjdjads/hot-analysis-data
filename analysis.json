@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-03T10:14:07+08:00",
+  "generated_at": "2026-12-03T10:31:31+08:00",
   "round_label": "2026-12-03 09:00",
   "round_date": "2026-12-03",
   "slot": "09:00",
   "source": "TradingAgents trio（市场/情绪/新闻三分析师 + 辩论）",
   "disclaimer": "研究分析，仅供参考，不构成投资建议",
   "macro": {
-    "fed_funds": null,
-    "treasury_10y": null,
+    "fed_funds": 3.88,
+    "treasury_10y": 5.06,
     "zero_cut_prob_pct": null,
-    "vix": 12,
+    "vix": 19.26,
     "btc_etf_nov_netflow_usd_billion": -4.94
   },
   "coins": [
@@ -19,7 +19,7 @@
       "verdict": "Sell",
       "verdict_zh": "卖出",
       "rating_raw": "Sell",
-      "price": null,
+      "price": 59184.92,
       "currency": "USD",
       "stop": null,
       "stop_note": "无单一硬止损",
@@ -46,7 +46,7 @@
         "prev_verdict": "Hold",
         "prev_price": 59929,
         "verdict_changed": true,
-        "price_change_pct": null
+        "price_change_pct": -1.24
       },
       "drivers": [
         {
@@ -111,7 +111,7 @@
         }
       ],
       "report_dir": "BTC-USD_20261203_091645",
-      "updated_at": "2026-12-03T10:14:07+08:00"
+      "updated_at": "2026-12-03T10:31:31+08:00"
     },
     {
       "coin": "ETH",
@@ -119,7 +119,7 @@
       "verdict": "Sell",
       "verdict_zh": "卖出",
       "rating_raw": "Sell",
-      "price": null,
+      "price": 1657.41,
       "currency": "USD",
       "stop": null,
       "stop_note": "无单一硬止损；触发式减仓：仅在价格触及 1721.80-1740 区域滞涨、或有效跌破 1561.14 并确认放量后， 考虑建立战术空头，且单笔风险预算限制在 0.5%-0.75%",
@@ -151,7 +151,7 @@
         "prev_verdict": "Reduce",
         "prev_price": 1680.76,
         "verdict_changed": true,
-        "price_change_pct": null
+        "price_change_pct": -1.39
       },
       "drivers": [
         {
@@ -198,7 +198,7 @@
         }
       ],
       "report_dir": "ETH-USD_20261203_094304",
-      "updated_at": "2026-12-03T10:14:07+08:00"
+      "updated_at": "2026-12-03T10:31:31+08:00"
     },
     {
       "coin": "SOL",
@@ -305,7 +305,7 @@
         }
       ],
       "report_dir": "SOL-USD_20261203_101205",
-      "updated_at": "2026-12-03T10:14:07+08:00"
+      "updated_at": "2026-12-03T10:31:31+08:00"
     }
   ],
   "history": {
@@ -488,7 +488,7 @@
         "date": "2026-12-03",
         "slot": "09:00",
         "verdict": "Sell",
-        "price": null
+        "price": 59184.92
       }
     ],
     "ETH": [
@@ -670,7 +670,7 @@
         "date": "2026-12-03",
         "slot": "09:00",
         "verdict": "Sell",
-        "price": null
+        "price": 1657.41
       }
     ],
     "SOL": [
