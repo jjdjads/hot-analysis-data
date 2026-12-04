@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T09:45:26+08:00",
+  "generated_at": "2026-12-04T12:27:15+08:00",
   "round_label": "2026-12-04 09:00",
   "round_date": "2026-12-04",
   "slot": "09:00",
@@ -19,7 +19,7 @@
       "verdict": "Reduce",
       "verdict_zh": "减持",
       "rating_raw": "Underweight",
-      "price": null,
+      "price": 52793.24,
       "currency": "USD",
       "stop": null,
       "stop_note": "无单一硬止损",
@@ -48,7 +48,7 @@
         "prev_verdict": "Sell",
         "prev_price": 51280.27,
         "verdict_changed": true,
-        "price_change_pct": null
+        "price_change_pct": 2.95
       },
       "drivers": [
         {
@@ -113,7 +113,7 @@
         }
       ],
       "report_dir": "BTC-USD_20261204_091535",
-      "updated_at": "2026-12-04T09:45:26+08:00"
+      "updated_at": "2026-12-04T12:27:15+08:00"
     },
     {
       "coin": "ETH",
@@ -229,7 +229,7 @@
         }
       ],
       "report_dir": "ETH-USD_20261204_093209",
-      "updated_at": "2026-12-04T09:45:26+08:00"
+      "updated_at": "2026-12-04T12:27:15+08:00"
     },
     {
       "coin": "SOL",
@@ -323,7 +323,7 @@
         }
       ],
       "report_dir": "SOL-USD_20261204_094324",
-      "updated_at": "2026-12-04T09:45:26+08:00"
+      "updated_at": "2026-12-04T12:27:15+08:00"
     }
   ],
   "history": {
@@ -506,7 +506,7 @@
         "date": "2026-12-04",
         "slot": "09:00",
         "verdict": "Reduce",
-        "price": null
+        "price": 52793.24
       }
     ],
     "ETH": [
