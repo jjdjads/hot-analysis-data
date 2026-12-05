@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T10:29:50+08:00",
+  "generated_at": "2026-12-05T11:28:29+08:00",
   "round_label": "2026-12-05 09:00",
   "round_date": "2026-12-05",
   "slot": "09:00",
@@ -118,7 +118,7 @@
       "verdict": "Sell",
       "verdict_zh": "卖出",
       "rating_raw": "Sell",
-      "price": null,
+      "price": 1375.92,
       "currency": "USD",
       "stop": null,
       "stop_note": "无单一硬止损",
@@ -128,8 +128,8 @@
       "resistance": [
         1614.33
       ],
-      "ma50": 2099.75,
-      "ma200": 2096.99,
+      "ma50": 2029.63,
+      "ma200": 2085.16,
       "rsi": 16.95,
       "horizon": null,
       "triggers": [
@@ -151,7 +151,7 @@
         "prev_verdict": "Sell",
         "prev_price": 1575.69,
         "verdict_changed": false,
-        "price_change_pct": null
+        "price_change_pct": -12.68
       },
       "drivers": [
         {
@@ -216,7 +216,7 @@
         }
       ],
       "report_dir": "ETH-USD_20261205_100110",
-      "updated_at": "2026-12-05T10:29:50+08:00"
+      "updated_at": "2026-12-05T11:28:29+08:00"
     },
     {
       "coin": "SOL",
@@ -224,7 +224,7 @@
       "verdict": "Sell",
       "verdict_zh": "卖出",
       "rating_raw": "Sell",
-      "price": null,
+      "price": 55.09,
       "currency": "USD",
       "stop": null,
       "stop_note": "无单一硬止损",
@@ -232,8 +232,8 @@
       "target_note": "无目标价",
       "support": [],
       "resistance": [],
-      "ma50": 86.8082,
-      "ma200": 87.2775,
+      "ma50": 85.0978,
+      "ma200": 87.0446,
       "rsi": 19.31,
       "horizon": null,
       "triggers": [
@@ -255,7 +255,7 @@
         "prev_verdict": "Reduce",
         "prev_price": 66.52,
         "verdict_changed": true,
-        "price_change_pct": null
+        "price_change_pct": -17.18
       },
       "drivers": [
         {
@@ -320,7 +320,7 @@
         }
       ],
       "report_dir": "SOL-USD_20261205_102748",
-      "updated_at": "2026-12-05T10:29:50+08:00"
+      "updated_at": "2026-12-05T11:28:29+08:00"
     }
   ],
   "history": {
@@ -685,7 +685,7 @@
         "date": "2026-12-05",
         "slot": "09:00",
         "verdict": "Sell",
-        "price": null
+        "price": 1375.92
       }
     ],
     "SOL": [
@@ -867,7 +867,7 @@
         "date": "2026-12-05",
         "slot": "09:00",
         "verdict": "Sell",
-        "price": null
+        "price": 55.09
       }
     ]
   }
