@@ -9,7 +9,7 @@
     "fed_funds": 3.88,
     "treasury_10y": 5.08,
     "zero_cut_prob_pct": 99,
-    "vix": 35.89,
+    "vix": 18.46,
     "btc_etf_nov_netflow_usd_billion": null
   },
   "coins": [
@@ -29,14 +29,18 @@
       "resistance": [
         54000
       ],
-      "ma50": 71332.52,
+      "ma50": 69794.22,
       "ma200": 70849.21,
       "rsi": 10.83,
       "horizon": null,
       "triggers": [
         {
-          "condition": "若需主动操作，仅在价格反弹至 $47000-$48000 受阻且未放量时，",
-          "action": "考虑极小仓位（<1/3 风险单位）的战术性对冲，止损严格设定在 $44000 上方"
+          "condition": "日收盘重新站上 $44,000 之前",
+          "action": "不新建多头"
+        },
+        {
+          "condition": "收盘跌破 $40,000",
+          "action": "判断失效，下行看向 $35,000（预测市场定价 49%）"
         }
       ],
       "change_vs_prev": {
@@ -117,7 +121,7 @@
       "verdict": "Sell",
       "verdict_zh": "卖出",
       "rating_raw": "Sell",
-      "price": 9.0,
+      "price": 1279.38,
       "currency": "USD",
       "stop": null,
       "stop_note": "无单一硬止损",
@@ -132,13 +136,26 @@
       "ma200": 2081.19,
       "rsi": 14.58,
       "horizon": "2–4 周",
-      "triggers": [],
+      "triggers": [
+        {
+          "condition": "反弹进入 $1,450–$1,560 阻力带且放量滞涨",
+          "action": "建立小仓位空头（≤5%），止损约 $1,790（2.0×ATR），目标 $1,100 / $1,000"
+        },
+        {
+          "condition": "收盘跌破 $1,200",
+          "action": "硬失效线，剩余底仓清零"
+        },
+        {
+          "condition": "12 月 8 日量子测试网事件",
+          "action": "空头不得跨事件持有"
+        }
+      ],
       "change_vs_prev": {
         "prev_round_label": "2026-12-05 09:00",
         "prev_verdict": "Sell",
         "prev_price": 1375.92,
         "verdict_changed": false,
-        "price_change_pct": -99.35
+        "price_change_pct": -7.0
       },
       "drivers": [
         {
@@ -213,10 +230,10 @@
       "rating_raw": "Sell",
       "price": 54.21,
       "currency": "USD",
-      "stop": null,
-      "stop_note": "无单一硬止损；触发式减仓：价格直接跌破 50.00 美元 视为趋势加速，需重新评估是否追加空头或仅保留核心空仓",
-      "target": null,
-      "target_note": "无目标价",
+      "stop": 65.0,
+      "stop_note": "反弹做空止损（组合经理）",
+      "target": 50.0,
+      "target_note": "整数关口目标（组合经理）",
       "support": [
         50.0
       ],
