@@ -225,7 +225,7 @@
       "verdict": "Sell",
       "verdict_zh": "卖出",
       "rating_raw": "Sell",
-      "price": 72.41,
+      "price": 61.07,
       "currency": "USD",
       "stop": null,
       "stop_note": "无单一硬止损",
@@ -256,7 +256,7 @@
         "prev_verdict": "Reduce",
         "prev_price": 60.5,
         "verdict_changed": true,
-        "price_change_pct": 19.69
+        "price_change_pct": 0.94
       },
       "drivers": [
         {
@@ -868,7 +868,7 @@
         "date": "2026-12-07",
         "slot": "21:00",
         "verdict": "Sell",
-        "price": 72.41
+        "price": 61.07
       }
     ]
   }
