@@ -7,7 +7,7 @@
   "disclaimer": "研究分析，仅供参考，不构成投资建议",
   "macro": {
     "fed_funds": 3.88,
-    "treasury_10y": null,
+    "treasury_10y": 5.01,
     "zero_cut_prob_pct": null,
     "vix": null,
     "btc_etf_nov_netflow_usd_billion": null
@@ -19,14 +19,19 @@
       "verdict": "Sell",
       "verdict_zh": "卖出",
       "rating_raw": "Sell",
-      "price": null,
+      "price": 47623.73,
       "currency": "USD",
       "stop": null,
       "stop_note": "无单一硬止损",
       "target": null,
       "target_note": "无目标价",
-      "support": [],
-      "resistance": [],
+      "support": [
+        46555.21,
+        45000
+      ],
+      "resistance": [
+        50911.2
+      ],
       "ma50": 67750.87,
       "ma200": 70412.21,
       "rsi": 26.37,
@@ -37,7 +42,7 @@
         "prev_verdict": "Sell",
         "prev_price": 46987.57,
         "verdict_changed": false,
-        "price_change_pct": null
+        "price_change_pct": 1.35
       },
       "drivers": [
         {
@@ -107,13 +112,17 @@
       "price": 1447.64,
       "currency": "USD",
       "stop": 1663.0,
-      "stop_note": "试探多单止损 1663.0",
+      "stop_note": "战术空头硬止损 1663.0 上方；日线收盘站上 1607.33 为早期失效线",
       "target": 1363.13,
       "target_note": null,
-      "support": [],
-      "resistance": [
+      "support": [
         1363.13,
-        1528.05
+        1327.89
+      ],
+      "resistance": [
+        1510.35,
+        1528.05,
+        1607.33
       ],
       "ma50": 1950.67,
       "ma200": 2071.42,
@@ -216,13 +225,13 @@
     {
       "coin": "SOL",
       "symbol": "SOL-USD",
-      "verdict": null,
-      "verdict_zh": null,
-      "rating_raw": null,
+      "verdict": "Overweight",
+      "verdict_zh": "增持",
+      "rating_raw": "Overweight",
       "price": 59.96,
       "currency": "USD",
-      "stop": null,
-      "stop_note": "无单一硬止损",
+      "stop": 54,
+      "stop_note": "硬性止损 54（布林下轨 56 下方）",
       "target": null,
       "target_note": "无目标价",
       "support": [
@@ -253,7 +262,7 @@
         "prev_round_label": "2026-12-08 09:00",
         "prev_verdict": "Sell",
         "prev_price": 59.14,
-        "verdict_changed": null,
+        "verdict_changed": true,
         "price_change_pct": 1.39
       },
       "drivers": [
@@ -484,7 +493,7 @@
         "date": "2026-12-08",
         "slot": "21:00",
         "verdict": "Sell",
-        "price": null
+        "price": 47623.73
       }
     ],
     "ETH": [
@@ -847,7 +856,7 @@
       {
         "date": "2026-12-08",
         "slot": "21:00",
-        "verdict": null,
+        "verdict": "Overweight",
         "price": 59.96
       }
     ]
