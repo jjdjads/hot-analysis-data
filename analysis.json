@@ -1,849 +1,919 @@
 {
- "generated_at": "2026-12-09T10:04:24+08:00",
- "round_label": "2026-12-09 09:00",
- "round_date": "2026-12-09",
- "slot": "09:00",
- "source": "TradingAgents trio（市场/情绪/新闻三分析师 + 辩论）",
- "disclaimer": "研究分析，仅供参考，不构成投资建议",
- "macro": {
-  "fed_funds": 3.88,
-  "treasury_10y": 5.01,
-  "zero_cut_prob_pct": null,
-  "vix": 23.26,
-  "btc_etf_nov_netflow_usd_billion": null
- },
- "coins": [
-  {
-   "coin": "BTC",
-   "symbol": "BTC-USD",
-   "verdict": "Reduce",
-   "verdict_zh": "减持",
-   "rating_raw": "Underweight",
-   "price": 47375.15,
-   "currency": "USD",
-   "stop": null,
-   "stop_note": "无单一硬止损",
-   "target": null,
-   "target_note": "无目标价",
-   "support": [],
-   "resistance": [],
-   "ma50": 67745.9,
-   "ma200": 70410.97,
-   "rsi": 25.67,
-   "horizon": null,
-   "triggers": [],
-   "change_vs_prev": {
-    "prev_round_label": "2026-12-08 21:00",
-    "prev_verdict": "Sell",
-    "prev_price": 47623.73,
-    "verdict_changed": true,
-    "price_change_pct": -0.52
-   },
-   "drivers": [
-    {
-     "text": "彭博情报策略师 Mike McGlone 警告：比特币可能成为金、股票、加密等更广泛市场下跌的\"第一张多米诺骨牌\"，认为在美联储主席 Warsh 主导的紧缩周期下",
-     "direction": "bearish",
-     "date": "2026-12-09 08:49",
-     "url": "https://beincrypto.com/bloomberg-mcglone-gold-bitcoin-peak-fed/"
-    },
-    {
-     "text": "但出现机构吸筹信号：一个钱包从 FalconX 收到3,738 BTC（约1.77亿美元），疑似大规模场外吸筹（PANews，2026-12-09 08:26",
-     "direction": "neutral",
-     "date": "2026-12-09 08:26",
-     "url": "https://www.panewslab.com/en/articles/01a25831-f8f7-705b-893b-a60e2d16c94f"
-    },
-    {
-     "text": "Peter Schiff 仍称比特币在47,000美元\"依然高估\"：（CryptoPotato，2026-12-09 07:45",
-     "direction": "neutral",
-     "date": "2026-12-09 07:45",
-     "url": "https://cryptopotato.com/peter-schiff-says-bitcoin-is-still-overpriced-at-47k/"
-    },
-    {
-     "text": "GameStop 清空全部比特币头寸：卖出约3,858 BTC（约3.287亿美元），另以864 BTC结算看涨期权，以低于买入成本约20%的价格离场",
-     "direction": "neutral",
-     "date": "2026-12-09 07:23",
-     "url": "https://bitcoinmagazine.com/news/gamestop-gme-sells-3858-bitcoin"
-    },
-    {
-     "text": "13个量子安全目标：密集到期（CryptoSlate，2026-12-09 07:20",
-     "direction": "neutral",
-     "date": "2026-12-09 07:20",
-     "url": "https://cryptoslate.com/cryptos-quantum-security-deadlines-are-piling-up-and-investors-need-to-know-what-they-actually-deliver/"
-    },
-    {
-     "text": "SEC 公布加密货币托管新规提案：可能加速机构采纳数字资产（Crypto Briefing，2026-12-09 07:00",
-     "direction": "neutral",
-     "date": "2026-12-09 07:00",
-     "url": "https://cryptobriefing.com/bitcoin-steady-at-47k-as-sec-unveils-crypto-custody-proposal/"
-    },
-    {
-     "text": "12月9日比特币价格低于50,000美元的概率为93%：；12月10日落在46,000–48,000区间的概率为30%",
-     "direction": "neutral",
-     "date": "12月9日",
-     "url": null
-    },
-    {
-     "text": "Polymarket 显示：12月会议加息25bp的概率高达98%：（成交量约2,750万美元，一周内上升4.3pp），而\"利率不变\"概率仅1%",
-     "direction": "neutral",
-     "date": "12月",
-     "url": null
-    },
-    {
-     "text": "VIX 指数当前 23.26：（2026-12-07），较8月的15.28大幅上升52%；11月曾一度冲高至35.89（2026-11-20）",
-     "direction": "bearish",
-     "date": "8月",
-     "url": null
-    },
-    {
-     "text": "收益率曲线（10Y-2Y）快速走平至 0.18%：较5月下降0.31个百分点，反映市场对紧缩前景的担忧",
-     "direction": "bearish",
-     "date": "5月",
-     "url": null
-    }
-   ],
-   "report_dir": "BTC-USD_20261209_093056",
-   "updated_at": "2026-12-09T10:04:24+08:00"
+  "generated_at": "2026-12-10T09:58:03+08:00",
+  "round_label": "2026-12-10 09:00",
+  "round_date": "2026-12-10",
+  "slot": "09:00",
+  "source": "TradingAgents trio（市场/情绪/新闻三分析师 + 辩论）",
+  "disclaimer": "研究分析，仅供参考，不构成投资建议",
+  "macro": {
+    "fed_funds": 3.88,
+    "treasury_10y": 5.01,
+    "zero_cut_prob_pct": null,
+    "vix": 21.83,
+    "btc_etf_nov_netflow_usd_billion": null
   },
-  {
-   "coin": "ETH",
-   "symbol": "ETH-USD",
-   "verdict": "Sell",
-   "verdict_zh": "卖出",
-   "rating_raw": "Sell",
-   "price": 1428.35,
-   "currency": "USD",
-   "stop": null,
-   "stop_note": "无单一硬止损",
-   "target": null,
-   "target_note": "无目标价",
-   "support": [],
-   "resistance": [
-    1527.86
-   ],
-   "ma50": 1950.29,
-   "ma200": 2071.33,
-   "rsi": 28.35,
-   "horizon": null,
-   "triggers": [
+  "coins": [
     {
-     "condition": "已有多头",
-     "action": "目标应迅速压缩至标准配置的 0%–10%，高杠杆、浮亏明显或加密集中度过高的账户应趋向清零"
+      "coin": "BTC",
+      "symbol": "BTC-USD",
+      "verdict": "Reduce",
+      "verdict_zh": "减持",
+      "rating_raw": "Underweight",
+      "price": 48946.69,
+      "currency": "USD",
+      "stop": 43018.34,
+      "stop_note": "硬性止损 43018.34",
+      "target": null,
+      "target_kind": null,
+      "target_note": "无目标价",
+      "support": [
+        43018.34
+      ],
+      "resistance": [],
+      "ma50": 67064.46,
+      "ma200": 70271.95,
+      "rsi": 30.68,
+      "market_source": "verified_snapshot",
+      "snapshot_date": "2026-12-10",
+      "snapshot_values": {
+        "price": 48946.69,
+        "ma50": 67064.46,
+        "ma200": 70271.95,
+        "rsi": 30.68
+      },
+      "decision_source": "machine_block",
+      "stop_explicit_none": false,
+      "target_explicit_none": true,
+      "horizon": null,
+      "triggers": [
+        {
+          "condition": "当前 BTC-USD 超配标准配置10%",
+          "action": "建议减至5%-6%"
+        },
+        {
+          "condition": "持仓已低于该区间",
+          "action": "维持现有仓位"
+        },
+        {
+          "condition": "价格 收于 51133.20 以上",
+          "action": "加回 10%-15%，收于 67080.25 方可再加 10%-15%，收于 70275.90 且均线死叉缓解方可恢复至标准配置 100%"
+        },
+        {
+          "condition": "跌破 43018.34 或出现 Tether 储备继续下降、19300 BTC 智能钱包转移确认为矿工流动性压力、机构流入明显放缓等风险叠加情况",
+          "action": "需进一步降至标准配置 0%-20%"
+        }
+      ],
+      "change_vs_prev": {
+        "prev_round_label": "2026-12-09 21:00",
+        "prev_verdict": "Reduce",
+        "prev_price": 49613.79,
+        "verdict_changed": false,
+        "price_change_pct": -1.34
+      },
+      "drivers": [
+        {
+          "text": "早期矿工转移19,300 BTC：涉及约$9.3亿价值的BTC自12月3日以来已被移动",
+          "direction": "neutral",
+          "date": "12月3日",
+          "url": "https://cryptopotato.com/early-bitcoin-miner-just-moved-19300-btc-heres-the-good-news"
+        },
+        {
+          "text": "Tether储备状况：USDT超额储备仍超$60亿，虽较9月底下降约$20亿，但仍保持完全抵押 https://www.panewslab.com/en/articles/01a2",
+          "direction": "neutral",
+          "date": "9月",
+          "url": "https://www.panewslab.com/en/articles/01a25d68-29af-7752-8abd-459f37af62b5"
+        },
+        {
+          "text": "保守交易者：观望为主，等待1月FOMC会议后再做方向性决策",
+          "direction": "neutral",
+          "date": "1月",
+          "url": null
+        },
+        {
+          "text": "参议员Lummis推出HOLD法案：要求现货ETF必须为分叉资产保留180天，并提前披露分叉规则 https://bitcoinmagazine.com/news/headline",
+          "direction": "bullish",
+          "date": null,
+          "url": "https://bitcoinmagazine.com/news/headline-outgoing-sen-lummis-hold"
+        },
+        {
+          "text": "Coinbase CFO表示大部分存储的比特币可抵御量子攻击：增强了市场信心 https://cryptobriefing.com/coinbase-cfo-says-most-s",
+          "direction": "neutral",
+          "date": null,
+          "url": "https://cryptobriefing.com/coinbase-cfo-says-most-stored-bitcoin-can-resist-quantum-attacks"
+        },
+        {
+          "text": "Elon Musk捍卫比特币数学安全性：\"比特币的数学从未被破解过\" https://u.today/elon-musk-defends-bitcoins-extremely-sa",
+          "direction": "neutral",
+          "date": null,
+          "url": "https://u.today/elon-musk-defends-bitcoins-extremely-safe-math-amid-ai-rout"
+        },
+        {
+          "text": "Andreas Antonopoulos拒绝\"比特币归零\"叙事：认为量子加固紧迫性不应成为当前恐慌的理由 https://u.today/antonopoulos-rejects-",
+          "direction": "neutral",
+          "date": null,
+          "url": "https://u.today/antonopoulos-rejects-bitcoin-going-to-zero-narrative"
+        },
+        {
+          "text": "Binance宣布大规模比特币冷钱包迁移：作为加速后量子安全努力的一部分 https://u.today/binance-announces-major-bitcoin-cold-",
+          "direction": "neutral",
+          "date": null,
+          "url": "https://u.today/binance-announces-major-bitcoin-cold-wallet-migration"
+        },
+        {
+          "text": "Satoshi疑似2009年钱包活动：Satoshi名下约109.4万枚BTC（价值近$500亿）因一笔50 BTC的转账引发恐慌",
+          "direction": "neutral",
+          "date": null,
+          "url": "https://u.today/satoshis-bitcoin-btc-back-near-50-billion-after-2009-wallet-panic"
+        },
+        {
+          "text": "智能资金鲸鱼做空：pension-usdt.eth（历史胜率84.2%）新开$2,552万BTC空头仓位（2倍杠杆） https://www.panewslab.com/en/ar",
+          "direction": "neutral",
+          "date": null,
+          "url": "https://www.panewslab.com/en/articles/01a25d37-cb94-7552-82c6-dad785aae88e"
+        }
+      ],
+      "report_dir": "BTC-USD_20261210_091446",
+      "updated_at": "2026-12-10T09:58:03+08:00"
     },
     {
-     "condition": "没有持仓",
-     "action": "不建立多头，仅允许有限对冲式空头"
+      "coin": "ETH",
+      "symbol": "ETH-USD",
+      "verdict": "Reduce",
+      "verdict_zh": "减持",
+      "rating_raw": "Underweight",
+      "price": 1474.39,
+      "currency": "USD",
+      "stop": 1327.89,
+      "stop_note": "硬性止损 1327.89",
+      "target": 1593.2,
+      "target_kind": "reduce_zone",
+      "target_note": null,
+      "support": [],
+      "resistance": [
+        1593.2
+      ],
+      "ma50": 1930.85,
+      "ma200": 2068.12,
+      "rsi": 33.46,
+      "market_source": "verified_snapshot",
+      "snapshot_date": "2026-12-10",
+      "snapshot_values": {
+        "price": 1474.39,
+        "ma50": 1930.85,
+        "ma200": 2068.12,
+        "rsi": 33.46
+      },
+      "decision_source": "machine_block",
+      "stop_explicit_none": false,
+      "target_explicit_none": false,
+      "horizon": null,
+      "triggers": [
+        {
+          "condition": "账户杠杆高、已有较大浮亏、现金流紧张或加密资产集中度过高",
+          "action": "进一步降至 **20%-30%**"
+        },
+        {
+          "condition": "价格未反弹到 1530-1593",
+          "action": "但日收盘跌破 **1351.61**（布林带下轨）或 **1327.89**（12 月低点），立即将核心多头进一步压缩至标准配置的 **20%**"
+        },
+        {
+          "condition": "价格反弹至 **1680** 以上",
+          "action": "暂停进一步减仓并重新评估趋势信号"
+        },
+        {
+          "condition": "突破 **1750**",
+          "action": "说明短周期下行假设可能被空头回补破坏，不应继续追空，应按趋势修复信号重新评估是否保留多头"
+        }
+      ],
+      "change_vs_prev": {
+        "prev_round_label": "2026-12-09 21:00",
+        "prev_verdict": "Sell",
+        "prev_price": 1472.08,
+        "verdict_changed": true,
+        "price_change_pct": 0.16
+      },
+      "drivers": [
+        {
+          "text": "Vitalik 提议在 2027–2028 年进行最终重大基础设施升级，更换哈希算法：（PANews，2026-12-10 09:10",
+          "direction": "bullish",
+          "date": "2026-12-10 09:10",
+          "url": "https://www.panewslab.com/en/articles/01a25d80-d3f4-72f6-ba93-5e8c8705e187"
+        },
+        {
+          "text": "Smart-Money 鲸鱼在 30,000 ETH 空单（$2,283 开仓）已浮盈 $2,354 万后，早间再度开空 200 BTC：（PANews",
+          "direction": "neutral",
+          "date": "2026-12-10 08:40",
+          "url": "https://www.panewslab.com/en/articles/01a25d64-f4cf-71ef-8993-75a278cc33c9"
+        },
+        {
+          "text": "以太坊基金会发布 leanSPHINCS 后量子签名规范：（PANews，2026-12-10 08:31",
+          "direction": "bullish",
+          "date": "2026-12-10 08:31",
+          "url": "https://www.panewslab.com/en/articles/01a25d5c-5f86-7364-b1b8-d20a635548e6"
+        },
+        {
+          "text": "以太坊基金会推出 Ethereum Kernel 资助框架：（PANews，2026-12-10 08:27",
+          "direction": "bullish",
+          "date": "2026-12-10 08:27",
+          "url": "https://www.panewslab.com/en/articles/01a25d59-3aad-7638-b00d-3c2d89cc7d02"
+        },
+        {
+          "text": "U.Today 价格分析：（2026-12-10 08:01，https://u.today/price-analysis/bitcoin-btc-xrp-and-ethereum",
+          "direction": "bearish",
+          "date": "2026-12-10 08:01",
+          "url": "https://u.today/price-analysis/bitcoin-btc-xrp-and-ethereum-eth-price-analysis-for-december-10-is-this-another-false-start-for-the"
+        },
+        {
+          "text": "pension-usdt.eth 以 2 倍杠杆开 $2,552 万 BTC 空单，历史胜率 84.2%：（PANews，2026-12-10 07:51",
+          "direction": "neutral",
+          "date": "2026-12-10 07:51",
+          "url": "https://www.panewslab.com/en/articles/01a25d37-cb94-7552-82c6-dad785aae88e"
+        },
+        {
+          "text": "Optimism 据报道进行今年第二轮裁员约一半员工：（Crypto Briefing，2026-12-10 07:21",
+          "direction": "bearish",
+          "date": "2026-12-10 07:21",
+          "url": "https://cryptobriefing.com/optimism-reportedly-lays-off-half-staff/"
+        },
+        {
+          "text": "机构囤积 ETH：（X post @marketsday，2026-12-09 00:20",
+          "direction": "bearish",
+          "date": "2026-12-09 00:20",
+          "url": "https://x.com/marketsday/status/2130336622906654837"
+        },
+        {
+          "text": "Vitalik 称将加速转向抗量子、哈希化安全：（X post @coinbureau，2026-12-07 13:29",
+          "direction": "bearish",
+          "date": "2026-12-07 13:29",
+          "url": "https://x.com/coinbureau/status/2129810514721272138"
+        },
+        {
+          "text": "接下来三次会议（12月-1月-3月）「加息-加息-加息」概率：28%：；「加息-暂停-加息」：28%；「加息-加息-暂停」：29%",
+          "direction": "neutral",
+          "date": "12月",
+          "url": null
+        }
+      ],
+      "report_dir": "ETH-USD_20261210_093212",
+      "updated_at": "2026-12-10T09:58:03+08:00"
+    },
+    {
+      "coin": "SOL",
+      "symbol": "SOL-USD",
+      "verdict": "Reduce",
+      "verdict_zh": "减持",
+      "rating_raw": "Underweight",
+      "price": 60.45,
+      "currency": "USD",
+      "stop": null,
+      "stop_note": "无单一硬止损",
+      "target": null,
+      "target_kind": null,
+      "target_note": "无目标价",
+      "support": [],
+      "resistance": [
+        63.88
+      ],
+      "ma50": 80.63,
+      "ma200": 86.41,
+      "rsi": 32.37,
+      "market_source": "verified_snapshot",
+      "snapshot_date": "2026-12-10",
+      "snapshot_values": {
+        "price": 60.45,
+        "ma50": 80.63,
+        "ma200": 86.41,
+        "rsi": 32.37
+      },
+      "decision_source": "machine_block",
+      "stop_explicit_none": true,
+      "target_explicit_none": true,
+      "horizon": null,
+      "triggers": [],
+      "change_vs_prev": {
+        "prev_round_label": "2026-12-09 21:00",
+        "prev_verdict": "Reduce",
+        "prev_price": 62.28,
+        "verdict_changed": false,
+        "price_change_pct": -2.94
+      },
+      "drivers": [
+        {
+          "text": "ZetaChain 推出隐私 AI 应用 ZetaLabs，ZETA 代币迁移至 Solana：（PANews，2026-12-10 08:54",
+          "direction": "bullish",
+          "date": "2026-12-10 08:54",
+          "url": "https://www.panewslab.com/en/articles/01a25d71-7da0-72ad-8867-7aa1b0569e05"
+        },
+        {
+          "text": "Forward Industries 解除 2.44M SOL 质押并转入 Fireblocks：（PANews，2026-12-10 08:07",
+          "direction": "bearish",
+          "date": "2026-12-10 08:07",
+          "url": "https://www.panewslab.com/en/articles/01a25d46-d9e5-7663-bbdf-a37a47d0c4ab"
+        },
+        {
+          "text": "Solana 主网第 3 阶段账户租金下调生效（SIMD-0437）：（PANews，2026-12-10 08:05",
+          "direction": "bearish",
+          "date": "2026-12-10 08:05",
+          "url": "https://www.panewslab.com/en/articles/01a25d44-a99e-7490-a500-d9fa91809e7e"
+        },
+        {
+          "text": "「Grok AI 预测若比特币重回 10 万美元时 SOL 的价格」：（Google News Crypto / 24/7 Wall St",
+          "direction": "bullish",
+          "date": "2026-12-10 07:49",
+          "url": null
+        },
+        {
+          "text": "监管：Lummis 推动加密 ETF 资产保护法案（针对未来量子威胁）：（The Block，2026-12-10 06:20",
+          "direction": "bullish",
+          "date": "2026-12-10 06:20",
+          "url": "https://www.theblock.co/news/regulation/2026-12-09-se-lummis-pushes-crypto-etf-protections-warnings-future-quantum-threats-453120"
+        },
+        {
+          "text": "稳定币生态扩张但 Solana 份额待确认：OUSD（Open Standard）市值三个月内增至 15 亿美元",
+          "direction": "bullish",
+          "date": "2026-12-10 05:15",
+          "url": "https://www.panewslab.com/en/articles/01a25ca9-6f6b-77a5-b241-c7f5ce5ff530"
+        },
+        {
+          "text": "Solana 组建 60 家机构的「量子防御」联盟：（Decrypt，2026-12-10 03:46",
+          "direction": "neutral",
+          "date": "2026-12-10 03:46",
+          "url": "https://decrypt.co/384921/solana-coinbase-mastercard-stripe-quantum-defense-squad"
+        },
+        {
+          "text": "X 帖 @solana：https://x.com/solana/status/2129232438094336080，发布于 2026-12-05 15:12 UTC",
+          "direction": "neutral",
+          "date": "2026-12-05 15:12",
+          "url": "https://x.com/solana/status/2129232438094336080"
+        },
+        {
+          "text": "Federal Funds Effective Rate（FEDFUNDS）：最新 3.88%（2026-11）；9 月 3.75% → 10 月 3.88%",
+          "direction": "neutral",
+          "date": "9 月",
+          "url": "https://finance.yahoo.com/m/5f3784a3-da7b-33fe-b186-6e47551960fe/gold-dipped-after-fed-decision.html"
+        },
+        {
+          "text": "隐含政策路径：Polymarket「Fed rate cut by January 2027 meeting?」Yes 3%（1 周 −0.4pp）",
+          "direction": "neutral",
+          "date": null,
+          "url": null
+        }
+      ],
+      "report_dir": "SOL-USD_20261210_095601",
+      "updated_at": "2026-12-10T09:58:03+08:00"
     }
-   ],
-   "change_vs_prev": {
-    "prev_round_label": "2026-12-08 21:00",
-    "prev_verdict": "Sell",
-    "prev_price": 1447.64,
-    "verdict_changed": false,
-    "price_change_pct": -1.33
-   },
-   "drivers": [
-    {
-     "text": "Crypto Futures Traders on ICE Will Be Able to Post USDC From Dec. 21：（Unchained",
-     "direction": "bullish",
-     "date": "2026-12-09 11:45",
-     "url": "https://finance.yahoo.com/markets/crypto/articles/crypto-futures-traders-ice-able-114558951.html"
-    },
-    {
-     "text": "US Court Rules Circle Not Liable for Recovering $1M in Mistakenly Transferred USDC：（PANews",
-     "direction": "bullish",
-     "date": "2026-12-09 09:27",
-     "url": "https://www.panewslab.com/en/articles/01a25869-e135-754e-a099-695ea98419ad"
-    },
-    {
-     "text": "GMX: Solana deployment hit by arbitrage attack, net loss about $420,000：（PANews",
-     "direction": "neutral",
-     "date": "2026-12-09 08:27",
-     "url": "https://www.panewslab.com/en/articles/01a25832-5910-7728-86f4-8689492df282"
-    },
-    {
-     "text": "ApeChain Restarts After Six-Day Halt, Bridge Work Remains：（The Defiant，2026-12-09 05:22",
-     "direction": "neutral",
-     "date": "2026-12-09 05:22",
-     "url": "https://thedefiant.io/news/hacks/apechain-restarts-after-six-day-halt-bridge-work-remains"
-    },
-    {
-     "text": "One crypto wallet pulled nearly $1 billion out of Aave and its destination offers a clue w",
-     "direction": "neutral",
-     "date": "2026-12-09 05:00",
-     "url": "https://cryptoslate.com/one-crypto-wallet-pulled-nearly-1-billion-out-of-aave-and-its-destination-offers-a-clue-why/"
-    },
-    {
-     "text": "Why the Bank of England Let US Dollar Stablecoin USDC Settle UK Securities Tests：（BeInCryp",
-     "direction": "bullish",
-     "date": null,
-     "url": "https://finance.yahoo.com/markets/crypto/articles/why-bank-england-let-us-201505261.html"
-    },
-    {
-     "text": "主要利空（短期主导）：以太坊基金会\"战时模式\"+ 抗量子/AI 安全升级（Hegotá",
-     "direction": "bearish",
-     "date": null,
-     "url": null
-    },
-    {
-     "text": "结构性利多（长期）：传统金融接入加密（ICE 接受 USDC 抵押品、英国央行测试 USDC 结算）是基础设施级别的合规化利好；机构（如 $BMNR）逆势增持",
-     "direction": "bullish",
-     "date": null,
-     "url": null
-    },
-    {
-     "text": "技术/情绪面：预测市场显示上行概率极低、下行风险突出，价格处于年内低位区间（从 ATH 跌幅约 65% 的讨论见 24/7 Wall St. 报道）",
-     "direction": "neutral",
-     "date": null,
-     "url": null
-    },
-    {
-     "text": "交易建议取向：议息会议前风险偏高，建议谨慎、轻仓或对冲",
-     "direction": "bearish",
-     "date": null,
-     "url": null
-    }
-   ],
-   "report_dir": "ETH-USD_20261209_094803",
-   "updated_at": "2026-12-09T10:04:24+08:00"
+  ],
+  "history": {
+    "BTC": [
+      {
+        "date": "2026-11-26",
+        "slot": "15:00",
+        "verdict": "Reduce",
+        "price": 60487.0
+      },
+      {
+        "date": "2026-11-26",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 60784.59
+      },
+      {
+        "date": "2026-11-27",
+        "slot": "09:00",
+        "verdict": "Hold",
+        "price": 60599.86
+      },
+      {
+        "date": "2026-11-27",
+        "slot": "15:00",
+        "verdict": "Reduce",
+        "price": 61629.78
+      },
+      {
+        "date": "2026-11-27",
+        "slot": "21:00",
+        "verdict": "Hold",
+        "price": 61521.84
+      },
+      {
+        "date": "2026-11-28",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 59836
+      },
+      {
+        "date": "2026-11-28",
+        "slot": "21:00",
+        "verdict": "Hold",
+        "price": 59173
+      },
+      {
+        "date": "2026-11-29",
+        "slot": "09:00",
+        "verdict": "Hold",
+        "price": 59174.69
+      },
+      {
+        "date": "2026-11-29",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 58914.18
+      },
+      {
+        "date": "2026-11-30",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 58989
+      },
+      {
+        "date": "2026-11-30",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 59546
+      },
+      {
+        "date": "2026-12-01",
+        "slot": "09:00",
+        "verdict": "Hold",
+        "price": 59464.57
+      },
+      {
+        "date": "2026-12-01",
+        "slot": "21:00",
+        "verdict": "Hold",
+        "price": 61136.27
+      },
+      {
+        "date": "2026-12-02",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 59807.6
+      },
+      {
+        "date": "2026-12-02",
+        "slot": "21:00",
+        "verdict": "Hold",
+        "price": 59929
+      },
+      {
+        "date": "2026-12-03",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 59184.92
+      },
+      {
+        "date": "2026-12-03",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 51280.27
+      },
+      {
+        "date": "2026-12-04",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 52793.24
+      },
+      {
+        "date": "2026-12-04",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 51874.72
+      },
+      {
+        "date": "2026-12-05",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 44432.88
+      },
+      {
+        "date": "2026-12-05",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 41368.67
+      },
+      {
+        "date": "2026-12-06",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 43059.08
+      },
+      {
+        "date": "2026-12-06",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 46439.8
+      },
+      {
+        "date": "2026-12-07",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 46184.22
+      },
+      {
+        "date": "2026-12-07",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 46800.7
+      },
+      {
+        "date": "2026-12-08",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 46987.57
+      },
+      {
+        "date": "2026-12-08",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 47623.73
+      },
+      {
+        "date": "2026-12-09",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 47375.15
+      },
+      {
+        "date": "2026-12-09",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 49613.79
+      },
+      {
+        "date": "2026-12-10",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 48946.69
+      }
+    ],
+    "ETH": [
+      {
+        "date": "2026-11-26",
+        "slot": "15:00",
+        "verdict": "Sell",
+        "price": 1684.0
+      },
+      {
+        "date": "2026-11-26",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 1705.0
+      },
+      {
+        "date": "2026-11-27",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1700.01
+      },
+      {
+        "date": "2026-11-27",
+        "slot": "15:00",
+        "verdict": "Reduce",
+        "price": 1732.74
+      },
+      {
+        "date": "2026-11-27",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 1720.66
+      },
+      {
+        "date": "2026-11-28",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1665.01
+      },
+      {
+        "date": "2026-11-28",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 1646.02
+      },
+      {
+        "date": "2026-11-29",
+        "slot": "09:00",
+        "verdict": "Hold",
+        "price": 1639.75
+      },
+      {
+        "date": "2026-11-29",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 1652.7
+      },
+      {
+        "date": "2026-11-30",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1662.76
+      },
+      {
+        "date": "2026-11-30",
+        "slot": "21:00",
+        "verdict": "Overweight",
+        "price": 1647.1
+      },
+      {
+        "date": "2026-12-01",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1657.03
+      },
+      {
+        "date": "2026-12-01",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 1710.42
+      },
+      {
+        "date": "2026-12-02",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 1658.29
+      },
+      {
+        "date": "2026-12-02",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 1680.76
+      },
+      {
+        "date": "2026-12-03",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 1657.41
+      },
+      {
+        "date": "2026-12-03",
+        "slot": "21:00",
+        "verdict": "Hold",
+        "price": 1527.69
+      },
+      {
+        "date": "2026-12-04",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1607.78
+      },
+      {
+        "date": "2026-12-04",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 1575.69
+      },
+      {
+        "date": "2026-12-05",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 1375.92
+      },
+      {
+        "date": "2026-12-05",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 1279.38
+      },
+      {
+        "date": "2026-12-06",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 1347.49
+      },
+      {
+        "date": "2026-12-06",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 1430.59
+      },
+      {
+        "date": "2026-12-07",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1431.01
+      },
+      {
+        "date": "2026-12-07",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 1457.29
+      },
+      {
+        "date": "2026-12-08",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1433.7
+      },
+      {
+        "date": "2026-12-08",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 1447.64
+      },
+      {
+        "date": "2026-12-09",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 1428.35
+      },
+      {
+        "date": "2026-12-09",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 1472.08
+      },
+      {
+        "date": "2026-12-10",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1474.39
+      }
+    ],
+    "SOL": [
+      {
+        "date": "2026-11-26",
+        "slot": "15:00",
+        "verdict": "Sell",
+        "price": 70.94
+      },
+      {
+        "date": "2026-11-26",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 70.86
+      },
+      {
+        "date": "2026-11-27",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 71.38
+      },
+      {
+        "date": "2026-11-27",
+        "slot": "15:00",
+        "verdict": "Sell",
+        "price": 72.96
+      },
+      {
+        "date": "2026-11-27",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 73.14
+      },
+      {
+        "date": "2026-11-28",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 71.93
+      },
+      {
+        "date": "2026-11-28",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 70.63
+      },
+      {
+        "date": "2026-11-29",
+        "slot": "09:00",
+        "verdict": "Hold",
+        "price": 70.31
+      },
+      {
+        "date": "2026-11-29",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 71.55
+      },
+      {
+        "date": "2026-11-30",
+        "slot": "09:00",
+        "verdict": "Hold",
+        "price": 71.52
+      },
+      {
+        "date": "2026-11-30",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 70.55
+      },
+      {
+        "date": "2026-12-01",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 72.13
+      },
+      {
+        "date": "2026-12-01",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 73.44
+      },
+      {
+        "date": "2026-12-02",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 72.11
+      },
+      {
+        "date": "2026-12-02",
+        "slot": "21:00",
+        "verdict": "Hold",
+        "price": 72.37
+      },
+      {
+        "date": "2026-12-03",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 71.42
+      },
+      {
+        "date": "2026-12-03",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 65.14
+      },
+      {
+        "date": "2026-12-04",
+        "slot": "09:00",
+        "verdict": "Hold",
+        "price": 68.51
+      },
+      {
+        "date": "2026-12-04",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 66.52
+      },
+      {
+        "date": "2026-12-05",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 55.09
+      },
+      {
+        "date": "2026-12-05",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 54.21
+      },
+      {
+        "date": "2026-12-06",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 58.21
+      },
+      {
+        "date": "2026-12-06",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 60.44
+      },
+      {
+        "date": "2026-12-07",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 60.5
+      },
+      {
+        "date": "2026-12-07",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 61.07
+      },
+      {
+        "date": "2026-12-08",
+        "slot": "09:00",
+        "verdict": "Sell",
+        "price": 59.14
+      },
+      {
+        "date": "2026-12-08",
+        "slot": "21:00",
+        "verdict": "Overweight",
+        "price": 59.96
+      },
+      {
+        "date": "2026-12-09",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 59.85
+      },
+      {
+        "date": "2026-12-09",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 62.28
+      },
+      {
+        "date": "2026-12-10",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 60.45
+      }
+    ]
   },
-  {
-   "coin": "SOL",
-   "symbol": "SOL-USD",
-   "verdict": "Reduce",
-   "verdict_zh": "减持",
-   "rating_raw": "UNDERWEIGHT",
-   "price": 59.85,
-   "currency": "USD",
-   "stop": null,
-   "stop_note": "无单一硬止损",
-   "target": null,
-   "target_note": "无目标价",
-   "support": [],
-   "resistance": [],
-   "ma50": 81.55,
-   "ma200": 86.53,
-   "rsi": 30.92,
-   "horizon": null,
-   "triggers": [],
-   "change_vs_prev": {
-    "prev_round_label": "2026-12-08 21:00",
-    "prev_verdict": "Overweight",
-    "prev_price": 59.96,
-    "verdict_changed": true,
-    "price_change_pct": -0.18
-   },
-   "drivers": [
-    {
-     "text": "FTX/Alameda Research address transfers 258,450 SOL worth $15.65 million to Binance：（PANews",
-     "direction": "neutral",
-     "date": "2026-12-09 09:19",
-     "url": "https://www.panewslab.com/en/articles/01a25862-0a35-728b-a63c-74bdf3584df2"
-    },
-    {
-     "text": "GMX: Solana deployment hit by arbitrage attack, net loss about $420,000：（PANews",
-     "direction": "neutral",
-     "date": "2026-12-09 08:27",
-     "url": "https://www.panewslab.com/en/articles/01a25832-5910-7728-86f4-8689492df282"
-    },
-    {
-     "text": "Solana on track to 'smash' its post-quantum security deadlines, Anza CEO says：（The Block",
-     "direction": "bullish",
-     "date": "2026-12-09 08:03",
-     "url": "https://www.theblock.co/news/ecosystems/2026-12-08-solana-track-smash-post-quantum-security-deadlines-anza-451564"
-    },
-    {
-     "text": "Anza Chief Strategy Officer Jed Halfon Departs, Joins Robotics AI Company Mecka AI as Gene",
-     "direction": "neutral",
-     "date": "2026-12-09 07:48",
-     "url": "https://www.panewslab.com/en/articles/01a2580f-72f2-73d2-b56d-4e421d7ba117"
-    },
-    {
-     "text": "Crypto's quantum security deadlines are piling up and investors need to know what they act",
-     "direction": "neutral",
-     "date": "2026-12-09 07:20",
-     "url": "https://cryptoslate.com/cryptos-quantum-security-deadlines-are-piling-up-and-investors-need-to-know-what-they-actually-deliver/"
-    },
-    {
-     "text": "XRP Is Worth $15 Billion More Than Solana: Why Is XRP Worth More Than Solana With So Littl",
-     "direction": "neutral",
-     "date": "2026-12-09 03:37",
-     "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPSjEyeGg1UllDRklZODdPT05FVlRVVUVtTnBiN2NCOU9nd3JqTFhOVzFrZ0JTMi1JX3VwT01ZRnpaVG9hcUx5eUlHcDg0emh0ZWVoeVpTdHc0NnhMZnRJMDV5Z2I4V3F0YU5TMG9Qc2FvSXBCYXJhQnBDdDZUeHF6dFRiYzFZbHJyUzBBb0sxQ0EtcXBrTjkwYmpUdC1DTW9fRnZrcFJqWEUtU29abDZmenhiWVh1aW1KckZWZndIamRRcTJjQ1ZLT2IyaFNQSUFPUUxzdFZfUXp3Y1pjUnZ3Z3FISFJNWVE3Y2VwMVRkRXRCbm93REdEblJkUy0?oc=5"
-    },
-    {
-     "text": "Solana-based prediction markets platform Proto raises $5 million to offer up to 10x levera",
-     "direction": "neutral",
-     "date": "2026-12-09 02:12",
-     "url": "https://www.theblock.co/news/deals/2026-12-08-solana-prediction-markets-platform-proto-10x-leverage-funding-451576"
-    },
-    {
-     "text": "10 个月累计 +3.51%：且 9 月、10 月连续大幅上行（334.131 → 336.298 → 337.476），明显是\"再通胀\"形态",
-     "direction": "neutral",
-     "date": "9 月",
-     "url": null
-    },
-    {
-     "text": "10 个月累计 +2.78%：其中 8–10 月斜率陡峭化",
-     "direction": "neutral",
-     "date": "10 月",
-     "url": null
-    },
-    {
-     "text": "2026-11 降至 4.0%：（2025-12 为 4.4%），劳动力市场偏紧，削弱了\"因就业恶化而降息\"的可能性",
-     "direction": "bearish",
-     "date": null,
-     "url": null
-    }
-   ],
-   "report_dir": "SOL-USD_20261209_100223",
-   "updated_at": "2026-12-09T10:04:24+08:00"
+  "validation": {
+    "strict": true,
+    "market_source": "verified_snapshot",
+    "decision_source": "machine_block"
   }
- ],
- "history": {
-  "BTC": [
-   {
-    "date": "2026-11-25",
-    "slot": "21:00",
-    "verdict": "Reduce",
-    "price": 58647.0
-   },
-   {
-    "date": "2026-11-26",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 60459.21
-   },
-   {
-    "date": "2026-11-26",
-    "slot": "15:00",
-    "verdict": "Reduce",
-    "price": 60487.0
-   },
-   {
-    "date": "2026-11-26",
-    "slot": "21:00",
-    "verdict": "Reduce",
-    "price": 60784.59
-   },
-   {
-    "date": "2026-11-27",
-    "slot": "09:00",
-    "verdict": "Hold",
-    "price": 60599.86
-   },
-   {
-    "date": "2026-11-27",
-    "slot": "15:00",
-    "verdict": "Reduce",
-    "price": 61629.78
-   },
-   {
-    "date": "2026-11-27",
-    "slot": "21:00",
-    "verdict": "Hold",
-    "price": 61521.84
-   },
-   {
-    "date": "2026-11-28",
-    "slot": "09:00",
-    "verdict": "Sell",
-    "price": 59836
-   },
-   {
-    "date": "2026-11-28",
-    "slot": "21:00",
-    "verdict": "Hold",
-    "price": 59173
-   },
-   {
-    "date": "2026-11-29",
-    "slot": "09:00",
-    "verdict": "Hold",
-    "price": 59174.69
-   },
-   {
-    "date": "2026-11-29",
-    "slot": "21:00",
-    "verdict": "Sell",
-    "price": 58914.18
-   },
-   {
-    "date": "2026-11-30",
-    "slot": "09:00",
-    "verdict": "Sell",
-    "price": 58989
-   },
-   {
-    "date": "2026-11-30",
-    "slot": "21:00",
-    "verdict": "Sell",
-    "price": 59546
-   },
-   {
-    "date": "2026-12-01",
-    "slot": "09:00",
-    "verdict": "Hold",
-    "price": 59464.57
-   },
-   {
-    "date": "2026-12-01",
-    "slot": "21:00",
-    "verdict": "Hold",
-    "price": 61136.27
-   },
-   {
-    "date": "2026-12-02",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 59807.6
-   },
-   {
-    "date": "2026-12-02",
-    "slot": "21:00",
-    "verdict": "Hold",
-    "price": 59929
-   },
-   {
-    "date": "2026-12-03",
-    "slot": "09:00",
-    "verdict": "Sell",
-    "price": 59184.92
-   },
-   {
-    "date": "2026-12-03",
-    "slot": "21:00",
-    "verdict": "Sell",
-    "price": 51280.27
-   },
-   {
-    "date": "2026-12-04",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 52793.24
-   },
-   {
-    "date": "2026-12-04",
-    "slot": "21:00",
-    "verdict": "Reduce",
-    "price": 51874.72
-   },
-   {
-    "date": "2026-12-05",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 44432.88
-   },
-   {
-    "date": "2026-12-05",
-    "slot": "21:00",
-    "verdict": "Sell",
-    "price": 41368.67
-   },
-   {
-    "date": "2026-12-06",
-    "slot": "09:00",
-    "verdict": "Sell",
-    "price": 43059.08
-   },
-   {
-    "date": "2026-12-06",
-    "slot": "21:00",
-    "verdict": "Reduce",
-    "price": 46439.8
-   },
-   {
-    "date": "2026-12-07",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 46184.22
-   },
-   {
-    "date": "2026-12-07",
-    "slot": "21:00",
-    "verdict": "Reduce",
-    "price": 46800.7
-   },
-   {
-    "date": "2026-12-08",
-    "slot": "09:00",
-    "verdict": "Sell",
-    "price": 46987.57
-   },
-   {
-    "date": "2026-12-08",
-    "slot": "21:00",
-    "verdict": "Sell",
-    "price": 47623.73
-   },
-   {
-    "date": "2026-12-09",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 47375.15
-   }
-  ],
-  "ETH": [
-   {
-    "date": "2026-11-25",
-    "slot": "21:00",
-    "verdict": "Sell",
-    "price": 1645.14
-   },
-   {
-    "date": "2026-11-26",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 1697.2
-   },
-   {
-    "date": "2026-11-26",
-    "slot": "15:00",
-    "verdict": "Sell",
-    "price": 1684.0
-   },
-   {
-    "date": "2026-11-26",
-    "slot": "21:00",
-    "verdict": "Reduce",
-    "price": 1705.0
-   },
-   {
-    "date": "2026-11-27",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 1700.01
-   },
-   {
-    "date": "2026-11-27",
-    "slot": "15:00",
-    "verdict": "Reduce",
-    "price": 1732.74
-   },
-   {
-    "date": "2026-11-27",
-    "slot": "21:00",
-    "verdict": "Reduce",
-    "price": 1720.66
-   },
-   {
-    "date": "2026-11-28",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 1665.01
-   },
-   {
-    "date": "2026-11-28",
-    "slot": "21:00",
-    "verdict": "Reduce",
-    "price": 1646.02
-   },
-   {
-    "date": "2026-11-29",
-    "slot": "09:00",
-    "verdict": "Hold",
-    "price": 1639.75
-   },
-   {
-    "date": "2026-11-29",
-    "slot": "21:00",
-    "verdict": "Reduce",
-    "price": 1652.7
-   },
-   {
-    "date": "2026-11-30",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 1662.76
-   },
-   {
-    "date": "2026-11-30",
-    "slot": "21:00",
-    "verdict": "Overweight",
-    "price": 1647.1
-   },
-   {
-    "date": "2026-12-01",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 1657.03
-   },
-   {
-    "date": "2026-12-01",
-    "slot": "21:00",
-    "verdict": "Sell",
-    "price": 1710.42
-   },
-   {
-    "date": "2026-12-02",
-    "slot": "09:00",
-    "verdict": "Sell",
-    "price": 1658.29
-   },
-   {
-    "date": "2026-12-02",
-    "slot": "21:00",
-    "verdict": "Reduce",
-    "price": 1680.76
-   },
-   {
-    "date": "2026-12-03",
-    "slot": "09:00",
-    "verdict": "Sell",
-    "price": 1657.41
-   },
-   {
-    "date": "2026-12-03",
-    "slot": "21:00",
-    "verdict": "Hold",
-    "price": 1527.69
-   },
-   {
-    "date": "2026-12-04",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 1607.78
-   },
-   {
-    "date": "2026-12-04",
-    "slot": "21:00",
-    "verdict": "Sell",
-    "price": 1575.69
-   },
-   {
-    "date": "2026-12-05",
-    "slot": "09:00",
-    "verdict": "Sell",
-    "price": 1375.92
-   },
-   {
-    "date": "2026-12-05",
-    "slot": "21:00",
-    "verdict": "Sell",
-    "price": 1279.38
-   },
-   {
-    "date": "2026-12-06",
-    "slot": "09:00",
-    "verdict": "Sell",
-    "price": 1347.49
-   },
-   {
-    "date": "2026-12-06",
-    "slot": "21:00",
-    "verdict": "Sell",
-    "price": 1430.59
-   },
-   {
-    "date": "2026-12-07",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 1431.01
-   },
-   {
-    "date": "2026-12-07",
-    "slot": "21:00",
-    "verdict": "Sell",
-    "price": 1457.29
-   },
-   {
-    "date": "2026-12-08",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 1433.7
-   },
-   {
-    "date": "2026-12-08",
-    "slot": "21:00",
-    "verdict": "Sell",
-    "price": 1447.64
-   },
-   {
-    "date": "2026-12-09",
-    "slot": "09:00",
-    "verdict": "Sell",
-    "price": 1428.35
-   }
-  ],
-  "SOL": [
-   {
-    "date": "2026-11-25",
-    "slot": "21:00",
-    "verdict": "Sell",
-    "price": 67.79
-   },
-   {
-    "date": "2026-11-26",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 70.9
-   },
-   {
-    "date": "2026-11-26",
-    "slot": "15:00",
-    "verdict": "Sell",
-    "price": 70.94
-   },
-   {
-    "date": "2026-11-26",
-    "slot": "21:00",
-    "verdict": "Reduce",
-    "price": 70.86
-   },
-   {
-    "date": "2026-11-27",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 71.38
-   },
-   {
-    "date": "2026-11-27",
-    "slot": "15:00",
-    "verdict": "Sell",
-    "price": 72.96
-   },
-   {
-    "date": "2026-11-27",
-    "slot": "21:00",
-    "verdict": "Sell",
-    "price": 73.14
-   },
-   {
-    "date": "2026-11-28",
-    "slot": "09:00",
-    "verdict": "Sell",
-    "price": 71.93
-   },
-   {
-    "date": "2026-11-28",
-    "slot": "21:00",
-    "verdict": "Reduce",
-    "price": 70.63
-   },
-   {
-    "date": "2026-11-29",
-    "slot": "09:00",
-    "verdict": "Hold",
-    "price": 70.31
-   },
-   {
-    "date": "2026-11-29",
-    "slot": "21:00",
-    "verdict": "Reduce",
-    "price": 71.55
-   },
-   {
-    "date": "2026-11-30",
-    "slot": "09:00",
-    "verdict": "Hold",
-    "price": 71.52
-   },
-   {
-    "date": "2026-11-30",
-    "slot": "21:00",
-    "verdict": "Reduce",
-    "price": 70.55
-   },
-   {
-    "date": "2026-12-01",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 72.13
-   },
-   {
-    "date": "2026-12-01",
-    "slot": "21:00",
-    "verdict": "Reduce",
-    "price": 73.44
-   },
-   {
-    "date": "2026-12-02",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 72.11
-   },
-   {
-    "date": "2026-12-02",
-    "slot": "21:00",
-    "verdict": "Hold",
-    "price": 72.37
-   },
-   {
-    "date": "2026-12-03",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 71.42
-   },
-   {
-    "date": "2026-12-03",
-    "slot": "21:00",
-    "verdict": "Reduce",
-    "price": 65.14
-   },
-   {
-    "date": "2026-12-04",
-    "slot": "09:00",
-    "verdict": "Hold",
-    "price": 68.51
-   },
-   {
-    "date": "2026-12-04",
-    "slot": "21:00",
-    "verdict": "Reduce",
-    "price": 66.52
-   },
-   {
-    "date": "2026-12-05",
-    "slot": "09:00",
-    "verdict": "Sell",
-    "price": 55.09
-   },
-   {
-    "date": "2026-12-05",
-    "slot": "21:00",
-    "verdict": "Sell",
-    "price": 54.21
-   },
-   {
-    "date": "2026-12-06",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 58.21
-   },
-   {
-    "date": "2026-12-06",
-    "slot": "21:00",
-    "verdict": "Reduce",
-    "price": 60.44
-   },
-   {
-    "date": "2026-12-07",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 60.5
-   },
-   {
-    "date": "2026-12-07",
-    "slot": "21:00",
-    "verdict": "Sell",
-    "price": 61.07
-   },
-   {
-    "date": "2026-12-08",
-    "slot": "09:00",
-    "verdict": "Sell",
-    "price": 59.14
-   },
-   {
-    "date": "2026-12-08",
-    "slot": "21:00",
-    "verdict": "Overweight",
-    "price": 59.96
-   },
-   {
-    "date": "2026-12-09",
-    "slot": "09:00",
-    "verdict": "Reduce",
-    "price": 59.85
-   }
-  ]
- }
 }
