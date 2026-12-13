@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-13T09:39:22+08:00",
-  "round_label": "2026-12-13 09:00",
+  "generated_at": "2026-12-13T21:55:09+08:00",
+  "round_label": "2026-12-13 21:00",
   "round_date": "2026-12-13",
-  "slot": "09:00",
+  "slot": "21:00",
   "source": "TradingAgents trio（市场/情绪/新闻三分析师 + 辩论）",
   "disclaimer": "研究分析，仅供参考，不构成投资建议",
   "macro": {
     "fed_funds": 4.14,
     "treasury_10y": 4.93,
     "zero_cut_prob_pct": null,
-    "vix": 26,
+    "vix": 26.23,
     "btc_etf_nov_netflow_usd_billion": null
   },
   "coins": [
@@ -19,28 +19,29 @@
       "verdict": "Sell",
       "verdict_zh": "卖出",
       "rating_raw": "Sell",
-      "price": 47779.9,
+      "price": 47861.89,
       "currency": "USD",
-      "stop": 45646,
-      "stop_kind": "protective_stop",
-      "stop_note": "硬性止损 45646",
-      "target": 41949,
+      "stop": 52980,
+      "stop_kind": "tactical_short_stop",
+      "stop_note": "硬性止损 52980",
+      "target": 44000,
       "target_kind": "downside_target",
       "target_note": null,
       "support": [],
       "resistance": [
-        41949
+        44000,
+        52980
       ],
-      "ma50": 64997.7,
-      "ma200": 69836.82,
-      "rsi": 32.75,
+      "ma50": 64335.57,
+      "ma200": 69703.51,
+      "rsi": 33.03,
       "market_source": "verified_snapshot",
       "snapshot_date": "2026-12-13",
       "snapshot_values": {
-        "price": 47779.9,
-        "ma50": 64997.7,
-        "ma200": 69836.82,
-        "rsi": 32.75
+        "price": 47861.89,
+        "ma50": 64335.57,
+        "ma200": 69703.51,
+        "rsi": 33.03
       },
       "decision_source": "machine_block",
       "stop_explicit_none": false,
@@ -48,196 +49,192 @@
       "horizon": null,
       "triggers": [
         {
-          "condition": "价格跌破 **45646 美元**（箱体下沿）",
-          "action": "需无条件清除所有剩余头寸"
+          "condition": "Caller 当前持有多头",
+          "action": "利用 48000 - 50400 阻力区间分批退出"
+        },
+        {
+          "condition": "需建立空头或对冲",
+          "action": "应在 52980（布林中轨）设置严格止损，并优先考虑买入 44000 行权价的看跌期权以限制尾部风险"
         }
       ],
       "change_vs_prev": {
-        "prev_round_label": "2026-12-12 21:00",
-        "prev_verdict": "Buy",
-        "prev_price": 47989.75,
-        "verdict_changed": true,
-        "price_change_pct": -0.44
+        "prev_round_label": "2026-12-13 09:00",
+        "prev_verdict": "Sell",
+        "prev_price": 47779.9,
+        "verdict_changed": false,
+        "price_change_pct": 0.17
       },
       "drivers": [
         {
-          "text": "价格水平（推断）：工具未直接提供 BTC 报价，但由衍生品数据可反推——某巨鲸新增 238.8 BTC 空头约合 1,138 万美元（PANews",
-          "direction": "neutral",
-          "date": "2026-12-13 08:46",
-          "url": "https://www.panewslab.com/en/articles/01a26cdd-2d54-70f4-868d-649afefba946"
-        },
-        {
-          "text": "Whale Adds 238.8 BTC to Short Position, Total Shorts Rise to 1,108 BTC：（PANews",
-          "direction": "bullish",
-          "date": "2026-12-13 08:46",
-          "url": "https://www.panewslab.com/en/articles/01a26cdd-2d54-70f4-868d-649afefba946"
-        },
-        {
-          "text": "ETF 资金流：US spot Bitcoin ETFs took in $571 million this week. Fidelity alone drew $606 mill",
+          "text": "Michael Saylor 再次发布比特币 Tracker，或暗示继续增持 BTC：（PANews，2026-12-13 21:15",
           "direction": "bearish",
-          "date": "2026-12-13 07:10",
-          "url": "https://cryptoslate.com/us-spot-bitcoin-etfs-took-in-571-million-this-week-fidelity-alone-drew-606-million/"
+          "date": "2026-12-13 21:15",
+          "url": "https://www.panewslab.com/en/articles/01a26f8b-55d2-72be-be65-0beee5b27634"
         },
         {
-          "text": "Coinbase, PayPal, and Ripple Among 83 Crypto Organizations Pledging Post-Quantum Roadmaps：",
-          "direction": "neutral",
-          "date": "2026-12-13 06:42",
-          "url": "https://cryptopotato.com/coinbase-paypal-and-ripple-among-83-crypto-organizations-pledging-post-quantum-roadmaps/"
-        },
-        {
-          "text": "短期动能正在修复：Bitcoin's market cap adds $26 billion in a single day（Crypto Briefing",
+          "text": "Strategy / Saylor 是否披露新一笔增持：（PANews，2026-12-13 21:15",
           "direction": "bullish",
-          "date": "2026-12-13 05:56",
-          "url": "https://cryptobriefing.com/bitcoin-market-cap-adds-26-billion/"
+          "date": "2026-12-13 21:15",
+          "url": "https://www.panewslab.com/en/articles/01a26f8b-55d2-72be-be65-0beee5b27634"
         },
         {
-          "text": "年内表现：Bitcoin down about 45% in 2026 as gold slides roughly 14%（Crypto Briefing",
+          "text": "Bitcoin Quantum Threat: Coinbase Plans Full Cold Wallet Upgrade by January 19：（NewsBTC",
+          "direction": "bullish",
+          "date": "2026-12-13 21:07",
+          "url": "https://www.newsbtc.com/bitcoin-news/coinbase-bitcoin-quantum-wallet-upgrade/"
+        },
+        {
+          "text": "Glassnode: Bitcoin price hovers near long-term holders' cost basis of $47K, short-term hol",
+          "direction": "neutral",
+          "date": "2026-12-13 21:05",
+          "url": "https://www.panewslab.com/en/articles/01a26f82-8369-7598-89b6-359a7f8bfaa3"
+        },
+        {
+          "text": "Bitcoin's $40,000 Question, Cynthia Lummis' New Investor Bill and More: This Week in Crypt",
+          "direction": "neutral",
+          "date": "2026-12-13 21:00",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOSVo2d1FuZG95eEhRYk5NWktBLXBsdEJyYWZzVEdQRElxbU1hV01VNC1tWmVOY19IWTR4TzktR1BnRGVXa0poamN5Z3RIRWpxVEE0bDRIdE5oWkd0MlR0TVhHM2lwT04yOHhuQnlGcGo0c19uZDF5Vnl1YkViMWRTYjNqV2JfZGpoVmxybnJzUzQtQXItZzl5VENxWDdjMnlPbWQ0?oc=5"
+        },
+        {
+          "text": "Adam Back backs Bitcoin upgrade combining SHRINCS and P-521 to counter AI and quantum thre",
+          "direction": "bullish",
+          "date": "2026-12-13 20:43",
+          "url": "https://crypto.news/adam-back-bitcoin-shrincs-p521-ai-quantum-security/"
+        },
+        {
+          "text": "Cloudflare CEO Flips 'Increasingly Optimistic' on Bitcoin's Post-Quantum Fork：（U.Today",
+          "direction": "neutral",
+          "date": "2026-12-13 20:34",
+          "url": "https://u.today/cloudflare-ceo-flips-increasingly-optimistic-on-bitcoins-post-quantum-fork"
+        },
+        {
+          "text": "BlackRock's Bitcoin ETF Signals More Pain for US Investors Already Down 40%：（BeInCrypto",
+          "direction": "neutral",
+          "date": "2026-12-13 19:48",
+          "url": "https://beincrypto.com/blackrock-bitcoin-etf-ibit-death-cross/"
+        },
+        {
+          "text": "Bitcoin price stalls near $48K as Bitway surges 46% and Pi Network gains 19% weekly: Marke",
+          "direction": "bullish",
+          "date": "2026-12-13 19:36",
+          "url": "https://crypto.news/bitcoin-price-recovery-pi-network-bitway-litecoin/"
+        },
+        {
+          "text": "SkyBridge Capital Founder: Bitcoin's Slide May Worsen, Price Could Drop to Low $30,000s：（P",
           "direction": "bearish",
-          "date": "2026-12-13 05:49",
-          "url": "https://cryptobriefing.com/bitcoin-down-45-percent-2026-gold-14/"
-        },
-        {
-          "text": "Cobo Co-Founder Says AI Agent Moved $37M in Kaspa：（The Defiant，2026-12-13 05:42",
-          "direction": "neutral",
-          "date": "2026-12-13 05:42",
-          "url": "https://thedefiant.io/news/security/cobo-co-founder-says-ai-agent-moved-37m-in-kaspa"
-        },
-        {
-          "text": "Bitcoin cryptographer says moving to new signature cryptography 'has to be Bitcoin's top p",
-          "direction": "neutral",
-          "date": "2026-12-13 05:12",
-          "url": "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046"
-        },
-        {
-          "text": "A Ledger user says they lost 150 Bitcoin Ordinals from a single wallet：（CryptoSlate",
-          "direction": "neutral",
-          "date": "2026-12-13 05:10",
-          "url": "https://cryptoslate.com/a-ledger-user-says-they-lost-150-bitcoin-ordinals-from-a-single-wallet/"
-        },
-        {
-          "text": "X 帖子：@coinbureau（2026-12-09 16:38，https://x.com/coinbureau/status/2130582905017729394）称：本月",
-          "direction": "neutral",
-          "date": "2026-12-09 16:38",
-          "url": "https://x.com/coinbureau/status/2130582905017729394"
+          "date": "2026-12-13 19:15",
+          "url": "https://www.panewslab.com/en/articles/01a26f1d-3c66-7765-9899-53b01700aa9a"
         }
       ],
-      "report_dir": "BTC-USD_20261213_091154",
-      "updated_at": "2026-12-13T09:39:22+08:00"
+      "report_dir": "BTC-USD_20261213_212435",
+      "updated_at": "2026-12-13T21:55:09+08:00"
     },
     {
       "coin": "ETH",
       "symbol": "ETH-USD",
-      "verdict": "Sell",
-      "verdict_zh": "卖出",
-      "rating_raw": "Sell",
-      "price": 1464.0,
+      "verdict": "Reduce",
+      "verdict_zh": "减持",
+      "rating_raw": "Underweight",
+      "price": 1478.97,
       "currency": "USD",
-      "stop": 1620,
-      "stop_kind": "tactical_short_stop",
-      "stop_note": "硬性止损 1620",
-      "target": 1315,
-      "target_kind": "downside_target",
+      "stop": 1448.61,
+      "stop_kind": "protective_stop",
+      "stop_note": "硬性止损 1448.61",
+      "target": 1548.97,
+      "target_kind": "reduce_zone",
       "target_note": null,
       "support": [],
       "resistance": [
-        1315
+        1484.46,
+        1548.97
       ],
-      "ma50": 1873.95,
-      "ma200": 2058.7,
-      "rsi": 35.36,
+      "ma50": 1856.28,
+      "ma200": 2055.95,
+      "rsi": 37.07,
       "market_source": "verified_snapshot",
       "snapshot_date": "2026-12-13",
       "snapshot_values": {
-        "price": 1464.0,
-        "ma50": 1873.95,
-        "ma200": 2058.7,
-        "rsi": 35.36
+        "price": 1478.97,
+        "ma50": 1856.28,
+        "ma200": 2055.95,
+        "rsi": 37.07
       },
       "decision_source": "machine_block",
       "stop_explicit_none": false,
       "target_explicit_none": false,
       "horizon": null,
-      "triggers": [
-        {
-          "condition": "**将战术性做空入场区上移至 $1560-$1580 阻力带**，并要求出现滞涨信号",
-          "action": "执行"
-        },
-        {
-          "condition": "无持仓者",
-          "action": "严禁在当前位置盲目追空，应等待价格触及指定阻力区并确认受阻后再介入"
-        }
-      ],
+      "triggers": [],
       "change_vs_prev": {
-        "prev_round_label": "2026-12-12 21:00",
+        "prev_round_label": "2026-12-13 09:00",
         "prev_verdict": "Sell",
-        "prev_price": 1471.93,
-        "verdict_changed": false,
-        "price_change_pct": -0.54
+        "prev_price": 1464.0,
+        "verdict_changed": true,
+        "price_change_pct": 1.02
       },
       "drivers": [
         {
-          "text": "Abstract to Shut Down on December 15, With Over 4,100 ETH Still to Be Migrated Out：（PANews",
+          "text": "宏观环境已转为\"加息+强美元+高波动\"的组合，这是对 ETH 最不利的部分。：联邦基金有效利率在 12 月 10 日跳升至 4.14%（前一日 3.89%",
           "direction": "bearish",
-          "date": "2026-12-13 09:02",
-          "url": "https://www.panewslab.com/en/articles/01a26cec-1c9d-7707-9c2d-ceb62b55952d"
+          "date": "12 月 10 日",
+          "url": null
         },
         {
-          "text": "Ethereum's quantum proposal could leave smaller validators without a vote on transaction f",
-          "direction": "neutral",
-          "date": "2026-12-13 06:10",
-          "url": "https://cryptoslate.com/ethereums-quantum-proposal-could-leave-smaller-validators-without-a-vote-on-transaction-finality/"
-        },
-        {
-          "text": "Can Tron and Solana Benefit From Ethereum's Shrinking Stablecoin Market Share?：（24/7 Wall",
-          "direction": "neutral",
-          "date": "2026-12-13 04:41",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnhvaTVOQkJTa1o5OGQ5RU1qdjJRNzA0Q2xmVVl5SjFaTU9RSHdXSTFzYXVXalY0dFFlRDVvbHZtM0ZseXZyWjRyajdRNkE3OS1PQzNUdlotQmx2aG1GSWpxWDBOaDFNeFhPci12ZEFiOVNxQTlkWE05TDVPX1FZX1RKSldTcEpuM3VNdmdSWVRlMlVKbjFFcjRrV2lZNGx5OWJvUmVkVm1FbWZkYUZrcldnWkt6UU9INTIwLVA1ZG1VdEd6N1JaUDl2R3lUOVdr?oc=5"
-        },
-        {
-          "text": "Base founder: Base network should support multiple post-quantum signature schemes, but not",
-          "direction": "neutral",
-          "date": "2026-12-12 23:56",
-          "url": "https://www.panewslab.com/en/articles/01a26af8-69f8-74d3-b78f-9c7cf376baf0"
-        },
-        {
-          "text": "Address Withdraws 2,851.6 ETH (~$4.173M) from Binance After Three-Month Gap：（PANews",
-          "direction": "neutral",
-          "date": "2026-12-12 20:40",
-          "url": "https://www.panewslab.com/en/articles/01a26a44-92f6-7350-b4f0-a2af408bd4d8"
-        },
-        {
-          "text": "Address Sells $6.97M of ETH Over Six Days, Now Nearly Fully Liquidated：（PANews",
+          "text": "ETH 自身处于投降式抛售（capitulation）阶段：自 2025 年 9 月约 $5,000 高点回撤近 70%",
           "direction": "bearish",
-          "date": "2026-12-12 20:28",
-          "url": "https://www.panewslab.com/en/articles/01a26a3a-114d-756c-8856-53aa8772725e"
+          "date": "2025 年 9 月",
+          "url": null
         },
         {
-          "text": "BlackRock says L2 fee sharing may improve Ether value accrual：（Cointelegraph",
-          "direction": "neutral",
-          "date": "2026-12-04 21:01",
-          "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual"
-        },
-        {
-          "text": "Ethereum's next post-quantum test puts 65,536 validators on the clock：（Cointelegraph",
-          "direction": "neutral",
-          "date": "2026-12-04 15:17",
-          "url": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock"
-        },
-        {
-          "text": "Fed rate cut by January 2027 meeting?：Yes 1%",
+          "text": "质押退出队列形成显性供给悬顶：退出队列达 约 147 万 ETH，是进入队列的 3.6 倍，两周内从近乎空队列变成满载（按 ~$1,250 计约 18 亿美元潜在抛压）",
           "direction": "neutral",
           "date": null,
           "url": null
         },
         {
-          "text": "Fed rate cut by March 2027 meeting?：Yes 6%（一周 -2.0pp）",
+          "text": "但 ETH 拥有一条独特的结构性多头叙事：后量子（PQ）迁移能力。：Polymarket 定价\"ETH 量子抗性签名升级在 2027 年底前激活\"概率高达 79%",
+          "direction": "bullish",
+          "date": "2027 年 6 月",
+          "url": null
+        },
+        {
+          "text": "AI 泡沫破裂风险是本周最大的宏观变量：Polymarket \"AI bubble burst in 2026?\" 一周内暴涨 26.4pp 至 49%（430 万美元成交额）",
+          "direction": "neutral",
+          "date": "8 月",
+          "url": null
+        },
+        {
+          "text": "4.14%（2026‑12‑10）：一年前 3.64%，年化 +50bp；12 月 9 日→10 日单日跳升 25bp，确认本轮加息落地",
+          "direction": "bullish",
+          "date": "12 月 9 日",
+          "url": null
+        },
+        {
+          "text": "4.15%：说明这不是短期资金面噪声，而是政策利率重定价",
+          "direction": "neutral",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "Yes 100%：；`Fed hike‑hike‑hike（Dec‑Jan‑Mar）` 34%（周 +11.5pp）",
+          "direction": "neutral",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "337.196（2026‑11）：同比 +3.42%（去年同期 326.031）；10 月 337.476 → 11 月 337.196，环比略降但同比仍在 3% 上方",
+          "direction": "neutral",
+          "date": "10 月",
+          "url": null
+        },
+        {
+          "text": "131.312（2026‑10）：同比 +2.78%，回落缓慢",
           "direction": "neutral",
           "date": null,
           "url": null
         }
       ],
-      "report_dir": "ETH-USD_20261213_092303",
-      "updated_at": "2026-12-13T09:39:22+08:00"
+      "report_dir": "ETH-USD_20261213_213920",
+      "updated_at": "2026-12-13T21:55:09+08:00"
     },
     {
       "coin": "SOL",
@@ -245,125 +242,114 @@
       "verdict": "Reduce",
       "verdict_zh": "减持",
       "rating_raw": "Underweight",
-      "price": 57.35,
+      "price": 57.5,
       "currency": "USD",
-      "stop": 52.7,
+      "stop": 53.33,
       "stop_kind": "protective_stop",
-      "stop_note": "硬性止损 52.7",
-      "target": null,
-      "target_kind": null,
-      "target_note": "无目标价",
-      "support": [
-        53.33,
-        52.7
+      "stop_note": "硬性止损 53.33",
+      "target": 64.74,
+      "target_kind": "reduce_zone",
+      "target_note": null,
+      "support": [],
+      "resistance": [
+        64.74
       ],
-      "resistance": [],
-      "ma50": 77.86,
-      "ma200": 86.01,
-      "rsi": 31.22,
+      "ma50": 76.96,
+      "ma200": 85.88,
+      "rsi": 31.86,
       "market_source": "verified_snapshot",
       "snapshot_date": "2026-12-13",
       "snapshot_values": {
-        "price": 57.35,
-        "ma50": 77.86,
-        "ma200": 86.01,
-        "rsi": 31.22
+        "price": 57.5,
+        "ma50": 76.96,
+        "ma200": 85.88,
+        "rsi": 31.86
       },
       "decision_source": "machine_block",
       "stop_explicit_none": false,
-      "target_explicit_none": true,
+      "target_explicit_none": false,
       "horizon": null,
       "triggers": [
         {
-          "condition": "没有反弹流动性",
-          "action": "应分批限价减仓，避免在 `SOL-USD` 日波动率偏高、衍生品流动性偏薄的环境下一次性冲击价格"
-        },
-        {
-          "condition": "收盘跌破 52.70 后无法快速收回",
-          "action": "进一步减仓至接近空仓或仅保留象征性观察仓"
+          "condition": "持有仓位",
+          "action": "应密切关注 $53.33 支撑位，若有效跌破需执行进一步减仓"
         }
       ],
       "change_vs_prev": {
-        "prev_round_label": "2026-12-12 21:00",
-        "prev_verdict": "Buy",
-        "prev_price": 58.21,
-        "verdict_changed": true,
-        "price_change_pct": -1.48
+        "prev_round_label": "2026-12-13 09:00",
+        "prev_verdict": "Reduce",
+        "prev_price": 57.35,
+        "verdict_changed": false,
+        "price_change_pct": 0.26
       },
       "drivers": [
         {
-          "text": "Can Tron and Solana Benefit From Ethereum's Shrinking Stablecoin Market Share?：（24/7 Wall",
-          "direction": "neutral",
-          "date": "2026-12-13 04:41",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQcnhvaTVOQkJTa1o5OGQ5RU1qdjJRNzA0Q2xmVVl5SjFaTU9RSHdXSTFzYXVXalY0dFFlRDVvbHZtM0ZseXZyWjRyajdRNkE3OS1PQzNUdlotQmx2aG1GSWpxWDBOaDFNeFhPci12ZEFiOVNxQTlkWE05TDVPX1FZX1RKSldTcEpuM3VNdmdSWVRlMlVKbjFFcjRrV2lZNGx5OWJvUmVkVm1FbWZkYUZrcldnWkt6UU9INTIwLVA1ZG1VdEd6N1JaUDl2R3lUOVdr?oc=5"
+          "text": "ETF 资金流的\"技术性\"提示：比特币 ETF 如何在不进行新的市场买入的情况下记录资金流入（CryptoSlate，2026-12-13 21:15",
+          "direction": "bullish",
+          "date": "2026-12-13 21:15",
+          "url": "https://cryptoslate.com/how-a-bitcoin-etf-can-record-an-inflow-without-a-new-market-purchase/"
         },
         {
-          "text": "Solana and BNB Chain hold about 67% of tokenized stock market cap, Token Terminal data sho",
+          "text": "瑞士大型银行 EFG 完成首笔 Solana 上真实代币化交易（与 SBI 和 Fireblocks 合作）：（Crypto.News，2026-12-13 16:45",
           "direction": "neutral",
-          "date": "2026-12-13 04:22",
-          "url": "https://cryptobriefing.com/solana-bnb-chain-tokenized-stock-market-cap/"
+          "date": "2026-12-13 16:45",
+          "url": "https://crypto.news/efg-bank-first-tokenized-trades-solana-sbi-fireblocks/"
         },
         {
-          "text": "'gg no re': Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds：（The Block",
-          "direction": "neutral",
+          "text": "Hylo 就 986 万美元 Solana 攻击提出 10% 悬赏以追回资金：（Cointelegraph/SOL，2026-12-13 15:07",
+          "direction": "bearish",
+          "date": "2026-12-13 15:07",
+          "url": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit"
+        },
+        {
+          "text": "Hylo：直接损失限于 Earn Pool；xSOL、xBTC、hyUSD 等仍全额抵押：（PANews，2026-12-13 10:10",
+          "direction": "bearish",
+          "date": "2026-12-13 10:10",
+          "url": "https://www.panewslab.com/en/articles/01a26d2a-9868-7365-9d26-863101c0ce86"
+        },
+        {
+          "text": "\"'gg no re'：黑客 12 秒从 Solana 协议 Hylo 获得 520 万美元\"：（The Block，2026-12-13 00:12",
+          "direction": "bearish",
           "date": "2026-12-13 00:12",
           "url": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033"
         },
         {
-          "text": "Phoenix Overtakes Jupiter in Solana Perps Open Interest：（The Defiant，2026-12-12 23:34",
+          "text": "Solana 在主网激活 SIMD-0433，在程序升级时自动调整账户大小，并退还多余租金：（PANews，2026-12-12 23:34→报道日期 2026-12-12",
+          "direction": "bullish",
+          "date": "2026-12-12 23:34",
+          "url": "https://www.panewslab.com/en/articles/01a26a42-7f36-7750-b04e-ec31b07b7a43"
+        },
+        {
+          "text": "Phoenix 在 Solana 永续未平仓合约规模上超越 Jupiter：（The Defiant，2026-12-12 23:34",
           "direction": "bullish",
           "date": "2026-12-12 23:34",
           "url": "https://thedefiant.io/news/defi/phoenix-overtakes-jupiter-in-solana-perps-open-interest"
         },
         {
-          "text": "Solana activates SIMD-0433 on mainnet, enabling automatic account resizing during program",
-          "direction": "bullish",
-          "date": "2026-12-12 20:37",
-          "url": "https://www.panewslab.com/en/articles/01a26a42-7f36-7750-b04e-ec31b07b7a43"
-        },
-        {
-          "text": "Solana DeFi Protocol Hylo Loses $9.86M in Flash Loan Exploit：（CoinGape，2026-12-12 18:25",
-          "direction": "neutral",
+          "text": "Solana DeFi 协议 Hylo 在闪电贷攻击中损失 986 万美元：（CoinGape，2026-12-12 18:25",
+          "direction": "bearish",
           "date": "2026-12-12 18:25",
           "url": "https://coingape.com/solana-defi-protocol-hylo-loses-9-86m-in-flash-loan-exploit/"
         },
         {
-          "text": "Hylo Offers 10% Bounty to Recover Funds From Exploit：（The Defiant，2026-12-12 14:32",
-          "direction": "neutral",
+          "text": "Hylo 就攻击提出 10% 悬赏追回资金：（The Defiant，2026-12-12 14:32",
+          "direction": "bearish",
           "date": "2026-12-12 14:32",
           "url": "https://thedefiant.io/news/hacks/hylo-offers-10-bounty-to-recover-funds-from-exploit"
         },
         {
-          "text": "Crypto ETFs attract $527M as Fidelity leads Bitcoin fund recovery：（Crypto.News",
+          "text": "加密市场综述：Nasdaq 计划 2027 年推出公司支持的代币化股票：（INN，2026-12-12 00:05",
           "direction": "bullish",
-          "date": "2026-12-12 14:32",
-          "url": "https://crypto.news/crypto-etf-inflows-bitcoin-ethereum-december-11-2026/"
-        },
-        {
-          "text": "有效联邦基金利率跳升（最关键的流动性信号）：Fed Funds Effective Rate 在 2026-12-10 报 4.14%",
-          "direction": "neutral",
-          "date": "11 月",
-          "url": null
-        },
-        {
-          "text": "收益率曲线接近平坦：10Y–2Y 利差 12 月 11 日报 0.14%，自 5 月的 0.48% 收窄 70.8%；12 月 9–11 日均为 0.14–0.15%",
-          "direction": "bearish",
-          "date": "12 月 11 日",
-          "url": null
+          "date": "2026-12-12 00:05",
+          "url": "https://investingnews.com/cryptocurrency-market-recap"
         }
       ],
-      "report_dir": "SOL-USD_20261213_093721",
-      "updated_at": "2026-12-13T09:39:22+08:00"
+      "report_dir": "SOL-USD_20261213_215308",
+      "updated_at": "2026-12-13T21:55:09+08:00"
     }
   ],
   "history": {
     "BTC": [
-      {
-        "date": "2026-11-28",
-        "slot": "21:00",
-        "verdict": "Hold",
-        "price": 59173
-      },
       {
         "date": "2026-11-29",
         "slot": "09:00",
@@ -537,15 +523,15 @@
         "slot": "09:00",
         "verdict": "Sell",
         "price": 47779.9
+      },
+      {
+        "date": "2026-12-13",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 47861.89
       }
     ],
     "ETH": [
-      {
-        "date": "2026-11-28",
-        "slot": "21:00",
-        "verdict": "Reduce",
-        "price": 1646.02
-      },
       {
         "date": "2026-11-29",
         "slot": "09:00",
@@ -719,15 +705,15 @@
         "slot": "09:00",
         "verdict": "Sell",
         "price": 1464.0
+      },
+      {
+        "date": "2026-12-13",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 1478.97
       }
     ],
     "SOL": [
-      {
-        "date": "2026-11-28",
-        "slot": "21:00",
-        "verdict": "Reduce",
-        "price": 70.63
-      },
       {
         "date": "2026-11-29",
         "slot": "09:00",
@@ -901,6 +887,12 @@
         "slot": "09:00",
         "verdict": "Reduce",
         "price": 57.35
+      },
+      {
+        "date": "2026-12-13",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 57.5
       }
     ]
   },
