@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-20T21:40:06+08:00",
-  "round_label": "2026-12-20 21:00",
-  "round_date": "2026-12-20",
-  "slot": "21:00",
+  "generated_at": "2026-12-21T09:51:45+08:00",
+  "round_label": "2026-12-21 09:00",
+  "round_date": "2026-12-21",
+  "slot": "09:00",
   "source": "TradingAgents trio（市场/情绪/新闻三分析师 + 辩论）",
   "disclaimer": "研究分析，仅供参考，不构成投资建议",
   "macro": {
     "fed_funds": 4.14,
     "treasury_10y": 4.99,
     "zero_cut_prob_pct": null,
-    "vix": 20,
-    "btc_etf_nov_netflow_usd_billion": null
+    "vix": 20.38,
+    "btc_etf_nov_netflow_usd_billion": -0.78
   },
   "coins": [
     {
@@ -19,289 +19,212 @@
       "verdict": "Reduce",
       "verdict_zh": "减持",
       "rating_raw": "Underweight",
-      "price": 47246.97,
+      "price": 45992.5,
       "currency": "USD",
-      "stop": 42280,
-      "stop_kind": "protective_stop",
-      "stop_note": "硬性止损 42280",
+      "stop": null,
+      "stop_kind": null,
+      "stop_note": "无单一硬止损",
       "target": null,
       "target_kind": null,
       "target_note": "无目标价",
       "support": [],
       "resistance": [],
-      "ma50": 59613.59,
-      "ma200": 68814.17,
-      "rsi": 38.52,
+      "ma50": 59588.5,
+      "ma200": 68807.9,
+      "rsi": 35.82,
       "market_source": "verified_snapshot",
-      "snapshot_date": "2026-12-20",
+      "snapshot_date": "2026-12-21",
       "snapshot_values": {
-        "price": 47246.97,
-        "ma50": 59613.59,
-        "ma200": 68814.17,
-        "rsi": 38.52
+        "price": 45992.5,
+        "ma50": 59588.5,
+        "ma200": 68807.9,
+        "rsi": 35.82
+      },
+      "decision_source": "machine_block",
+      "stop_explicit_none": true,
+      "target_explicit_none": true,
+      "horizon": "3–6 months",
+      "triggers": [
+        {
+          "condition": "持有部位",
+          "action": "建议在反弹至 47000-50000 区间时逐步减仓，以规避进一步下探至 $40000 甚至 $35000 的风险"
+        }
+      ],
+      "change_vs_prev": {
+        "prev_round_label": "2026-12-20 21:00",
+        "prev_verdict": "Reduce",
+        "prev_price": 47246.97,
+        "verdict_changed": false,
+        "price_change_pct": -2.66
+      },
+      "drivers": [
+        {
+          "text": "Michael Saylor Makes a Bold Bitcoin Quantum Claim：(2026-12-21 08:47",
+          "direction": "neutral",
+          "date": "2026-12-21 08:47",
+          "url": "https://beincrypto.com/michael-saylor-bitcoin-quantum-security/"
+        },
+        {
+          "text": "Bitcoin Developer James O'Beirne Proposes Hashstone Post-Quantum Plan：(2026-12-21 08:24",
+          "direction": "neutral",
+          "date": "2026-12-21 08:24",
+          "url": "https://www.panewslab.com/en/articles/"
+        },
+        {
+          "text": "Bitcoin Investors Rack Up $400 Billion in Losses：(2026-12-21 08:22",
+          "direction": "neutral",
+          "date": "2026-12-21 08:22",
+          "url": "https://news.google.com/rss/articles/"
+        },
+        {
+          "text": "ETF遭遇大规模赎回：单周净流出$7.8亿，机构资金撤离信号明显",
+          "direction": "bearish",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "Bitcoin falls near $46,000 amid US rate fears and options expiry：(2026-12-21 08:03",
+          "direction": "neutral",
+          "date": "2026-12-21 08:03",
+          "url": "https://news.google.com/rss/articles/"
+        },
+        {
+          "text": "Galaxy's 1,211 BTC Estimate Says About Ledger：(2026-12-21 07:17",
+          "direction": "neutral",
+          "date": "2026-12-21 07:17",
+          "url": "https://thedefiant.io/news/security/what-galaxy-s-1-211-btc-estimate-says-about-ledger"
+        },
+        {
+          "text": "Arizona Senator Wendy Rogers Proposes Bill for Third Time：(2026-12-21 03:00",
+          "direction": "neutral",
+          "date": "2026-12-21 03:00",
+          "url": "https://www.panewslab.com/en/articles/"
+        },
+        {
+          "text": "Hodler's Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything：(20",
+          "direction": "neutral",
+          "date": "2026-12-21 03:00",
+          "url": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything"
+        },
+        {
+          "text": "Chinese Researcher Uses OpenAI to Attack Bitcoin's Cryptography：(2026-12-17 04:36",
+          "direction": "neutral",
+          "date": "2026-12-17 04:36",
+          "url": "https://decrypt.co/385258/chinese-researcher-uses-openai-attack-bitcoin-cryptography"
+        },
+        {
+          "text": "Bitcoin sinks below $43K as investors pull $780M from ETFs：(2026-12-17 00:24",
+          "direction": "neutral",
+          "date": "2026-12-17 00:24",
+          "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs"
+        }
+      ],
+      "report_dir": "BTC-USD_20261221_092134",
+      "updated_at": "2026-12-21T09:51:45+08:00"
+    },
+    {
+      "coin": "ETH",
+      "symbol": "ETH-USD",
+      "verdict": "Reduce",
+      "verdict_zh": "减持",
+      "rating_raw": "Underweight",
+      "price": 1516.71,
+      "currency": "USD",
+      "stop": 1358.84,
+      "stop_kind": "protective_stop",
+      "stop_note": "硬性止损 1358.84",
+      "target": null,
+      "target_kind": null,
+      "target_note": "无目标价",
+      "support": [],
+      "resistance": [],
+      "ma50": 1737.21,
+      "ma200": 2038.08,
+      "rsi": 46.83,
+      "market_source": "verified_snapshot",
+      "snapshot_date": "2026-12-21",
+      "snapshot_values": {
+        "price": 1516.71,
+        "ma50": 1737.21,
+        "ma200": 2038.08,
+        "rsi": 46.83
+      },
+      "decision_source": "machine_block",
+      "stop_explicit_none": false,
+      "target_explicit_none": true,
+      "horizon": "4–8 周",
+      "triggers": [
+        {
+          "condition": "日线收盘有效站上 1737.19 美元、成交量明显扩张且 ETH 资金流入持续",
+          "action": "才考虑回补至标准配置，初始止损可参照 1655.37 美元或按 1.5 倍 ATR 97.30 美元设置约 146 美元缓冲"
+        }
+      ],
+      "change_vs_prev": {
+        "prev_round_label": "2026-12-20 21:00",
+        "prev_verdict": "Hold",
+        "prev_price": 1568.76,
+        "verdict_changed": true,
+        "price_change_pct": -3.32
+      },
+      "drivers": [],
+      "report_dir": "ETH-USD_20261221_093721",
+      "updated_at": "2026-12-21T09:51:45+08:00"
+    },
+    {
+      "coin": "SOL",
+      "symbol": "SOL-USD",
+      "verdict": "Reduce",
+      "verdict_zh": "减持",
+      "rating_raw": "Underweight",
+      "price": 58.82,
+      "currency": "USD",
+      "stop": 49.5,
+      "stop_kind": "protective_stop",
+      "stop_note": "硬性止损 49.5",
+      "target": null,
+      "target_kind": null,
+      "target_note": "无目标价",
+      "support": [],
+      "resistance": [],
+      "ma50": 71.06,
+      "ma200": 85.09,
+      "rsi": 41.39,
+      "market_source": "verified_snapshot",
+      "snapshot_date": "2026-12-21",
+      "snapshot_values": {
+        "price": 58.82,
+        "ma50": 71.06,
+        "ma200": 85.09,
+        "rsi": 41.39
       },
       "decision_source": "machine_block",
       "stop_explicit_none": false,
       "target_explicit_none": true,
       "horizon": null,
-      "triggers": [
-        {
-          "condition": "必须保留少量敞口",
-          "action": "需通过期权对冲或极小仓位左侧试探来管理 12-26 期权到期的流动性风险"
-        }
-      ],
+      "triggers": [],
       "change_vs_prev": {
-        "prev_round_label": "2026-12-20 09:00",
-        "prev_verdict": "Reduce",
-        "prev_price": 46699.11,
-        "verdict_changed": false,
-        "price_change_pct": 1.17
-      },
-      "drivers": [
-        {
-          "text": "12-20 20:12：圣诞周两大测试仅相隔两天——周三美国通胀数据、周五近 140 亿美元加密期权到期，两者与假日成交清淡叠加，可能放大价格波动（CoinGape",
-          "direction": "neutral",
-          "date": "2026-12-20 20:12",
-          "url": "https://coingape.com/markets/top-major-macro-events-that-could-shake-the-crypto-market-this-christmas-week/"
-        },
-        {
-          "text": "12-20 20:08：\"Bitcoin repeatedly falls on days when stocks fall\"（Google News Crypto/Magzter",
-          "direction": "neutral",
-          "date": "2026-12-20 20:08",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxONGdKNUZ6RHZwckF3cldXWVFzalF5Mnd4bElRWkxmQXBEZFp3anZWVkFxdkNtaHdBUHlzNmp4Y3hLM3BMVW9oZUgyV0xLWWtTX1Y0bkZPT1pWOXd5VktyZlJPZmZEaGVnYXdHWlRybUZRWTBfN284WGtTTGg0WmNnZmZEOXFNYTFZMkR1QlRTdHpKNXNTQzM5RFFhM2p6UjlLb1FueFByMnVmNVl0enc?oc=5"
-        },
-        {
-          "text": "12-20 19:38：XRP 律师 John Deaton 警告，核心开发者围绕量子升级的分裂才是\"对比特币最大的威胁\"（U.Today，2026-12-20 19:38",
-          "direction": "bearish",
-          "date": "2026-12-20 19:38",
-          "url": "https://u.today/the-biggest-threat-to-bitcoin-xrp-lawyer-sounds-alarm-as-core-devs-clash-over"
-        },
-        {
-          "text": "12-20 19:37：Santiment 指出量子恐慌曾占加密相关讨论近 70%，当前热度显著回落，出现情绪结构转变（CryptoPotato，2026-12-20 19:37",
-          "direction": "neutral",
-          "date": "2026-12-20 19:37",
-          "url": "https://cryptopotato.com/is-bitcoin-finally-turning-the-corner-santiment-highlights-a-major-shift/"
-        },
-        {
-          "text": "12-20 19:14：CryptoQuant 分析师 Darkfost（经 PANews 转述）称保守估算约 28.00% 的 BTC 链上暴露（公钥/支付脚本已暴露）",
-          "direction": "neutral",
-          "date": "2026-12-20 19:14",
-          "url": "https://www.panewslab.com/en/articles/01a29328-ccab-7008-a56f-bc67cc059700"
-        },
-        {
-          "text": "12-20 19:12：周五现货比特币 ETF 合计 净流入 $12.6M，其中 BlackRock 一家吸金 $19M，其余 11 只合计净流出 $6M（CryptoSlate",
-          "direction": "bearish",
-          "date": "2026-12-20 19:12",
-          "url": "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/"
-        },
-        {
-          "text": "12-20 19:03：BTC 再度跌破 $47,000，加密总市值降至 $1.72 万亿（Crypto.News，2026-12-20 19:03",
-          "direction": "bearish",
-          "date": "2026-12-20 19:03",
-          "url": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"
-        },
-        {
-          "text": "ETF 外流超过 $902M：（Crypto.News，2026-12-20 19:03",
-          "direction": "neutral",
-          "date": "2026-12-20 19:03",
-          "url": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"
-        },
-        {
-          "text": "12-20 19:03 / 17:44：AI 安全担忧再起，BTC 与 ETH、XRP 同步走弱、山寨币更弱（Crypto.News，2026-12-20 19:03",
-          "direction": "bearish",
-          "date": "2026-12-20 19:03",
-          "url": "https://crypto.news/bitcoin-price-drops-ai-security-fears-crypto-market/"
-        },
-        {
-          "text": "12-20 18:16：两周内约 770 亿美元 BTC 完成迁移，量子暴露比例首次跌破 30%，为史上最大规模同类迁移（BeInCrypto，2026-12-20 18:16",
-          "direction": "neutral",
-          "date": "2026-12-20 18:16",
-          "url": "https://beincrypto.com/bitcoin-quantum-exposure-record-migration-below-30/"
-        }
-      ],
-      "report_dir": "BTC-USD_20261220_210952",
-      "updated_at": "2026-12-20T21:40:06+08:00"
-    },
-    {
-      "coin": "ETH",
-      "symbol": "ETH-USD",
-      "verdict": "Hold",
-      "verdict_zh": "持有",
-      "rating_raw": "Hold",
-      "price": 1568.76,
-      "currency": "USD",
-      "stop": 1474.85,
-      "stop_kind": "protective_stop",
-      "stop_note": "硬性止损 1474.85",
-      "target": 1662.07,
-      "target_kind": "upside_target",
-      "target_note": null,
-      "support": [
-        1474.85
-      ],
-      "resistance": [
-        1453.43,
-        1662.07
-      ],
-      "ma50": 1738.25,
-      "ma200": 2038.34,
-      "rsi": 50.99,
-      "market_source": "verified_snapshot",
-      "snapshot_date": "2026-12-20",
-      "snapshot_values": {
-        "price": 1568.76,
-        "ma50": 1738.25,
-        "ma200": 2038.34,
-        "rsi": 50.99
-      },
-      "decision_source": "machine_block",
-      "stop_explicit_none": false,
-      "target_explicit_none": false,
-      "horizon": null,
-      "triggers": [
-        {
-          "condition": "价格有效跌破 1474.85",
-          "action": "重新评估转空/减仓"
-        },
-        {
-          "condition": "有效突破 1662.07 且量能配合",
-          "action": "重新评估转多/加仓"
-        }
-      ],
-      "change_vs_prev": {
-        "prev_round_label": "2026-12-20 09:00",
-        "prev_verdict": "Reduce",
-        "prev_price": 1554.01,
+        "prev_round_label": "2026-12-20 21:00",
+        "prev_verdict": "Hold",
+        "prev_price": 61.13,
         "verdict_changed": true,
-        "price_change_pct": 0.95
+        "price_change_pct": -3.78
       },
       "drivers": [
         {
-          "text": "Tornado Cash 净流出 $1.18 亿：池中仍滞留约 $3.69 亿无法打补丁（The Defiant",
+          "text": "Zelle’s Solana Demo Previewed Cross-Border Payments：（The Defiant，2026-12-21 06:53",
+          "direction": "neutral",
+          "date": "2026-12-21 06:53",
+          "url": "https://thedefiant.io/converge/tradfi-and-fintech/zelle-s-solana-demo-previewed-cross-border-payments"
+        },
+        {
+          "text": "Are Memecoins Dead? The Case for a Comeback After an 88% Crash：（NewsBTC，2026-12-20 22:01",
+          "direction": "neutral",
+          "date": "2026-12-20 22:01",
+          "url": "https://www.newsbtc.com/meme-coins/are-memecoins-dead/"
+        },
+        {
+          "text": "本周有两个明确的波动引爆点：周三（12/23）美国通胀数据、周五（12/26）近 140 亿美元加密期权到期，两者叠加圣诞假期流动性稀薄（CoinGape",
           "direction": "bearish",
-          "date": "2026-12-20 17:29",
-          "url": null
-        },
-        {
-          "text": "量子安全升级路线图：以太坊基金会进入\"war mode\"，目标 2027 年 Q1 推出 Hegotá 分叉，让钱包在无需迁移资金的情况下具备量子抗性（Cointelegraph",
-          "direction": "bullish",
-          "date": "2026-12-20 17:05",
-          "url": null
-        },
-        {
-          "text": "Solana 在代币化股票钱包增长上超越以太坊和 BNB Chain：（U.Today，2026-12-19 22:53）",
-          "direction": "bullish",
-          "date": "2026-12-19 22:53",
-          "url": null
-        },
-        {
-          "text": "价值累积叙事：BlackRock 表示 L2 费用分成机制可能改善 ETH 价值累积（Cointelegraph，2026-12-04 21:01）",
-          "direction": "neutral",
-          "date": "2026-12-04 21:01",
-          "url": null
-        },
-        {
-          "text": "ETH-USD price context：From news, ETH has been falling hard. Bitcoin fell below $43,000-$44",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "Macro：Fed funds rate jumped from 3.88-3.89 to 4.14 in mid-December — a hike happened. Fed",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "Prediction markets：Fed rate cut by Jan 2027 = 1%, March 2027 = 4%, July 2027 = 38%. So Fed",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "ETH news：Quantum-resistant upgrades planned (Hegotá fork 2027), Tornado Cash outflows, sec",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "X post：USDT overtook ETH to become #2 crypto.",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "$140 亿加密期权到期",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        }
-      ],
-      "report_dir": "ETH-USD_20261220_212157",
-      "updated_at": "2026-12-20T21:40:06+08:00"
-    },
-    {
-      "coin": "SOL",
-      "symbol": "SOL-USD",
-      "verdict": "Hold",
-      "verdict_zh": "持有",
-      "rating_raw": "Hold",
-      "price": 61.13,
-      "currency": "USD",
-      "stop": 54.15,
-      "stop_kind": "protective_stop",
-      "stop_note": "硬性止损 54.15",
-      "target": 71.1,
-      "target_kind": "upside_target",
-      "target_note": null,
-      "support": [],
-      "resistance": [
-        71.1
-      ],
-      "ma50": 71.1,
-      "ma200": 85.1,
-      "rsi": 45.78,
-      "market_source": "verified_snapshot",
-      "snapshot_date": "2026-12-20",
-      "snapshot_values": {
-        "price": 61.13,
-        "ma50": 71.1,
-        "ma200": 85.1,
-        "rsi": 45.78
-      },
-      "decision_source": "machine_block",
-      "stop_explicit_none": false,
-      "target_explicit_none": false,
-      "horizon": null,
-      "triggers": [
-        {
-          "condition": "`SOL-USD` 已高于 caller 自身高波动加密资产基准",
-          "action": "应先降至中性配置"
-        },
-        {
-          "condition": "已在中性或低配",
-          "action": "维持现有 `SOL-USD` 仓位"
-        },
-        {
-          "condition": "空仓",
-          "action": "不在 61.01 附近新开 aggressive long"
-        },
-        {
-          "condition": "caller 有期权工具",
-          "action": "考虑用看跌期权或价差对冲尾部风险，而不是直接卖出现货"
-        }
-      ],
-      "change_vs_prev": {
-        "prev_round_label": "2026-12-20 09:00",
-        "prev_verdict": "Reduce",
-        "prev_price": 59.83,
-        "verdict_changed": true,
-        "price_change_pct": 2.17
-      },
-      "drivers": [
-        {
-          "text": "Top Major Macro Events That Could Shake the Crypto Market This Christmas Week：（CoinGape",
-          "direction": "neutral",
           "date": "2026-12-20 20:12",
           "url": "https://coingape.com/markets/top-major-macro-events-that-could-shake-the-crypto-market-this-christmas-week/"
         },
@@ -312,10 +235,10 @@
           "url": "https://thedefiant.io/news/blockchains/solana-opens-public-testnet-for-post-quantum-signing"
         },
         {
-          "text": "How Solana lost market share even as its tokenized stock trading grew 28-fold：（CryptoSlate",
-          "direction": "neutral",
-          "date": "2026-12-20 04:30",
-          "url": "https://cryptoslate.com/how-solana-lost-market-share-even-as-its-tokenized-stock-trading-grew-28-fold/"
+          "text": "SOL 正处于技术性反弹阶段：12月19日价格约 $59.66，从约 $54 反弹、盘中一度站上 $60，反弹期间成交额达 $34 亿",
+          "direction": "bullish",
+          "date": "2026-12-20 03:31",
+          "url": "https://coingape.com/markets/solana-price-outlook-as-cup-and-handle-breakout-gains-momentum-is-80-next/"
         },
         {
           "text": "Solana Price Outlook as Cup and Handle Breakout Gains Momentum: Is $80 Next?：（CoinGape",
@@ -331,12 +254,12 @@
         },
         {
           "text": "Solana Flips Ethereum and BNB Chain in Tokenized Stock Wallet Growth：（U.Today",
-          "direction": "bullish",
+          "direction": "neutral",
           "date": "2026-12-19 22:53",
           "url": "https://u.today/solana-flips-ethereum-and-bnb-chain-in-tokenized-stock-wallet-growth"
         },
         {
-          "text": "Solana Co-founder Proposes AI Agent Task Scheduling Rules…：（PANews，2026-12-19 21:23",
+          "text": "Solana Co-founder Proposes AI Agent Task Scheduling Rules：（PANews，2026-12-19 21:23",
           "direction": "neutral",
           "date": "2026-12-19 21:23",
           "url": "https://www.panewslab.com/en/articles/01a28e78-7c3e-75b0-8865-9d9a8fb2decf"
@@ -346,32 +269,14 @@
           "direction": "neutral",
           "date": "2026-12-19 21:10",
           "url": "https://www.panewslab.com/en/articles/01a28e61-f8e7-76f9-ac88-ddc2678a05db"
-        },
-        {
-          "text": "宏观环境对 SOL 偏逆风：美联储本周并未降息——联邦基金有效利率在 2026-12-10 由 3.89% 跳升至 4.14%（一次性 +25bp）",
-          "direction": "bearish",
-          "date": "2027 年 1 月",
-          "url": null
-        },
-        {
-          "text": "但 SOL 自身相对强度显著改善：12 月 19 日 SOL 约 $59.66，从约 $54 反弹、盘中突破 $60，反弹期间成交量达 $34 亿",
-          "direction": "bullish",
-          "date": "12 月 19 日",
-          "url": null
         }
       ],
-      "report_dir": "SOL-USD_20261220_213805",
-      "updated_at": "2026-12-20T21:40:06+08:00"
+      "report_dir": "SOL-USD_20261221_094943",
+      "updated_at": "2026-12-21T09:51:45+08:00"
     }
   ],
   "history": {
     "BTC": [
-      {
-        "date": "2026-12-06",
-        "slot": "09:00",
-        "verdict": "Sell",
-        "price": 43059.08
-      },
       {
         "date": "2026-12-06",
         "slot": "21:00",
@@ -545,15 +450,15 @@
         "slot": "21:00",
         "verdict": "Reduce",
         "price": 47246.97
+      },
+      {
+        "date": "2026-12-21",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 45992.5
       }
     ],
     "ETH": [
-      {
-        "date": "2026-12-06",
-        "slot": "09:00",
-        "verdict": "Sell",
-        "price": 1347.49
-      },
       {
         "date": "2026-12-06",
         "slot": "21:00",
@@ -727,15 +632,15 @@
         "slot": "21:00",
         "verdict": "Hold",
         "price": 1568.76
+      },
+      {
+        "date": "2026-12-21",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1516.71
       }
     ],
     "SOL": [
-      {
-        "date": "2026-12-06",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 58.21
-      },
       {
         "date": "2026-12-06",
         "slot": "21:00",
@@ -909,6 +814,12 @@
         "slot": "21:00",
         "verdict": "Hold",
         "price": 61.13
+      },
+      {
+        "date": "2026-12-21",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 58.82
       }
     ]
   },
