@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-30T09:53:09+08:00",
-  "round_label": "2026-12-30 09:00",
+  "generated_at": "2026-12-30T21:43:17+08:00",
+  "round_label": "2026-12-30 21:00",
   "round_date": "2026-12-30",
-  "slot": "09:00",
+  "slot": "21:00",
   "source": "TradingAgents trio（市场/情绪/新闻三分析师 + 辩论）",
   "disclaimer": "研究分析，仅供参考，不构成投资建议",
   "macro": {
     "fed_funds": 4.14,
     "treasury_10y": 5.04,
     "zero_cut_prob_pct": null,
-    "vix": 15.43,
+    "vix": null,
     "btc_etf_nov_netflow_usd_billion": null
   },
   "coins": [
@@ -19,28 +19,28 @@
       "verdict": "Reduce",
       "verdict_zh": "减持",
       "rating_raw": "Underweight",
-      "price": 48193.4,
+      "price": 48604.24,
       "currency": "USD",
-      "stop": 43536,
+      "stop": 43000,
       "stop_kind": "protective_stop",
-      "stop_note": "硬性止损 43536",
-      "target": 43536,
-      "target_kind": "downside_target",
+      "stop_note": "硬性止损 43000",
+      "target": 55000,
+      "target_kind": "reduce_zone",
       "target_note": null,
       "support": [],
       "resistance": [
-        43536
+        55000
       ],
-      "ma50": 54492.44,
-      "ma200": 68172.89,
-      "rsi": 44.62,
+      "ma50": 53986.91,
+      "ma200": 68093.0,
+      "rsi": 46.18,
       "market_source": "verified_snapshot",
       "snapshot_date": "2026-12-30",
       "snapshot_values": {
-        "price": 48193.4,
-        "ma50": 54492.44,
-        "ma200": 68172.89,
-        "rsi": 44.62
+        "price": 48604.24,
+        "ma50": 53986.91,
+        "ma200": 68093.0,
+        "rsi": 46.18
       },
       "decision_source": "machine_block",
       "stop_explicit_none": false,
@@ -48,223 +48,148 @@
       "horizon": null,
       "triggers": [],
       "change_vs_prev": {
-        "prev_round_label": "2026-12-29 21:00",
+        "prev_round_label": "2026-12-30 09:00",
         "prev_verdict": "Reduce",
-        "prev_price": 48172.91,
+        "prev_price": 48193.4,
         "verdict_changed": false,
-        "price_change_pct": 0.04
+        "price_change_pct": 0.85
       },
       "drivers": [
         {
-          "text": "机构衍生品成熟化：BlackRock IBIT期权交易量激增标志着BTC正式进入传统金融衍生品定价体系",
+          "text": "量子安全 concerns：Ethereum 研究员报告 P-521 理论加速攻击（2026-12-30 20:17，The Defiant",
+          "direction": "bullish",
+          "date": "2026-12-30 20:17",
+          "url": "https://thedefiant.io/news/cefi/ethereum-researcher-claims-a-faster-attack-on-p-521"
+        },
+        {
+          "text": "Satoshi Nakamoto 额外 BTC 持仓估算：Coinbase 主管 Conor Grogan 分析了比特币最早期的挖矿活动",
+          "direction": "neutral",
+          "date": "2026-12-30 19:44",
+          "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "text": "交易所安全事故：巴西加密交易所 hack 暴露 proof-of-reserves 局限性（2026-12-30 19:31，CryptoSlate",
+          "direction": "neutral",
+          "date": "2026-12-30 19:31",
+          "url": "https://cryptoslate.com/brazilian-crypto-exchange-hack-exposes-the-limits-of-proof-of-reserves/"
+        },
+        {
+          "text": "ETF 资金流出：Decrypt 报道 spot Bitcoin ETFs 几乎确定将录得首年净流出（2026-12-30 19:00",
+          "direction": "bearish",
+          "date": "2026-12-30 19:00",
+          "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits"
+        },
+        {
+          "text": "2027 展望：Cointelegraph 文章探讨 tokenized assets",
+          "direction": "neutral",
+          "date": "2026-12-30 19:00",
+          "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
+        },
+        {
+          "text": "联邦基金利率：最新 4.14%（2026-12-28），11 月 30 日以来 +0.25pp（+6.43%）",
+          "direction": "neutral",
+          "date": "11 月 30 日",
+          "url": null
+        },
+        {
+          "text": "10 年期美债收益率：5.04%（2026-12-28），月内 +0.11pp",
           "direction": "neutral",
           "date": null,
           "url": null
         },
         {
-          "text": "Satoshi链上不确定性：尽管短期出货概率极低（0%），但2027年底前的22%概率不容忽视",
+          "text": "利率环境不利风险资产：Fed 基金利率 4.14% + 10Y 5.04% 的组合对 BTC 等非生息资产构成持续压力",
           "direction": "neutral",
           "date": null,
           "url": null
         },
         {
-          "text": "MicroStrategy现金流压力：未实现亏损达236亿美元，CEO承认策略失误",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "流动性错配风险：同时持有加密和科技股的机构可能在2027年面临强制去杠杆，这是当前市场定价不足的尾部风险",
+          "text": "ETF 资金流出是结构性利空：Spot BTC ETF 首年净流出确认，机构需求弱于预期",
           "direction": "bearish",
           "date": null,
           "url": null
         },
         {
-          "text": "短期（1-4周）：鉴于VIX处于低位且年末波动率收敛，BTC可能延续震荡格局",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "中期（1-3个月）：密切关注美联储2027年1月和3月FOMC会议",
-          "direction": "neutral",
-          "date": "2027年1月",
-          "url": null
-        },
-        {
-          "text": "长期（3-12个月）：比特币的机构化趋势不可逆转，IBIT期权市场的成熟将吸引更多传统资本入场",
-          "direction": "neutral",
-          "date": null,
+          "text": "量子风险逐步升温：虽然目前只是理论加速，但 Zcash 的 post-quantum 升级与银行\"2027 年 7 月\"时间表显示量子风险进入议程，长期 BTC 安全叙事可能承压",
+          "direction": "bearish",
+          "date": "2027 年 7 月",
           "url": null
         }
       ],
-      "report_dir": "BTC-USD_20261230_091446",
-      "updated_at": "2026-12-30T09:53:09+08:00"
+      "report_dir": "BTC-USD_20261230_211604",
+      "updated_at": "2026-12-30T21:43:17+08:00"
     },
     {
       "coin": "ETH",
       "symbol": "ETH-USD",
-      "verdict": "Sell",
-      "verdict_zh": "卖出",
-      "rating_raw": "Sell",
-      "price": 1540.58,
+      "verdict": "Hold",
+      "verdict_zh": "持有",
+      "rating_raw": "Hold",
+      "price": 1574.63,
       "currency": "USD",
-      "stop": 1180,
-      "stop_kind": "protective_stop",
-      "stop_note": "硬性止损 1180",
+      "stop": null,
+      "stop_kind": null,
+      "stop_note": "无单一硬止损",
       "target": null,
       "target_kind": null,
       "target_note": "无目标价",
       "support": [],
       "resistance": [],
-      "ma50": 1613.61,
-      "ma200": 2033.6,
-      "rsi": 48.32,
+      "ma50": 1604.01,
+      "ma200": 2033.05,
+      "rsi": 51.96,
       "market_source": "verified_snapshot",
       "snapshot_date": "2026-12-30",
       "snapshot_values": {
-        "price": 1540.58,
-        "ma50": 1613.61,
-        "ma200": 2033.6,
-        "rsi": 48.32
+        "price": 1574.63,
+        "ma50": 1604.01,
+        "ma200": 2033.05,
+        "rsi": 51.96
       },
       "decision_source": "machine_block",
-      "stop_explicit_none": false,
+      "stop_explicit_none": true,
       "target_explicit_none": true,
-      "horizon": null,
-      "triggers": [
-        {
-          "condition": "当前无持仓",
-          "action": "严禁新建多头"
-        }
-      ],
-      "change_vs_prev": {
-        "prev_round_label": "2026-12-29 21:00",
-        "prev_verdict": "Buy",
-        "prev_price": 1543.97,
-        "verdict_changed": true,
-        "price_change_pct": -0.22
-      },
-      "drivers": [
-        {
-          "text": "Protocol Advancements：Ethereum developers agreed to split the Hegotá upgrade to accelerate",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "Restaking Innovation：EigenLayer has implemented a permanent exit mechanism for native ETH",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "Security Concerns：Research indicates that the BN254 curve used by Ethereum and many other",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "21Shares announced the liquidation of three US-listed ETFs：the 21Shares Ethereum Staking E",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        }
-      ],
-      "report_dir": "ETH-USD_20261230_093812",
-      "updated_at": "2026-12-30T09:53:09+08:00"
-    },
-    {
-      "coin": "SOL",
-      "symbol": "SOL-USD",
-      "verdict": "Reduce",
-      "verdict_zh": "减持",
-      "rating_raw": "Underweight",
-      "price": 59.58,
-      "currency": "USD",
-      "stop": 55,
-      "stop_kind": "protective_stop",
-      "stop_note": "硬性止损 55",
-      "target": 65.53,
-      "target_kind": "reduce_zone",
-      "target_note": null,
-      "support": [],
-      "resistance": [
-        65.53
-      ],
-      "ma50": 65.53,
-      "ma200": 84.85,
-      "rsi": 44.64,
-      "market_source": "verified_snapshot",
-      "snapshot_date": "2026-12-30",
-      "snapshot_values": {
-        "price": 59.58,
-        "ma50": 65.53,
-        "ma200": 84.85,
-        "rsi": 44.64
-      },
-      "decision_source": "machine_block",
-      "stop_explicit_none": false,
-      "target_explicit_none": false,
       "horizon": null,
       "triggers": [],
       "change_vs_prev": {
-        "prev_round_label": "2026-12-29 21:00",
-        "prev_verdict": "Reduce",
-        "prev_price": 59.44,
-        "verdict_changed": false,
-        "price_change_pct": 0.24
+        "prev_round_label": "2026-12-30 09:00",
+        "prev_verdict": "Sell",
+        "prev_price": 1540.58,
+        "verdict_changed": true,
+        "price_change_pct": 2.21
       },
       "drivers": [
         {
-          "text": "Crypto ETF Liquidations：21Shares announced the closure and liquidation of its US-listed So",
+          "text": "Aave 成功清偿逾8300万美元坏账",
           "direction": "neutral",
-          "date": "2026-12-30 08:20",
-          "url": null
+          "date": "2026-12-30 20:15",
+          "url": "https://www.panewslab.com/en/articles/01a2c6e0-712c-7343-bbdc-5d702c8b0f4b"
         },
         {
-          "text": "Protocol Exploitation and Shutdown：The Solana-based lending protocol Save (formerly Solend",
-          "direction": "neutral",
-          "date": "2026-12-30 07:59",
-          "url": null
+          "text": "Binance以太坊稳定币净流出趋势终结",
+          "direction": "bearish",
+          "date": "2026-12-30 19:12",
+          "url": "https://thedefiant.io/news/cefi/binance-s-stablecoin-outflow-streak-ends-on-ethereum"
         },
         {
-          "text": "Interest Rates：The Federal Funds Rate remains elevated at 4.14%, having increased by 0.50",
-          "direction": "neutral",
-          "date": null,
-          "url": null
+          "text": "以太坊启动第二阶段Hegotá测试网，推进抗量子升级",
+          "direction": "bullish",
+          "date": "2026-12-30 19:12",
+          "url": "https://crypto.news/ethereum-second-hegota-devnet-post-quantum-key-testing/"
         },
         {
-          "text": "Inflation：Core PCE inflation has risen steadily, increasing by 3.09% over the past year (f",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "Labor Market：The unemployment rate has improved slightly, declining from 4.4% to 4.0% over",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "Yield Curve：The 1",
+          "text": "关于P-521椭圆曲线的AI加速攻击理论引发关注",
           "direction": "neutral",
           "date": null,
           "url": null
         }
       ],
-      "report_dir": "SOL-USD_20261230_095108",
-      "updated_at": "2026-12-30T09:53:09+08:00"
+      "report_dir": "ETH-USD_20261230_214115",
+      "updated_at": "2026-12-30T21:43:17+08:00"
     }
   ],
   "history": {
     "BTC": [
-      {
-        "date": "2026-12-15",
-        "slot": "21:00",
-        "verdict": "Reduce",
-        "price": 45863.98
-      },
       {
         "date": "2026-12-16",
         "slot": "09:00",
@@ -438,15 +363,15 @@
         "slot": "09:00",
         "verdict": "Reduce",
         "price": 48193.4
+      },
+      {
+        "date": "2026-12-30",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 48604.24
       }
     ],
     "ETH": [
-      {
-        "date": "2026-12-15",
-        "slot": "21:00",
-        "verdict": "Reduce",
-        "price": 1397.91
-      },
       {
         "date": "2026-12-16",
         "slot": "09:00",
@@ -620,188 +545,12 @@
         "slot": "09:00",
         "verdict": "Sell",
         "price": 1540.58
-      }
-    ],
-    "SOL": [
-      {
-        "date": "2026-12-15",
-        "slot": "21:00",
-        "verdict": "Sell",
-        "price": 56.35
-      },
-      {
-        "date": "2026-12-16",
-        "slot": "09:00",
-        "verdict": "Sell",
-        "price": 54.91
-      },
-      {
-        "date": "2026-12-16",
-        "slot": "21:00",
-        "verdict": "Reduce",
-        "price": 54.91
-      },
-      {
-        "date": "2026-12-17",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 55.05
-      },
-      {
-        "date": "2026-12-17",
-        "slot": "21:00",
-        "verdict": "Hold",
-        "price": 56.79
-      },
-      {
-        "date": "2026-12-18",
-        "slot": "09:00",
-        "verdict": "Sell",
-        "price": 56.22
-      },
-      {
-        "date": "2026-12-18",
-        "slot": "21:00",
-        "verdict": "Buy",
-        "price": 54.81
-      },
-      {
-        "date": "2026-12-19",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 59.27
-      },
-      {
-        "date": "2026-12-19",
-        "slot": "21:00",
-        "verdict": "Hold",
-        "price": 60.38
-      },
-      {
-        "date": "2026-12-20",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 59.83
-      },
-      {
-        "date": "2026-12-20",
-        "slot": "21:00",
-        "verdict": "Hold",
-        "price": 61.13
-      },
-      {
-        "date": "2026-12-21",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 58.82
-      },
-      {
-        "date": "2026-12-21",
-        "slot": "21:00",
-        "verdict": "Reduce",
-        "price": 57.55
-      },
-      {
-        "date": "2026-12-22",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 57.6
-      },
-      {
-        "date": "2026-12-22",
-        "slot": "21:00",
-        "verdict": "Hold",
-        "price": 57.01
-      },
-      {
-        "date": "2026-12-23",
-        "slot": "09:00",
-        "verdict": "Hold",
-        "price": 59.1
-      },
-      {
-        "date": "2026-12-23",
-        "slot": "21:00",
-        "verdict": "Reduce",
-        "price": 58.96
-      },
-      {
-        "date": "2026-12-24",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 59.07
-      },
-      {
-        "date": "2026-12-24",
-        "slot": "21:00",
-        "verdict": "Sell",
-        "price": 60.5
-      },
-      {
-        "date": "2026-12-25",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 61.22
-      },
-      {
-        "date": "2026-12-25",
-        "slot": "21:00",
-        "verdict": "Reduce",
-        "price": 61.43
-      },
-      {
-        "date": "2026-12-26",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 61.44
-      },
-      {
-        "date": "2026-12-26",
-        "slot": "21:00",
-        "verdict": "Sell",
-        "price": 60.21
-      },
-      {
-        "date": "2026-12-27",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 59.78
-      },
-      {
-        "date": "2026-12-27",
-        "slot": "21:00",
-        "verdict": "Buy",
-        "price": 59.91
-      },
-      {
-        "date": "2026-12-28",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 59.61
-      },
-      {
-        "date": "2026-12-28",
-        "slot": "21:00",
-        "verdict": "Sell",
-        "price": 59.21
-      },
-      {
-        "date": "2026-12-29",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 59.98
-      },
-      {
-        "date": "2026-12-29",
-        "slot": "21:00",
-        "verdict": "Reduce",
-        "price": 59.44
       },
       {
         "date": "2026-12-30",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 59.58
+        "slot": "21:00",
+        "verdict": "Hold",
+        "price": 1574.63
       }
     ]
   },
