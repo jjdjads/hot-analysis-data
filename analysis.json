@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-30T21:43:17+08:00",
-  "round_label": "2026-12-30 21:00",
-  "round_date": "2026-12-30",
-  "slot": "21:00",
+  "generated_at": "2026-12-31T09:24:54+08:00",
+  "round_label": "2026-12-31 09:00",
+  "round_date": "2026-12-31",
+  "slot": "09:00",
   "source": "TradingAgents trio（市场/情绪/新闻三分析师 + 辩论）",
   "disclaimer": "研究分析，仅供参考，不构成投资建议",
   "macro": {
     "fed_funds": 4.14,
-    "treasury_10y": 5.04,
+    "treasury_10y": 5.07,
     "zero_cut_prob_pct": null,
     "vix": null,
     "btc_etf_nov_netflow_usd_billion": null
@@ -16,116 +16,10 @@
     {
       "coin": "BTC",
       "symbol": "BTC-USD",
-      "verdict": "Reduce",
-      "verdict_zh": "减持",
-      "rating_raw": "Underweight",
-      "price": 48604.24,
-      "currency": "USD",
-      "stop": 43000,
-      "stop_kind": "protective_stop",
-      "stop_note": "硬性止损 43000",
-      "target": 55000,
-      "target_kind": "reduce_zone",
-      "target_note": null,
-      "support": [],
-      "resistance": [
-        55000
-      ],
-      "ma50": 53986.91,
-      "ma200": 68093.0,
-      "rsi": 46.18,
-      "market_source": "verified_snapshot",
-      "snapshot_date": "2026-12-30",
-      "snapshot_values": {
-        "price": 48604.24,
-        "ma50": 53986.91,
-        "ma200": 68093.0,
-        "rsi": 46.18
-      },
-      "decision_source": "machine_block",
-      "stop_explicit_none": false,
-      "target_explicit_none": false,
-      "horizon": null,
-      "triggers": [],
-      "change_vs_prev": {
-        "prev_round_label": "2026-12-30 09:00",
-        "prev_verdict": "Reduce",
-        "prev_price": 48193.4,
-        "verdict_changed": false,
-        "price_change_pct": 0.85
-      },
-      "drivers": [
-        {
-          "text": "量子安全 concerns：Ethereum 研究员报告 P-521 理论加速攻击（2026-12-30 20:17，The Defiant",
-          "direction": "bullish",
-          "date": "2026-12-30 20:17",
-          "url": "https://thedefiant.io/news/cefi/ethereum-researcher-claims-a-faster-attack-on-p-521"
-        },
-        {
-          "text": "Satoshi Nakamoto 额外 BTC 持仓估算：Coinbase 主管 Conor Grogan 分析了比特币最早期的挖矿活动",
-          "direction": "neutral",
-          "date": "2026-12-30 19:44",
-          "url": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "text": "交易所安全事故：巴西加密交易所 hack 暴露 proof-of-reserves 局限性（2026-12-30 19:31，CryptoSlate",
-          "direction": "neutral",
-          "date": "2026-12-30 19:31",
-          "url": "https://cryptoslate.com/brazilian-crypto-exchange-hack-exposes-the-limits-of-proof-of-reserves/"
-        },
-        {
-          "text": "ETF 资金流出：Decrypt 报道 spot Bitcoin ETFs 几乎确定将录得首年净流出（2026-12-30 19:00",
-          "direction": "bearish",
-          "date": "2026-12-30 19:00",
-          "url": "https://decrypt.co/385785/year-crypto-etfs-2026-wall-street-built-more-doors-investors-head-exits"
-        },
-        {
-          "text": "2027 展望：Cointelegraph 文章探讨 tokenized assets",
-          "direction": "neutral",
-          "date": "2026-12-30 19:00",
-          "url": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027?utm_source=rss_feed&utm_medium=rss_tag_bitcoin&utm_campaign=rss_partner_inbound"
-        },
-        {
-          "text": "联邦基金利率：最新 4.14%（2026-12-28），11 月 30 日以来 +0.25pp（+6.43%）",
-          "direction": "neutral",
-          "date": "11 月 30 日",
-          "url": null
-        },
-        {
-          "text": "10 年期美债收益率：5.04%（2026-12-28），月内 +0.11pp",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "利率环境不利风险资产：Fed 基金利率 4.14% + 10Y 5.04% 的组合对 BTC 等非生息资产构成持续压力",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "ETF 资金流出是结构性利空：Spot BTC ETF 首年净流出确认，机构需求弱于预期",
-          "direction": "bearish",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "量子风险逐步升温：虽然目前只是理论加速，但 Zcash 的 post-quantum 升级与银行\"2027 年 7 月\"时间表显示量子风险进入议程，长期 BTC 安全叙事可能承压",
-          "direction": "bearish",
-          "date": "2027 年 7 月",
-          "url": null
-        }
-      ],
-      "report_dir": "BTC-USD_20261230_211604",
-      "updated_at": "2026-12-30T21:43:17+08:00"
-    },
-    {
-      "coin": "ETH",
-      "symbol": "ETH-USD",
-      "verdict": "Hold",
-      "verdict_zh": "持有",
-      "rating_raw": "Hold",
-      "price": 1574.63,
+      "verdict": "Buy",
+      "verdict_zh": "买入",
+      "rating_raw": "Buy",
+      "price": 51469.49,
       "currency": "USD",
       "stop": null,
       "stop_kind": null,
@@ -135,16 +29,16 @@
       "target_note": "无目标价",
       "support": [],
       "resistance": [],
-      "ma50": 1604.01,
-      "ma200": 2033.05,
-      "rsi": 51.96,
+      "ma50": 54044.22,
+      "ma200": 68107.33,
+      "rsi": 54.31,
       "market_source": "verified_snapshot",
-      "snapshot_date": "2026-12-30",
+      "snapshot_date": "2026-12-31",
       "snapshot_values": {
-        "price": 1574.63,
-        "ma50": 1604.01,
-        "ma200": 2033.05,
-        "rsi": 51.96
+        "price": 51469.49,
+        "ma50": 54044.22,
+        "ma200": 68107.33,
+        "rsi": 54.31
       },
       "decision_source": "machine_block",
       "stop_explicit_none": true,
@@ -152,50 +46,195 @@
       "horizon": null,
       "triggers": [],
       "change_vs_prev": {
-        "prev_round_label": "2026-12-30 09:00",
-        "prev_verdict": "Sell",
-        "prev_price": 1540.58,
+        "prev_round_label": "2026-12-30 21:00",
+        "prev_verdict": "Reduce",
+        "prev_price": 48604.24,
         "verdict_changed": true,
-        "price_change_pct": 2.21
+        "price_change_pct": 5.9
       },
       "drivers": [
         {
-          "text": "Aave 成功清偿逾8300万美元坏账",
+          "text": "Adam Back 提出 1 字节可选标记以支持回退签名：（PANews，2026-12-31 08:54",
           "direction": "neutral",
-          "date": "2026-12-30 20:15",
-          "url": "https://www.panewslab.com/en/articles/01a2c6e0-712c-7343-bbdc-5d702c8b0f4b"
+          "date": "2026-12-31 08:54",
+          "url": "https://www.panewslab.com/en/articles/01a2c997-2274-7652-b3b3-ae312f4d15d9"
         },
         {
-          "text": "Binance以太坊稳定币净流出趋势终结",
-          "direction": "bearish",
-          "date": "2026-12-30 19:12",
-          "url": "https://thedefiant.io/news/cefi/binance-s-stablecoin-outflow-streak-ends-on-ethereum"
-        },
-        {
-          "text": "以太坊启动第二阶段Hegotá测试网，推进抗量子升级",
+          "text": "比特币开发者接近就后量子升级达成初步共识，草案预计 2027 年 1 月底发布：（PANews，2026-12-31 08:42",
           "direction": "bullish",
-          "date": "2026-12-30 19:12",
-          "url": "https://crypto.news/ethereum-second-hegota-devnet-post-quantum-key-testing/"
+          "date": "2026-12-31 08:42",
+          "url": "https://www.panewslab.com/en/articles/01a2c98c-7a33-71b7-9b5a-a607040237e7"
         },
         {
-          "text": "关于P-521椭圆曲线的AI加速攻击理论引发关注",
+          "text": "BTC 突破 51,000 美元，盘中涨 4.34%：（PANews，2026-12-31 08:36",
+          "direction": "neutral",
+          "date": "2026-12-31 08:36",
+          "url": "https://www.panewslab.com/en/articles/01a2c987-4f43-7023-a7db-a05909d8dc24"
+        },
+        {
+          "text": "CME 就 CFTC 批准 Kalshi 比特币永续合约上市提起诉讼：（PANews，2026-12-31 08:34",
+          "direction": "neutral",
+          "date": "2026-12-31 08:34",
+          "url": "https://www.panewslab.com/en/articles/01a2c985-2c8f-71dd-88b5-828dc2ba03f3"
+        },
+        {
+          "text": "Bitcoin.Tax 发生安全事件，12 月 14–25 日数据库备份被访问：（PANews，2026-12-31 08:19",
+          "direction": "neutral",
+          "date": "2026-12-31 08:19",
+          "url": "https://www.panewslab.com/en/articles/01a2c977-1f98-7372-9f6a-66b4e40c54f2"
+        },
+        {
+          "text": "Waystone 提案增加 secp256k1 独立使用支持：（PANews，2026-12-31 08:16",
+          "direction": "neutral",
+          "date": "2026-12-31 08:16",
+          "url": "https://www.panewslab.com/en/articles/01a2c974-22bb-7222-9915-1296e564aa67"
+        },
+        {
+          "text": "比特币逼近 5 万美元，尽管美联储释放进一步收紧信号：（Chosunbiz via Google News，2026-12-31 07:44",
+          "direction": "bearish",
+          "date": "2026-12-31 07:44",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVG1iOW9QcTZWQ3pPRE5Xd3dqbUc5eVpQNzdITnhwYVRPNnZBbXZYSW5hZW9idjVXcXc1b2JHU096cnZ5WlUtZHNnSnFPNElPd3VxRHVsQWktOUpPN1lMcEgtWFdBLVpWcGVWRHRseUJRSXhrMkpxdkgzc2QwNzNPMNIBlAFBVV95cUxOekY3QVNSWkI5M3JLdUg2Y1JNQzJoU1BtcklZUHVKZzhsanRDSGh1eWpkdElNZWhycGNRQWVhMXMwTDZBT2ZMT2xpSGNuNTZmT3pOODBBN243Wmh4UlZDZmZlbVNST3lWN1BaSXBCUDBONG1nLWh0bW1HQi1benNYaGFYVkdJX3E0REFkLVdvU2ZQWnQ3?oc=5"
+        },
+        {
+          "text": "BTC 突破 50,000 美元，盘中涨 2.29%：（PANews，2026-12-31 07:37",
+          "direction": "neutral",
+          "date": "2026-12-31 07:37",
+          "url": "https://www.panewslab.com/en/articles/01a2c950-fbc2-72ba-91e8-84687104e5cf"
+        },
+        {
+          "text": "减半对 BTC/LTC 未来十年供应的影响：（24/7 Wall St. via Google News，2026-12-31 07:06",
+          "direction": "bearish",
+          "date": "2026-12-31 07:06",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNbkJ4QUVvUVN4SFdEVGZoMHJHWDhiOEhDZVBUZUk3V29faVBlQjVzQy1RMG1pRFljbm5WNlBGeUo3cmkwVG1OMDUyZl85WGQxc0hGQktCNUZaYUNuSDJRUFRnbDN3eHc0UVNqeXZ1b3lESE81Z0VHV0dtX3ZPSi1tcGFsZ3ZtcndpcU5fam5fdVZxdmk0VVYxbVF6TmgxRXZ3X1gwM2J6ektfRXVDaFlRVWdpeDJoOUR1WnM2Q0tvS0lIejVjWTlWMGNfRQ?oc=5"
+        },
+        {
+          "text": "比特币价格傍晚突然拉升逼近 5 万美元：（Bitcoin Magazine，2026-12-31 06:36",
+          "direction": "bearish",
+          "date": "2026-12-31 06:36",
+          "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000"
+        }
+      ],
+      "report_dir": "BTC-USD_20261231_091033",
+      "updated_at": "2026-12-31T09:24:54+08:00"
+    },
+    {
+      "coin": "ETH",
+      "symbol": "ETH-USD",
+      "verdict": "Hold",
+      "verdict_zh": "持有",
+      "rating_raw": "Hold",
+      "price": 1644.82,
+      "currency": "USD",
+      "stop": 1550,
+      "stop_kind": "protective_stop",
+      "stop_note": "硬性止损 1550",
+      "target": 1700,
+      "target_kind": "upside_target",
+      "target_note": null,
+      "support": [],
+      "resistance": [
+        1700
+      ],
+      "ma50": 1605.42,
+      "ma200": 2033.41,
+      "rsi": 57.96,
+      "market_source": "verified_snapshot",
+      "snapshot_date": "2026-12-31",
+      "snapshot_values": {
+        "price": 1644.82,
+        "ma50": 1605.42,
+        "ma200": 2033.41,
+        "rsi": 57.96
+      },
+      "decision_source": "machine_block",
+      "stop_explicit_none": false,
+      "target_explicit_none": false,
+      "horizon": null,
+      "triggers": [
+        {
+          "condition": "价格有效突破 $1664.38 并站稳",
+          "action": "小幅加至半仓"
+        },
+        {
+          "condition": "10 年期美债收益率突破 5.20% 或美联储意外鹰派",
+          "action": "无条件减半或离场"
+        }
+      ],
+      "change_vs_prev": {
+        "prev_round_label": "2026-12-30 21:00",
+        "prev_verdict": "Hold",
+        "prev_price": 1574.63,
+        "verdict_changed": false,
+        "price_change_pct": 4.46
+      },
+      "drivers": [
+        {
+          "text": "Base 网络 DEX 市占率创新高：Base（Coinbase 的以太坊 Layer 2）现货 DEX 交易量份额升至 18.1%，较一年前的 8.7% 翻倍以上（PANews",
+          "direction": "bullish",
+          "date": "2026-12-31 09:03",
+          "url": "https://www.panewslab.com/en/articles/01a2c9a0-0ca7-723f-8d65-87a50031f3e4"
+        },
+        {
+          "text": "后量子签名功能上线主网：以太坊已部署名为 \"Quantum Armor\" 的早期后量子签名特性，但未经审计，单次调用消耗超过 570,000 Gas",
+          "direction": "bullish",
+          "date": "2026-12-31 09:02",
+          "url": "https://www.panewslab.com/en/articles/01a2c99e-7d63-7214-96c8-f876f6b9b785"
+        },
+        {
+          "text": "ETH ETF 流出大幅收窄：12 月以太坊 ETF 流出环比下降 85%，但改善全部来自 BlackRock 的 ETHA",
+          "direction": "bearish",
+          "date": "2026-12-31 06:50",
+          "url": "https://cryptoslate.com/ethereum-etf-outflows-fell-85-in-december-but-blackrock-accounted-for-the-entire-improvement/"
+        },
+        {
+          "text": "Eclipse 网络宣布退运：Eclipse 主网将于 2026-03-31 关停，用户需在 2027-02-15 前通过桥提取 ETH（Cointelegraph/ETH",
+          "direction": "neutral",
+          "date": "2026-12-22 18:53",
+          "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch"
+        },
+        {
+          "text": "S&P 评级：标普将以太坊评为 DeFi 借贷最低风险公链，领先于 Solana 和 Base（Cointelegraph/ETH，2026-12-18 04:05",
+          "direction": "neutral",
+          "date": "2026-12-18 04:05",
+          "url": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base"
+        },
+        {
+          "text": "质押韧性：尽管以太坊质押退出队列达到 152 万 ETH，但 Figment 表示 Glamsterdam 升级可将退出等待时间从 26 天缩短至约一周",
+          "direction": "bullish",
+          "date": "2026-12-16 21:15",
+          "url": "https://cointelegraph.com/news/ethereum-staking-holds-up-exit-queue-figment"
+        },
+        {
+          "text": "美联储 2027-01 会议：预测市场定价 88% 加息 25bp，若加息落地，ETH 将面临利率敏感型抛压",
+          "direction": "bullish",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "ETH ETF 资金流向：BlackRock ETHA 单独支撑流入，若富达等其他发行商持续净流出，将削弱机构买盘支撑",
+          "direction": "bearish",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "$1,600–$1,650 阻力区：ETH 刚突破 $1,600，预测市场赋予触及 $1,700 的概率仅 46%，上方空间有限",
+          "direction": "neutral",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "Rating: Neutral",
           "direction": "neutral",
           "date": null,
           "url": null
         }
       ],
-      "report_dir": "ETH-USD_20261230_214115",
-      "updated_at": "2026-12-30T21:43:17+08:00"
+      "report_dir": "ETH-USD_20261231_092252",
+      "updated_at": "2026-12-31T09:24:54+08:00"
     }
   ],
   "history": {
     "BTC": [
-      {
-        "date": "2026-12-16",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 44475.75
-      },
       {
         "date": "2026-12-16",
         "slot": "21:00",
@@ -369,15 +408,15 @@
         "slot": "21:00",
         "verdict": "Reduce",
         "price": 48604.24
+      },
+      {
+        "date": "2026-12-31",
+        "slot": "09:00",
+        "verdict": "Buy",
+        "price": 51469.49
       }
     ],
     "ETH": [
-      {
-        "date": "2026-12-16",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 1384.7
-      },
       {
         "date": "2026-12-16",
         "slot": "21:00",
@@ -551,6 +590,12 @@
         "slot": "21:00",
         "verdict": "Hold",
         "price": 1574.63
+      },
+      {
+        "date": "2026-12-31",
+        "slot": "09:00",
+        "verdict": "Hold",
+        "price": 1644.82
       }
     ]
   },
