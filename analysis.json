@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-31T21:54:16+08:00",
-  "round_label": "2026-12-31 21:00",
-  "round_date": "2026-12-31",
-  "slot": "21:00",
+  "generated_at": "2027-01-01T09:21:18+08:00",
+  "round_label": "2027-01-01 09:00",
+  "round_date": "2027-01-01",
+  "slot": "09:00",
   "source": "TradingAgents trio（市场/情绪/新闻三分析师 + 辩论）",
   "disclaimer": "研究分析，仅供参考，不构成投资建议",
   "macro": {
-    "fed_funds": null,
-    "treasury_10y": null,
+    "fed_funds": 4.14,
+    "treasury_10y": 5.06,
     "zero_cut_prob_pct": null,
     "vix": null,
     "btc_etf_nov_netflow_usd_billion": null
@@ -16,183 +16,170 @@
     {
       "coin": "BTC",
       "symbol": "BTC-USD",
-      "verdict": "Hold",
-      "verdict_zh": "持有",
-      "rating_raw": "Hold",
-      "price": 50828.77,
+      "verdict": "Reduce",
+      "verdict_zh": "减持",
+      "rating_raw": "Underweight",
+      "price": 49133.87,
       "currency": "USD",
-      "stop": null,
-      "stop_kind": null,
-      "stop_note": "无单一硬止损",
-      "target": null,
-      "target_kind": null,
-      "target_note": "无目标价",
-      "support": [],
-      "resistance": [],
-      "ma50": 53550.88,
-      "ma200": 68025.26,
-      "rsi": 52.89,
-      "market_source": "verified_snapshot",
-      "snapshot_date": "2026-12-31",
-      "snapshot_values": {
-        "price": 50828.77,
-        "ma50": 53550.88,
-        "ma200": 68025.26,
-        "rsi": 52.89
-      },
-      "decision_source": "machine_block",
-      "stop_explicit_none": true,
-      "target_explicit_none": true,
-      "horizon": null,
-      "triggers": [],
-      "change_vs_prev": {
-        "prev_round_label": "2026-12-31 09:00",
-        "prev_verdict": "Buy",
-        "prev_price": 51469.49,
-        "verdict_changed": true,
-        "price_change_pct": -1.24
-      },
-      "drivers": [
-        {
-          "text": "CryptoSlate (2026-12-31 20:45)：加拿大投资者交易顺序对资本利得计算影响 C$15,000 的税务文章",
-          "direction": "neutral",
-          "date": "2026-12-31 20:45",
-          "url": null
-        },
-        {
-          "text": "PANews (2026-12-31 20:39)：BTC 跌破 $51,000，报 $50,999.70",
-          "direction": "neutral",
-          "date": "2026-12-31 20:39",
-          "url": "https://www.panewslab.com/en/articles/01a2cc1c-74dc-7278-a511-76cbeedb4308"
-        },
-        {
-          "text": "The Defiant (2026-12-31 20:36)：Bitcoin 小幅上涨后在美股收盘后跳涨",
-          "direction": "bullish",
-          "date": "2026-12-31 20:36",
-          "url": "https://thedefiant.io/news/markets/bitcoin-edges-up-as-s-p-500-slips-then-jumps-overnight"
-        },
-        {
-          "text": "The Defiant (2026-12-31 20:17)：/ CryptoSlate (2026-12-31 20:00)：荷兰税务估值规则（1 月 1 日快照 + 3 个月回",
-          "direction": "neutral",
-          "date": "2026-12-31 20:17",
-          "url": null
-        },
-        {
-          "text": "CryptoSlate (2026-12-31 19:35)：Binance 永续合约低于现货时，比特币多头仍可能向空头支付资金费率",
-          "direction": "neutral",
-          "date": "2026-12-31 19:35",
-          "url": "https://cryptoslate.com/why-bitcoin-longs-can-still-pay-shorts-when-binance-perpetuals-trade-below-spot/"
-        },
-        {
-          "text": "The Defiant (2026-12-31 19:25)：$643M 加密空头在 24 小时内被清算",
-          "direction": "bullish",
-          "date": "2026-12-31 19:25",
-          "url": "https://thedefiant.io/news/markets/coinank-logs-643m-in-crypto-short-liquidations-in-24-hours"
-        },
-        {
-          "text": "CoinGape (2026-12-31 19:07)：BTC 价格触及 $51,000",
-          "direction": "neutral",
-          "date": "2026-12-31 19:07",
-          "url": "https://coingape.com/markets/ethereum-price-prediction-as-vitalik-proposes-quantum-resistant-wallet-upgrade/"
-        },
-        {
-          "text": "Google News Crypto (2026-12-31 19:02)：俄罗斯最大银行 Sberbank 开放比特币与以太坊交易——可能的机构 adoption 信号（http",
-          "direction": "neutral",
-          "date": "2026-12-31 19:02",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOc2FPSE9QaW5ZTjRfN01YdURnWWdNTDBDLTNKZHZWSlFkblc2ZWhYU1lqMTl5cnRGNUJqZUpHSC04VjhONllETXhYV3pXSUVwZF84MlZ5dGI2NWNvampIUUZhUklBTWdaMjNiVWp3S2N1SzVWeU5KS2JvenA5Wk9OZ1VCVldyOXotY2RWZ1h3XzdneW5HTEdfeEpTbUh1V2c?oc=5"
-        },
-        {
-          "text": "PANews (2026-12-31 18:53)：12 月约 211,000 BTC 以亏损状态转入 Binance",
-          "direction": "bearish",
-          "date": "2026-12-31 18:53",
-          "url": "https://www.panewslab.com/en/articles/01a2cbbb-d7f4-70b8-8022-ee76d934e7f8"
-        }
-      ],
-      "report_dir": "BTC-USD_20261231_211306",
-      "updated_at": "2026-12-31T21:54:16+08:00"
-    },
-    {
-      "coin": "ETH",
-      "symbol": "ETH-USD",
-      "verdict": "Buy",
-      "verdict_zh": "买入",
-      "rating_raw": "Buy",
-      "price": 1635.8,
-      "currency": "USD",
-      "stop": 1520,
+      "stop": 43484.43,
       "stop_kind": "protective_stop",
-      "stop_note": "硬性止损 1520",
-      "target": null,
-      "target_kind": null,
-      "target_note": "无目标价",
+      "stop_note": "硬性止损 43484.43",
+      "target": 53517.62,
+      "target_kind": "reduce_zone",
+      "target_note": null,
       "support": [],
-      "resistance": [],
-      "ma50": 1596.01,
-      "ma200": 2032.71,
-      "rsi": 57.52,
+      "resistance": [
+        53517.62
+      ],
+      "ma50": 53516.98,
+      "ma200": 68016.79,
+      "rsi": 47.91,
       "market_source": "verified_snapshot",
-      "snapshot_date": "2026-12-31",
+      "snapshot_date": "2027-01-01",
       "snapshot_values": {
-        "price": 1635.8,
-        "ma50": 1596.01,
-        "ma200": 2032.71,
-        "rsi": 57.52
+        "price": 49133.87,
+        "ma50": 53516.98,
+        "ma200": 68016.79,
+        "rsi": 47.91
       },
       "decision_source": "machine_block",
       "stop_explicit_none": false,
-      "target_explicit_none": true,
-      "horizon": "not provided",
-      "triggers": [
-        {
-          "condition": "价格回调至$1580-$1600区间",
-          "action": "择机补仓"
-        }
-      ],
+      "target_explicit_none": false,
+      "horizon": null,
+      "triggers": [],
       "change_vs_prev": {
-        "prev_round_label": "2026-12-31 09:00",
+        "prev_round_label": "2026-12-31 21:00",
         "prev_verdict": "Hold",
-        "prev_price": 1644.82,
+        "prev_price": 50828.77,
         "verdict_changed": true,
-        "price_change_pct": -0.55
+        "price_change_pct": -3.33
       },
       "drivers": [
         {
-          "text": "以太坊生态流动性变化",
-          "direction": "neutral",
-          "date": "2026-12-31 21:12",
-          "url": "https://thedefiant.io/news/defi/ethereum-s-share-of-usde-falls-as-circulating-supply-grows"
+          "text": "宏观紧缩延续：美联储2026年全年零降息、10年期国债收益率高达5.06%、联邦基金利率4.14%，金融条件持续紧缩",
+          "direction": "bearish",
+          "date": null,
+          "url": null
         },
         {
-          "text": "以太坊技术进展",
+          "text": "波动率飙升：BTC 30日年化实现波动率达93.6%，为五年半来最高",
           "direction": "neutral",
-          "date": "2026-12-31 19:26",
-          "url": "https://thedefiant.io/news/blockchains/ethereum-devnet-tests-cut-block-copies-on-slow-links"
+          "date": null,
+          "url": null
         },
         {
-          "text": "价格波动与市场情绪",
+          "text": "流动性信号失效：传统M2流动性信号与BTC价格走势出现严重背离（-0.93相关性），提示过去有效的宏观驱动逻辑可能需要重新评估",
           "direction": "neutral",
-          "date": "2026-12-31 19:07",
-          "url": "https://coingape.com/markets/ethereum-price-prediction-as-vitalik-proposes-quantum-resistant-wallet-upgrade/"
+          "date": null,
+          "url": null
         },
         {
-          "text": "监管与机构动向",
+          "text": "年末企稳迹象：尽管全年跌幅巨大，但12月底出现初步企稳，部分分析师认为2027年可能迎来转机",
+          "direction": "neutral",
+          "date": "12月",
+          "url": null
+        },
+        {
+          "text": "资金轮动：Zcash对BTC汇率创历史新高，表明部分资金正从BTC流向其他加密资产",
           "direction": "neutral",
           "date": null,
           "url": null
         }
       ],
-      "report_dir": "ETH-USD_20261231_215215",
-      "updated_at": "2026-12-31T21:54:16+08:00"
+      "report_dir": "BTC-USD_20270101_091131",
+      "updated_at": "2027-01-01T09:21:18+08:00"
+    },
+    {
+      "coin": "ETH",
+      "symbol": "ETH-USD",
+      "verdict": "Hold",
+      "verdict_zh": "持有",
+      "rating_raw": "Hold",
+      "price": 1591.62,
+      "currency": "USD",
+      "stop": 1512.81,
+      "stop_kind": "protective_stop",
+      "stop_note": "硬性止损 1512.81",
+      "target": 1640,
+      "target_kind": "upside_target",
+      "target_note": null,
+      "support": [],
+      "resistance": [
+        1640
+      ],
+      "ma50": 1595.13,
+      "ma200": 2032.49,
+      "rsi": 53.5,
+      "market_source": "verified_snapshot",
+      "snapshot_date": "2027-01-01",
+      "snapshot_values": {
+        "price": 1591.62,
+        "ma50": 1595.13,
+        "ma200": 2032.49,
+        "rsi": 53.5
+      },
+      "decision_source": "machine_block",
+      "stop_explicit_none": false,
+      "target_explicit_none": false,
+      "horizon": null,
+      "triggers": [],
+      "change_vs_prev": {
+        "prev_round_label": "2026-12-31 21:00",
+        "prev_verdict": "Buy",
+        "prev_price": 1635.8,
+        "verdict_changed": true,
+        "price_change_pct": -2.7
+      },
+      "drivers": [
+        {
+          "text": "支撑位：：$1,500-$1,600区间（鲸鱼买入均价$1,599提供短期支撑）",
+          "direction": "neutral",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "阻力位：：$1,800-$1,900区间（前期密集成交区）",
+          "direction": "neutral",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "建议操作：：在当前$1,600附近可考虑分批建仓，止损设在$1,450下方",
+          "direction": "neutral",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "宏观风险：：美联储维持高利率的时间长于预期将对风险资产形成持续压制",
+          "direction": "bearish",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "质押锁定风险：：未及时更新0x00凭证的质押ETH可能面临锁定",
+          "direction": "neutral",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "竞争压力：：Solana等公链在机构层面的崛起可能分流部分资金",
+          "direction": "neutral",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "宏观风险：：美联储维持高利率的时间长于预期将对风险资产形成持续压制",
+          "direction": "bearish",
+          "date": null,
+          "url": null
+        }
+      ],
+      "report_dir": "ETH-USD_20270101_091917",
+      "updated_at": "2027-01-01T09:21:18+08:00"
     }
   ],
   "history": {
     "BTC": [
-      {
-        "date": "2026-12-17",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 44945.51
-      },
       {
         "date": "2026-12-17",
         "slot": "21:00",
@@ -366,15 +353,15 @@
         "slot": "21:00",
         "verdict": "Hold",
         "price": 50828.77
+      },
+      {
+        "date": "2027-01-01",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 49133.87
       }
     ],
     "ETH": [
-      {
-        "date": "2026-12-17",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 1389.5
-      },
       {
         "date": "2026-12-17",
         "slot": "21:00",
@@ -548,6 +535,12 @@
         "slot": "21:00",
         "verdict": "Buy",
         "price": 1635.8
+      },
+      {
+        "date": "2027-01-01",
+        "slot": "09:00",
+        "verdict": "Hold",
+        "price": 1591.62
       }
     ]
   },
