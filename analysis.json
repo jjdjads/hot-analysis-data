@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T09:21:18+08:00",
-  "round_label": "2027-01-01 09:00",
+  "generated_at": "2027-01-01T21:27:44+08:00",
+  "round_label": "2027-01-01 21:00",
   "round_date": "2027-01-01",
-  "slot": "09:00",
+  "slot": "21:00",
   "source": "TradingAgents trio（市场/情绪/新闻三分析师 + 辩论）",
   "disclaimer": "研究分析，仅供参考，不构成投资建议",
   "macro": {
-    "fed_funds": 4.14,
+    "fed_funds": null,
     "treasury_10y": 5.06,
     "zero_cut_prob_pct": null,
     "vix": null,
@@ -16,176 +16,123 @@
     {
       "coin": "BTC",
       "symbol": "BTC-USD",
-      "verdict": "Reduce",
-      "verdict_zh": "减持",
-      "rating_raw": "Underweight",
-      "price": 49133.87,
+      "verdict": "Sell",
+      "verdict_zh": "卖出",
+      "rating_raw": "Sell",
+      "price": 49482.2,
       "currency": "USD",
-      "stop": 43484.43,
-      "stop_kind": "protective_stop",
-      "stop_note": "硬性止损 43484.43",
-      "target": 53517.62,
-      "target_kind": "reduce_zone",
-      "target_note": null,
+      "stop": 53000,
+      "stop_kind": "tactical_short_stop",
+      "stop_note": "硬性止损 53000",
+      "target": null,
+      "target_kind": null,
+      "target_note": "无目标价",
       "support": [],
-      "resistance": [
-        53517.62
-      ],
-      "ma50": 53516.98,
-      "ma200": 68016.79,
-      "rsi": 47.91,
+      "resistance": [],
+      "ma50": 53083.55,
+      "ma200": 67933.7,
+      "rsi": 48.98,
       "market_source": "verified_snapshot",
       "snapshot_date": "2027-01-01",
       "snapshot_values": {
-        "price": 49133.87,
-        "ma50": 53516.98,
-        "ma200": 68016.79,
-        "rsi": 47.91
+        "price": 49482.2,
+        "ma50": 53083.55,
+        "ma200": 67933.7,
+        "rsi": 48.98
       },
       "decision_source": "machine_block",
       "stop_explicit_none": false,
-      "target_explicit_none": false,
+      "target_explicit_none": true,
       "horizon": null,
       "triggers": [],
       "change_vs_prev": {
-        "prev_round_label": "2026-12-31 21:00",
-        "prev_verdict": "Hold",
-        "prev_price": 50828.77,
+        "prev_round_label": "2027-01-01 09:00",
+        "prev_verdict": "Reduce",
+        "prev_price": 49133.87,
         "verdict_changed": true,
-        "price_change_pct": -3.33
+        "price_change_pct": 0.71
       },
-      "drivers": [
-        {
-          "text": "宏观紧缩延续：美联储2026年全年零降息、10年期国债收益率高达5.06%、联邦基金利率4.14%，金融条件持续紧缩",
-          "direction": "bearish",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "波动率飙升：BTC 30日年化实现波动率达93.6%，为五年半来最高",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "流动性信号失效：传统M2流动性信号与BTC价格走势出现严重背离（-0.93相关性），提示过去有效的宏观驱动逻辑可能需要重新评估",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "年末企稳迹象：尽管全年跌幅巨大，但12月底出现初步企稳，部分分析师认为2027年可能迎来转机",
-          "direction": "neutral",
-          "date": "12月",
-          "url": null
-        },
-        {
-          "text": "资金轮动：Zcash对BTC汇率创历史新高，表明部分资金正从BTC流向其他加密资产",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        }
-      ],
-      "report_dir": "BTC-USD_20270101_091131",
-      "updated_at": "2027-01-01T09:21:18+08:00"
+      "drivers": [],
+      "report_dir": "BTC-USD_20270101_210610",
+      "updated_at": "2027-01-01T21:27:44+08:00"
     },
     {
       "coin": "ETH",
       "symbol": "ETH-USD",
-      "verdict": "Hold",
-      "verdict_zh": "持有",
-      "rating_raw": "Hold",
-      "price": 1591.62,
+      "verdict": "Sell",
+      "verdict_zh": "卖出",
+      "rating_raw": "Sell",
+      "price": 1622.67,
       "currency": "USD",
-      "stop": 1512.81,
+      "stop": 1550,
       "stop_kind": "protective_stop",
-      "stop_note": "硬性止损 1512.81",
-      "target": 1640,
-      "target_kind": "upside_target",
-      "target_note": null,
+      "stop_note": "硬性止损 1550",
+      "target": null,
+      "target_kind": null,
+      "target_note": "无目标价",
       "support": [],
-      "resistance": [
-        1640
-      ],
-      "ma50": 1595.13,
-      "ma200": 2032.49,
-      "rsi": 53.5,
+      "resistance": [],
+      "ma50": 1587.36,
+      "ma200": 2031.66,
+      "rsi": 56.58,
       "market_source": "verified_snapshot",
       "snapshot_date": "2027-01-01",
       "snapshot_values": {
-        "price": 1591.62,
-        "ma50": 1595.13,
-        "ma200": 2032.49,
-        "rsi": 53.5
+        "price": 1622.67,
+        "ma50": 1587.36,
+        "ma200": 2031.66,
+        "rsi": 56.58
       },
       "decision_source": "machine_block",
       "stop_explicit_none": false,
-      "target_explicit_none": false,
+      "target_explicit_none": true,
       "horizon": null,
       "triggers": [],
       "change_vs_prev": {
-        "prev_round_label": "2026-12-31 21:00",
-        "prev_verdict": "Buy",
-        "prev_price": 1635.8,
+        "prev_round_label": "2027-01-01 09:00",
+        "prev_verdict": "Hold",
+        "prev_price": 1591.62,
         "verdict_changed": true,
-        "price_change_pct": -2.7
+        "price_change_pct": 1.95
       },
       "drivers": [
         {
-          "text": "支撑位：：$1,500-$1,600区间（鲸鱼买入均价$1,599提供短期支撑）",
+          "text": "Source：*PANews*, Ethereum to Phase Out 0x00 Validator Withdrawal Credentials; Unmigrated S",
+          "direction": "neutral",
+          "date": "2027-01-01 07:59",
+          "url": "https://www.panewslab.com/en/articles/01a2ce8a-a401-77ca-8ecb-855ee3c7fc7d"
+        },
+        {
+          "text": "Sources：*CryptoPotato*, Vitalik Buterin Details Plan to Move Ethereum Wallets to Quantum-S",
+          "direction": "neutral",
+          "date": "2027-01-01 05:05",
+          "url": "https://cryptopotato.com/vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-one-transaction/"
+        },
+        {
+          "text": "Lido releases pqkeygen as Ethereum prepares for post-quantum security：(2027-01-01 00:30, h",
+          "direction": "neutral",
+          "date": "2027-01-01 00:30",
+          "url": "https://crypto.news/lido-pq"
+        },
+        {
+          "text": "Phase-Out of Legacy Withdrawal Credentials (0x00)",
           "direction": "neutral",
           "date": null,
           "url": null
         },
         {
-          "text": "阻力位：：$1,800-$1,900区间（前期密集成交区）",
+          "text": "Quantum-Safe Key Transition Accelerates",
           "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "建议操作：：在当前$1,600附近可考虑分批建仓，止损设在$1,450下方",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "宏观风险：：美联储维持高利率的时间长于预期将对风险资产形成持续压制",
-          "direction": "bearish",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "质押锁定风险：：未及时更新0x00凭证的质押ETH可能面临锁定",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "竞争压力：：Solana等公链在机构层面的崛起可能分流部分资金",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "宏观风险：：美联储维持高利率的时间长于预期将对风险资产形成持续压制",
-          "direction": "bearish",
           "date": null,
           "url": null
         }
       ],
-      "report_dir": "ETH-USD_20270101_091917",
-      "updated_at": "2027-01-01T09:21:18+08:00"
+      "report_dir": "ETH-USD_20270101_212543",
+      "updated_at": "2027-01-01T21:27:44+08:00"
     }
   ],
   "history": {
     "BTC": [
-      {
-        "date": "2026-12-17",
-        "slot": "21:00",
-        "verdict": "Sell",
-        "price": 45352.03
-      },
       {
         "date": "2026-12-18",
         "slot": "09:00",
@@ -359,15 +306,15 @@
         "slot": "09:00",
         "verdict": "Reduce",
         "price": 49133.87
+      },
+      {
+        "date": "2027-01-01",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 49482.2
       }
     ],
     "ETH": [
-      {
-        "date": "2026-12-17",
-        "slot": "21:00",
-        "verdict": "Reduce",
-        "price": 1441.4
-      },
       {
         "date": "2026-12-18",
         "slot": "09:00",
@@ -541,6 +488,12 @@
         "slot": "09:00",
         "verdict": "Hold",
         "price": 1591.62
+      },
+      {
+        "date": "2027-01-01",
+        "slot": "21:00",
+        "verdict": "Sell",
+        "price": 1622.67
       }
     ]
   },
