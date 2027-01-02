@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T21:27:44+08:00",
-  "round_label": "2027-01-01 21:00",
-  "round_date": "2027-01-01",
-  "slot": "21:00",
+  "generated_at": "2027-01-02T09:27:18+08:00",
+  "round_label": "2027-01-02 09:00",
+  "round_date": "2027-01-02",
+  "slot": "09:00",
   "source": "TradingAgents trio（市场/情绪/新闻三分析师 + 辩论）",
   "disclaimer": "研究分析，仅供参考，不构成投资建议",
   "macro": {
-    "fed_funds": null,
+    "fed_funds": 4.14,
     "treasury_10y": 5.06,
     "zero_cut_prob_pct": null,
     "vix": null,
@@ -16,72 +16,29 @@
     {
       "coin": "BTC",
       "symbol": "BTC-USD",
-      "verdict": "Sell",
-      "verdict_zh": "卖出",
-      "rating_raw": "Sell",
-      "price": 49482.2,
+      "verdict": "Reduce",
+      "verdict_zh": "减持",
+      "rating_raw": "Underweight",
+      "price": 46969.0,
       "currency": "USD",
-      "stop": 53000,
-      "stop_kind": "tactical_short_stop",
-      "stop_note": "硬性止损 53000",
-      "target": null,
-      "target_kind": null,
-      "target_note": "无目标价",
-      "support": [],
-      "resistance": [],
-      "ma50": 53083.55,
-      "ma200": 67933.7,
-      "rsi": 48.98,
-      "market_source": "verified_snapshot",
-      "snapshot_date": "2027-01-01",
-      "snapshot_values": {
-        "price": 49482.2,
-        "ma50": 53083.55,
-        "ma200": 67933.7,
-        "rsi": 48.98
-      },
-      "decision_source": "machine_block",
-      "stop_explicit_none": false,
-      "target_explicit_none": true,
-      "horizon": null,
-      "triggers": [],
-      "change_vs_prev": {
-        "prev_round_label": "2027-01-01 09:00",
-        "prev_verdict": "Reduce",
-        "prev_price": 49133.87,
-        "verdict_changed": true,
-        "price_change_pct": 0.71
-      },
-      "drivers": [],
-      "report_dir": "BTC-USD_20270101_210610",
-      "updated_at": "2027-01-01T21:27:44+08:00"
-    },
-    {
-      "coin": "ETH",
-      "symbol": "ETH-USD",
-      "verdict": "Sell",
-      "verdict_zh": "卖出",
-      "rating_raw": "Sell",
-      "price": 1622.67,
-      "currency": "USD",
-      "stop": 1550,
+      "stop": 43429.1,
       "stop_kind": "protective_stop",
-      "stop_note": "硬性止损 1550",
+      "stop_note": "硬性止损 43429.1",
       "target": null,
       "target_kind": null,
       "target_note": "无目标价",
       "support": [],
       "resistance": [],
-      "ma50": 1587.36,
-      "ma200": 2031.66,
-      "rsi": 56.58,
+      "ma50": 53033.29,
+      "ma200": 67921.13,
+      "rsi": 42.1,
       "market_source": "verified_snapshot",
-      "snapshot_date": "2027-01-01",
+      "snapshot_date": "2027-01-02",
       "snapshot_values": {
-        "price": 1622.67,
-        "ma50": 1587.36,
-        "ma200": 2031.66,
-        "rsi": 56.58
+        "price": 46969.0,
+        "ma50": 53033.29,
+        "ma200": 67921.13,
+        "rsi": 42.1
       },
       "decision_source": "machine_block",
       "stop_explicit_none": false,
@@ -89,56 +46,166 @@
       "horizon": null,
       "triggers": [],
       "change_vs_prev": {
-        "prev_round_label": "2027-01-01 09:00",
-        "prev_verdict": "Hold",
-        "prev_price": 1591.62,
+        "prev_round_label": "2027-01-01 21:00",
+        "prev_verdict": "Sell",
+        "prev_price": 49482.2,
         "verdict_changed": true,
-        "price_change_pct": 1.95
+        "price_change_pct": -5.08
       },
       "drivers": [
         {
-          "text": "Source：*PANews*, Ethereum to Phase Out 0x00 Validator Withdrawal Credentials; Unmigrated S",
-          "direction": "neutral",
-          "date": "2027-01-01 07:59",
-          "url": "https://www.panewslab.com/en/articles/01a2ce8a-a401-77ca-8ecb-855ee3c7fc7d"
+          "text": "地缘政治风险溢价：美以打击伊朗升级，短期内和平谈判无望（1月核协议概率仅2%）",
+          "direction": "bearish",
+          "date": "1月",
+          "url": null
         },
         {
-          "text": "Sources：*CryptoPotato*, Vitalik Buterin Details Plan to Move Ethereum Wallets to Quantum-S",
-          "direction": "neutral",
-          "date": "2027-01-01 05:05",
-          "url": "https://cryptopotato.com/vitalik-buterin-details-plan-to-move-ethereum-wallets-to-quantum-safe-keys-in-one-transaction/"
+          "text": "美联储鹰派超预期：1月加息25bp概率高达92%，3月加息概率70%，紧缩周期延续压制风险资产估值",
+          "direction": "bearish",
+          "date": "1月",
+          "url": null
         },
         {
-          "text": "Lido releases pqkeygen as Ethereum prepares for post-quantum security：(2027-01-01 00:30, h",
+          "text": "2026年12月31日：BTC曾短暂突破$51,500，触发$3.5亿空头清算（[X post @cryptobreaknews](https://x.com/CryptoBrea",
           "direction": "neutral",
-          "date": "2027-01-01 00:30",
-          "url": "https://crypto.news/lido-pq"
+          "date": "2026年12月31日",
+          "url": "https://x.com/CryptoBreakNews/status/2138465451667530226"
         },
         {
-          "text": "Phase-Out of Legacy Withdrawal Credentials (0x00)",
+          "text": "2027年1月2日：BTC跌至$46,981附近，日内跌幅达4.32%，较$51,500高点回撤近9%",
+          "direction": "neutral",
+          "date": "2027年1月2日",
+          "url": null
+        },
+        {
+          "text": "美联储在12月10日加息25bp：联邦基金利率从3.89%上调至4.14%，这是年内第二次加息（年初为3.64%）",
+          "direction": "neutral",
+          "date": "12月10日",
+          "url": null
+        },
+        {
+          "text": "10年期国债收益率攀升至5.06%：较2026年初的4.19%大幅上涨20.76%，反映市场对通胀预期和财政赤字担忧加剧",
+          "direction": "bearish",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "收益率曲线极度平坦化：10Y-2Y利差仅为0.23%，较年初的0.72%收窄68%，逼近倒挂边缘",
           "direction": "neutral",
           "date": null,
           "url": null
         },
         {
-          "text": "Quantum-Safe Key Transition Accelerates",
+          "text": "CPI同比增速3.25%：通胀仍高于美联储2%目标，但已从年初水平有所回落",
+          "direction": "neutral",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "失业率降至4.0%：劳动力市场保持相对稳健，从年初的4.3%改善，降低了美联储短期内紧急降息的必要性",
+          "direction": "bearish",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "高收益率环境：10年期国债收益率5.06%处于高位，实际利率上升削弱BTC作为\"数字黄金\"的吸引力",
+          "direction": "bearish",
+          "date": null,
+          "url": null
+        }
+      ],
+      "report_dir": "BTC-USD_20270102_091016",
+      "updated_at": "2027-01-02T09:27:18+08:00"
+    },
+    {
+      "coin": "ETH",
+      "symbol": "ETH-USD",
+      "verdict": "Reduce",
+      "verdict_zh": "减持",
+      "rating_raw": "Underweight",
+      "price": 1541.1,
+      "currency": "USD",
+      "stop": 1517.28,
+      "stop_kind": "protective_stop",
+      "stop_note": "硬性止损 1517.28",
+      "target": 1367.87,
+      "target_kind": "downside_target",
+      "target_note": null,
+      "support": [],
+      "resistance": [
+        1367.87,
+        1517.28
+      ],
+      "ma50": 1585.73,
+      "ma200": 2031.25,
+      "rsi": 48.01,
+      "market_source": "verified_snapshot",
+      "snapshot_date": "2027-01-02",
+      "snapshot_values": {
+        "price": 1541.1,
+        "ma50": 1585.73,
+        "ma200": 2031.25,
+        "rsi": 48.01
+      },
+      "decision_source": "machine_block",
+      "stop_explicit_none": false,
+      "target_explicit_none": false,
+      "horizon": null,
+      "triggers": [
+        {
+          "condition": "价格有效跌破布林中轨 1517.28 并伴随成交量放大",
+          "action": "启动条件性做空指令"
+        },
+        {
+          "condition": "价格站稳 50 日均线 1585.73 上方",
+          "action": "重新评估持仓策略"
+        }
+      ],
+      "change_vs_prev": {
+        "prev_round_label": "2027-01-01 21:00",
+        "prev_verdict": "Sell",
+        "prev_price": 1622.67,
+        "verdict_changed": true,
+        "price_change_pct": -5.03
+      },
+      "drivers": [
+        {
+          "text": "Technical & Market Structure",
+          "direction": "neutral",
+          "date": "2027-01-02 05:07",
+          "url": null
+        },
+        {
+          "text": "Protocol-Level Upgrades",
+          "direction": "neutral",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "ENSv2：has launched new .eth registration capabilities, enabling seamless migration for exi",
+          "direction": "neutral",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "Post-Quantum Devnet-2：successfully deployed 200 nodes, signaling progress toward quantum-r",
+          "direction": "neutral",
+          "date": null,
+          "url": null
+        },
+        {
+          "text": "Validator & Staking Risks",
           "direction": "neutral",
           "date": null,
           "url": null
         }
       ],
-      "report_dir": "ETH-USD_20270101_212543",
-      "updated_at": "2027-01-01T21:27:44+08:00"
+      "report_dir": "ETH-USD_20270102_092517",
+      "updated_at": "2027-01-02T09:27:18+08:00"
     }
   ],
   "history": {
     "BTC": [
-      {
-        "date": "2026-12-18",
-        "slot": "09:00",
-        "verdict": "Sell",
-        "price": 45070.93
-      },
       {
         "date": "2026-12-18",
         "slot": "21:00",
@@ -312,15 +379,15 @@
         "slot": "21:00",
         "verdict": "Sell",
         "price": 49482.2
+      },
+      {
+        "date": "2027-01-02",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 46969.0
       }
     ],
     "ETH": [
-      {
-        "date": "2026-12-18",
-        "slot": "09:00",
-        "verdict": "Reduce",
-        "price": 1444.89
-      },
       {
         "date": "2026-12-18",
         "slot": "21:00",
@@ -494,6 +561,12 @@
         "slot": "21:00",
         "verdict": "Sell",
         "price": 1622.67
+      },
+      {
+        "date": "2027-01-02",
+        "slot": "09:00",
+        "verdict": "Reduce",
+        "price": 1541.1
       }
     ]
   },
