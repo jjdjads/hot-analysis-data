@@ -1,14 +1,14 @@
 {
-  "generated_at": "2027-01-02T09:27:18+08:00",
-  "round_label": "2027-01-02 09:00",
+  "generated_at": "2027-01-02T21:43:48+08:00",
+  "round_label": "2027-01-02 21:00",
   "round_date": "2027-01-02",
-  "slot": "09:00",
+  "slot": "21:00",
   "source": "TradingAgents trio（市场/情绪/新闻三分析师 + 辩论）",
   "disclaimer": "研究分析，仅供参考，不构成投资建议",
   "macro": {
     "fed_funds": 4.14,
-    "treasury_10y": 5.06,
-    "zero_cut_prob_pct": null,
+    "treasury_10y": null,
+    "zero_cut_prob_pct": 44,
     "vix": null,
     "btc_etf_nov_netflow_usd_billion": null
   },
@@ -19,103 +19,112 @@
       "verdict": "Reduce",
       "verdict_zh": "减持",
       "rating_raw": "Underweight",
-      "price": 46969.0,
+      "price": 47050.63,
       "currency": "USD",
-      "stop": 43429.1,
+      "stop": 43432.87,
       "stop_kind": "protective_stop",
-      "stop_note": "硬性止损 43429.1",
+      "stop_note": "硬性止损 43432.87",
       "target": null,
       "target_kind": null,
       "target_note": "无目标价",
-      "support": [],
-      "resistance": [],
-      "ma50": 53033.29,
-      "ma200": 67921.13,
-      "rsi": 42.1,
+      "support": [
+        43432.87
+      ],
+      "resistance": [
+        48237.54
+      ],
+      "ma50": 52616.85,
+      "ma200": 67830.27,
+      "rsi": 42.24,
       "market_source": "verified_snapshot",
       "snapshot_date": "2027-01-02",
       "snapshot_values": {
-        "price": 46969.0,
-        "ma50": 53033.29,
-        "ma200": 67921.13,
-        "rsi": 42.1
+        "price": 47050.63,
+        "ma50": 52616.85,
+        "ma200": 67830.27,
+        "rsi": 42.24
       },
       "decision_source": "machine_block",
       "stop_explicit_none": false,
       "target_explicit_none": true,
       "horizon": null,
-      "triggers": [],
+      "triggers": [
+        {
+          "condition": "原本已明显超配",
+          "action": "取接近 30% 上限"
+        },
+        {
+          "condition": "原本配置已低于目标或仓位较小",
+          "action": "不必强行继续卖"
+        },
+        {
+          "condition": "无 `BTC-USD` 持仓：不建议因当前偏空结构新建大额 `BTC-USD` 空头",
+          "action": "也不建议追买"
+        },
+        {
+          "condition": "有效跌破 43432.87 且无法收回",
+          "action": "进一步降低剩余 `BTC-USD` 暴露"
+        }
+      ],
       "change_vs_prev": {
-        "prev_round_label": "2027-01-01 21:00",
-        "prev_verdict": "Sell",
-        "prev_price": 49482.2,
-        "verdict_changed": true,
-        "price_change_pct": -5.08
+        "prev_round_label": "2027-01-02 09:00",
+        "prev_verdict": "Reduce",
+        "prev_price": 46969.0,
+        "verdict_changed": false,
+        "price_change_pct": 0.17
       },
       "drivers": [
         {
-          "text": "地缘政治风险溢价：美以打击伊朗升级，短期内和平谈判无望（1月核协议概率仅2%）",
-          "direction": "bearish",
-          "date": "1月",
-          "url": null
-        },
-        {
-          "text": "美联储鹰派超预期：1月加息25bp概率高达92%，3月加息概率70%，紧缩周期延续压制风险资产估值",
-          "direction": "bearish",
-          "date": "1月",
-          "url": null
-        },
-        {
-          "text": "2026年12月31日：BTC曾短暂突破$51,500，触发$3.5亿空头清算（[X post @cryptobreaknews](https://x.com/CryptoBrea",
+          "text": "永续合约资金费率转负：CryptoQuant 分析师 Axel Adler 指出，BTC 永续合约资金费率快速转负，看跌情绪明显升温；若现货需求恢复",
           "direction": "neutral",
-          "date": "2026年12月31日",
-          "url": "https://x.com/CryptoBreakNews/status/2138465451667530226"
+          "date": "2027-01-02 20:08",
+          "url": "https://www.panewslab.com/en/articles/01a2d64d-593a-76d1-adb1-0cf85ac29380"
         },
         {
-          "text": "2027年1月2日：BTC跌至$46,981附近，日内跌幅达4.32%，较$51,500高点回撤近9%",
+          "text": "巨鲸转换：链上分析师 Ember 监测显示，过去 3 个月某鲸鱼累计将 9,103 BTC 转换为 ETH（平均 ETH 买入价 $1,752）",
           "direction": "neutral",
-          "date": "2027年1月2日",
-          "url": null
+          "date": "2027-01-02 19:10",
+          "url": "https://www.panewslab.com/en/articles/01a2d617-f9e8-71e4-8389-c4320656e40c"
         },
         {
-          "text": "美联储在12月10日加息25bp：联邦基金利率从3.89%上调至4.14%，这是年内第二次加息（年初为3.64%）",
-          "direction": "neutral",
-          "date": "12月10日",
-          "url": null
+          "text": "DeFi 协议停摆：Bitcoin DeFi 协议 Gyndore 宣布 1 月 31 日停止运营（PANews，2027-01-02 19:05",
+          "direction": "bullish",
+          "date": "2027-01-02 19:05",
+          "url": "https://www.panewslab.com/en/articles/01a2d613-b5ae-756f-bf26-39159fa1bcfb"
         },
         {
-          "text": "10年期国债收益率攀升至5.06%：较2026年初的4.19%大幅上涨20.76%，反映市场对通胀预期和财政赤字担忧加剧",
+          "text": "ETF 资金：圣诞前夕 BTC ETF 吸引 $2.82 亿，逆转周度流出，全周净流入 $760 万（Cointelegraph，2026-12-25 16:44",
           "direction": "bearish",
-          "date": null,
-          "url": null
+          "date": "2026-12-25 16:44",
+          "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses"
         },
         {
-          "text": "收益率曲线极度平坦化：10Y-2Y利差仅为0.23%，较年初的0.72%收窄68%，逼近倒挂边缘",
+          "text": "BTC $100k 机会：Polymarket 显示 2027 年底 BTC 达 $100k 概率仅 24%（1 周 -4.0pp），$150k 概率仅 6%",
           "direction": "neutral",
           "date": null,
           "url": null
         },
         {
-          "text": "CPI同比增速3.25%：通胀仍高于美联储2%目标，但已从年初水平有所回落",
+          "text": "BTC 跌至 $46k：Polymarket 显示 12 月 28 日-1 月 3 日跌至 $46k 概率 54%（Polymarket，BTC）",
+          "direction": "neutral",
+          "date": "12 月 28 日",
+          "url": null
+        },
+        {
+          "text": "量子威胁：BTC 密码学被破解概率 6%（2027-06-30 前），Satoshi 移动 BTC 概率 18%（2027-06-30 前）",
           "direction": "neutral",
           "date": null,
           "url": null
         },
         {
-          "text": "失业率降至4.0%：劳动力市场保持相对稳健，从年初的4.3%改善，降低了美联储短期内紧急降息的必要性",
-          "direction": "bearish",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "高收益率环境：10年期国债收益率5.06%处于高位，实际利率上升削弱BTC作为\"数字黄金\"的吸引力",
-          "direction": "bearish",
+          "text": "衰退概率：2027 年底美国衰退概率 26%（1 周 -3.5pp）",
+          "direction": "neutral",
           "date": null,
           "url": null
         }
       ],
-      "report_dir": "BTC-USD_20270102_091016",
-      "updated_at": "2027-01-02T09:27:18+08:00"
+      "report_dir": "BTC-USD_20270102_212649",
+      "updated_at": "2027-01-02T21:43:48+08:00"
     },
     {
       "coin": "ETH",
@@ -123,29 +132,28 @@
       "verdict": "Reduce",
       "verdict_zh": "减持",
       "rating_raw": "Underweight",
-      "price": 1541.1,
+      "price": 1529.23,
       "currency": "USD",
-      "stop": 1517.28,
+      "stop": 1401.54,
       "stop_kind": "protective_stop",
-      "stop_note": "硬性止损 1517.28",
-      "target": 1367.87,
-      "target_kind": "downside_target",
+      "stop_note": "硬性止损 1401.54",
+      "target": 1614.27,
+      "target_kind": "reduce_zone",
       "target_note": null,
       "support": [],
       "resistance": [
-        1367.87,
-        1517.28
+        1614.27
       ],
-      "ma50": 1585.73,
-      "ma200": 2031.25,
-      "rsi": 48.01,
+      "ma50": 1577.92,
+      "ma200": 2029.98,
+      "rsi": 46.76,
       "market_source": "verified_snapshot",
       "snapshot_date": "2027-01-02",
       "snapshot_values": {
-        "price": 1541.1,
-        "ma50": 1585.73,
-        "ma200": 2031.25,
-        "rsi": 48.01
+        "price": 1529.23,
+        "ma50": 1577.92,
+        "ma200": 2029.98,
+        "rsi": 46.76
       },
       "decision_source": "machine_block",
       "stop_explicit_none": false,
@@ -153,65 +161,53 @@
       "horizon": null,
       "triggers": [
         {
-          "condition": "价格有效跌破布林中轨 1517.28 并伴随成交量放大",
-          "action": "启动条件性做空指令"
+          "condition": "日线收盘有效跌破 **$1405.32**",
+          "action": "视同关键支撑失守，立即卖出剩余仓位，不接刀"
         },
         {
-          "condition": "价格站稳 50 日均线 1585.73 上方",
-          "action": "重新评估持仓策略"
+          "condition": "已有 `ETH-USD` 杠杆多头",
+          "action": "应降低杠杆或用期权/现货对冲"
         }
       ],
       "change_vs_prev": {
-        "prev_round_label": "2027-01-01 21:00",
-        "prev_verdict": "Sell",
-        "prev_price": 1622.67,
-        "verdict_changed": true,
-        "price_change_pct": -5.03
+        "prev_round_label": "2027-01-02 09:00",
+        "prev_verdict": "Reduce",
+        "prev_price": 1541.1,
+        "verdict_changed": false,
+        "price_change_pct": -0.77
       },
       "drivers": [
         {
-          "text": "Technical & Market Structure",
-          "direction": "neutral",
-          "date": "2027-01-02 05:07",
+          "text": "Abraxas Capital大额增持ETH",
+          "direction": "bullish",
+          "date": "2027-01-02 20:36",
+          "url": "https://www.panewslab.com/en/articles/01a2d667-3994-77d5-9432-3c2dc36f2bd7"
+        },
+        {
+          "text": "Celo成为2026年活跃地址增长最快的Ethereum Layer 2",
+          "direction": "bullish",
+          "date": "2027-01-02 20:10",
           "url": null
         },
         {
-          "text": "Protocol-Level Upgrades",
+          "text": "鲸鱼账户BTC转ETH，累计转化超$3500万",
           "direction": "neutral",
-          "date": null,
-          "url": null
+          "date": "2027-01-02 19:10",
+          "url": "https://www.panewslab.com/en/articles/01a2d617-f9e8-71e4-8389-c4320656e40c"
         },
         {
-          "text": "ENSv2：has launched new .eth registration capabilities, enabling seamless migration for exi",
+          "text": "Hyperliquid鲸鱼账户仍持多头仓位",
           "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "Post-Quantum Devnet-2：successfully deployed 200 nodes, signaling progress toward quantum-r",
-          "direction": "neutral",
-          "date": null,
-          "url": null
-        },
-        {
-          "text": "Validator & Staking Risks",
-          "direction": "neutral",
-          "date": null,
-          "url": null
+          "date": "2027-01-02 17:10",
+          "url": "https://www.panewslab.com/en/articles/01a2d5a9-e6d2-705c-bfe4-610dfb5b3fd7"
         }
       ],
-      "report_dir": "ETH-USD_20270102_092517",
-      "updated_at": "2027-01-02T09:27:18+08:00"
+      "report_dir": "ETH-USD_20270102_214147",
+      "updated_at": "2027-01-02T21:43:48+08:00"
     }
   ],
   "history": {
     "BTC": [
-      {
-        "date": "2026-12-18",
-        "slot": "21:00",
-        "verdict": "Sell",
-        "price": 43999.79
-      },
       {
         "date": "2026-12-19",
         "slot": "09:00",
@@ -385,15 +381,15 @@
         "slot": "09:00",
         "verdict": "Reduce",
         "price": 46969.0
+      },
+      {
+        "date": "2027-01-02",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 47050.63
       }
     ],
     "ETH": [
-      {
-        "date": "2026-12-18",
-        "slot": "21:00",
-        "verdict": "Reduce",
-        "price": 1424.44
-      },
       {
         "date": "2026-12-19",
         "slot": "09:00",
@@ -567,6 +563,12 @@
         "slot": "09:00",
         "verdict": "Reduce",
         "price": 1541.1
+      },
+      {
+        "date": "2027-01-02",
+        "slot": "21:00",
+        "verdict": "Reduce",
+        "price": 1529.23
       }
     ]
   },
